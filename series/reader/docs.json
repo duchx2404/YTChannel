@@ -1,0 +1,50 @@
+{
+  "title": "Sơn Hải Đồ Lục",
+  "groups": [
+    {
+      "name": "Hồ sơ series",
+      "docs": [
+        { "id": "ho-so", "title": "Hồ sơ thế giới và nhân vật", "file": "docs/ho-so.md" }
+      ]
+    },
+    {
+      "name": "Truyện chi tiết · Vụ 1",
+      "docs": [
+        { "id": "tr-v1-t01", "title": "Tập 1 · Người không già (bản viết)", "file": "docs/truyen/vu01/tap-01.md" },
+        { "id": "tr-v1-t02", "title": "Tập 2 · Tiệm xăm nhà họ Hầu (bản viết)", "file": "docs/truyen/vu01/tap-02.md" },
+        { "id": "tr-v1-t03", "title": "Tập 3 · Lật sách chọn hình (bản viết)", "file": "docs/truyen/vu01/tap-03.md" },
+        { "id": "tr-v1-t04", "title": "Tập 4 · Đường kim cuối (bản viết)", "file": "docs/truyen/vu01/tap-04.md" },
+        { "id": "tr-v1-t05", "title": "Tập 5 · Trung Thổ hữu chủ (bản viết)", "file": "docs/truyen/vu01/tap-05.md" },
+        { "id": "tr-v1-t06", "title": "Tập 6 · Cuộc gọi lúc nửa đêm (bản viết)", "file": "docs/truyen/vu01/tap-06.md" },
+        { "id": "tr-v1-t07", "title": "Tập 7 · Đòi hàng (bản viết)", "file": "docs/truyen/vu01/tap-07.md" },
+        { "id": "tr-v1-t08", "title": "Tập 8 · Vô diện (bản viết)", "file": "docs/truyen/vu01/tap-08.md" },
+        { "id": "tr-v1-t09", "title": "Tập 9 · Linh Vũ (bản viết)", "file": "docs/truyen/vu01/tap-09.md" },
+        { "id": "tr-v1-t10", "title": "Tập 10 · Văn phòng số 9 (bản viết)", "file": "docs/truyen/vu01/tap-10.md" },
+        { "id": "tr-v1-t11", "title": "Tập 11 · Bạch Trạch khám lưng (bản viết)", "file": "docs/truyen/vu01/tap-11.md" },
+        { "id": "tr-v1-t12", "title": "Tập 12 · Hội đồng Cửu Đỉnh (bản viết)", "file": "docs/truyen/vu01/tap-12.md" },
+        { "id": "tr-v1-t13", "title": "Tập 13 · Đoàn xe áp giải (bản viết)", "file": "docs/truyen/vu01/tap-13.md" },
+        { "id": "tr-v1-t14", "title": "Tập 14 · Người không lộ mặt (bản viết)", "file": "docs/truyen/vu01/tap-14.md" }
+      ]
+    },
+    {
+      "name": "Dàn ý · Vụ 1 · Mở màn",
+      "docs": [
+        { "id": "v1-nhan-vat", "title": "Nhân vật và hình xăm mới", "file": "docs/vu01/00-nhan-vat-moi.md" },
+        { "id": "v1-t01", "title": "Tập 1 · Người không già", "file": "docs/vu01/tap-01.md" },
+        { "id": "v1-t02", "title": "Tập 2 · Tiệm xăm nhà họ Hầu", "file": "docs/vu01/tap-02.md" },
+        { "id": "v1-t03", "title": "Tập 3 · Lật sách chọn hình", "file": "docs/vu01/tap-03.md" },
+        { "id": "v1-t04", "title": "Tập 4 · Đường kim cuối", "file": "docs/vu01/tap-04.md" },
+        { "id": "v1-t05", "title": "Tập 5 · Trung Thổ hữu chủ", "file": "docs/vu01/tap-05.md" },
+        { "id": "v1-t06", "title": "Tập 6 · Cuộc gọi lúc nửa đêm", "file": "docs/vu01/tap-06.md" },
+        { "id": "v1-t07", "title": "Tập 7 · Đòi hàng", "file": "docs/vu01/tap-07.md" },
+        { "id": "v1-t08", "title": "Tập 8 · Vô diện", "file": "docs/vu01/tap-08.md" },
+        { "id": "v1-t09", "title": "Tập 9 · Linh Vũ", "file": "docs/vu01/tap-09.md" },
+        { "id": "v1-t10", "title": "Tập 10 · Văn phòng số 9", "file": "docs/vu01/tap-10.md" },
+        { "id": "v1-t11", "title": "Tập 11 · Bạch Trạch khám lưng", "file": "docs/vu01/tap-11.md" },
+        { "id": "v1-t12", "title": "Tập 12 · Hội đồng Cửu Đỉnh", "file": "docs/vu01/tap-12.md" },
+        { "id": "v1-t13", "title": "Tập 13 · Đoàn xe áp giải", "file": "docs/vu01/tap-13.md" },
+        { "id": "v1-t14", "title": "Tập 14 · Người không lộ mặt", "file": "docs/vu01/tap-14.md" }
+      ]
+    }
+  ]
+}

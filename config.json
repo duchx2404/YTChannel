@@ -1,0 +1,40 @@
+{
+  "region": "VN",
+  "language": "vi",
+  "days": 30,
+  "search_pages": 1,
+  "short_max_seconds": 180,
+  "small_channel_subs": 100000,
+  "hit_views": 100000,
+  "llm": {
+    "claude_exe": "",
+    "model": "sonnet"
+  },
+  "niches": [
+    {"key": "tu_tien", "name": "Truyện tu tiên / huyền huyễn", "q": "truyện tu tiên"},
+    {"key": "co_trang", "name": "Phim/truyện cổ trang AI", "q": "phim hoạt hình cổ trang AI"},
+    {"key": "tam_quoc", "name": "Tam Quốc", "q": "tam quốc diễn nghĩa"},
+    {"key": "lich_su_vn", "name": "Lịch sử Việt Nam", "q": "lịch sử việt nam"},
+    {"key": "lich_su_tg", "name": "Lịch sử thế giới / chiến tranh", "q": "lịch sử thế giới chiến tranh"},
+    {"key": "nhan_vat_ls", "name": "Nhân vật lịch sử", "q": "cuộc đời nhân vật lịch sử"},
+    {"key": "bi_an", "name": "Bí ẩn thế giới", "q": "bí ẩn thế giới"},
+    {"key": "truyen_ma", "name": "Truyện ma / kinh dị", "q": "truyện ma"},
+    {"key": "ke_chuyen_dem", "name": "Kể chuyện đêm khuya", "q": "kể chuyện đêm khuya"},
+    {"key": "co_tich", "name": "Cổ tích / truyện dân gian", "q": "truyện cổ tích"},
+    {"key": "than_thoai", "name": "Thần thoại (Hy Lạp, Bắc Âu, Trung Hoa)", "q": "thần thoại"},
+    {"key": "phat_giao", "name": "Chuyện Phật giáo / nhân quả", "q": "câu chuyện nhân quả phật giáo"},
+    {"key": "su_that", "name": "Sự thật thú vị", "q": "sự thật thú vị"},
+    {"key": "vu_tru", "name": "Khoa học vũ trụ", "q": "khám phá vũ trụ"},
+    {"key": "dong_vat", "name": "Thế giới động vật", "q": "thế giới động vật"},
+    {"key": "tam_ly", "name": "Tâm lý học / phát triển bản thân", "q": "tâm lý học"},
+    {"key": "tom_tat_sach", "name": "Tóm tắt sách", "q": "tóm tắt sách hay"},
+    {"key": "kinh_te", "name": "Kinh tế / tài chính dễ hiểu", "q": "kinh tế dễ hiểu"},
+    {"key": "ngon_tinh", "name": "Truyện ngôn tình / tình cảm", "q": "truyện ngôn tình"},
+    {"key": "truyen_audio", "name": "Truyện audio", "q": "truyện audio"},
+    {"key": "hoat_hinh_ai", "name": "Hoạt hình AI", "q": "hoạt hình AI"},
+    {"key": "phim_ngan_ai", "name": "Phim ngắn AI", "q": "phim ngắn AI"},
+    {"key": "kien_truc_co", "name": "Kỳ quan / công trình cổ", "q": "kỳ quan cổ đại"},
+    {"key": "chien_thuat", "name": "Trận đánh nổi tiếng", "q": "trận đánh nổi tiếng lịch sử"},
+    {"key": "dia_ly", "name": "Địa lý / đất nước con người", "q": "khám phá đất nước"}
+  ]
+}
