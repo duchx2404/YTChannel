@@ -174,11 +174,11 @@ Lúc đó, bốn giọng trong đầu tôi đồng loạt lên tiếng.
 
 Giọng thứ hai không nói gì. Nó hiếm khi nói gì.
 
-Tôi vẫn đứng nguyên dưới gốc ngô đồng, thầm hỏi lại Lão Tam: "Cược với ai? Trong đầu tao có bốn đứa, đứa nào dại mà cược tao đỗ?"
+Tôi vẫn đứng nguyên dưới gốc ngô đồng, thầm hỏi lại Lão Tam: "Cược với ai? Trong đầu tôi có bốn người, ai dại mà cược tôi đỗ?"
 
 Lão Tam cứng họng mất nửa giây. Lão Đại thì quát to hơn.
 
-Tôi đứng giữa sân trường đông nghịt, mặt không biến sắc, chỉ thầm đáp lại trong đầu: "Im đi. Cả bốn đứa."
+Tôi đứng giữa sân trường đông nghịt, mặt không biến sắc, chỉ thầm đáp lại trong đầu: "Im đi. Cả bốn người."
 
 Đương nhiên là chẳng đứa nào im.
 
@@ -242,7 +242,7 @@ Tôi rời sân trường, đi bộ về phía chợ đồ cổ. Vừa ra tới 
 
 Không cần quay lại cũng biết là ai. Cả Huyền Kinh này chỉ có một đứa vừa gầy, vừa nhẹ, vừa thích nhảy bổ lên lưng người khác như con khỉ: Hầu Tử Kiệt. Nó họ Hầu, lại lanh chanh không ngồi yên được một phút, nên từ năm lớp ba cả trường đã gọi nó là **Hầu Tử**.
 
-Tôi đọc điểm của mình. Hầu Tử nghe xong, im lặng ba giây, rồi vỗ vai tôi đầy cảm thông.
+"Chín mươi bảy," tôi nói. Thiếu đúng ba điểm nữa là Lão Tam thua cược. Hầu Tử nghe xong, im lặng ba giây, rồi vỗ vai tôi đầy cảm thông.
 
 "Vẫn hơn tao mười hai điểm."
 

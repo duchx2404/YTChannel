@@ -10,13 +10,13 @@ Lúc ấy là hai mươi ba giờ năm mươi tư phút. Mối chợ đen đang 
 
 Cuộc gọi ấy, về sau tôi được đọc lại gần như nguyên văn. Có người đã nghe được nó. Tôi không nói là ai.
 
-Bào Hào không chào hỏi, cũng không xưng tên, chỉ hỏi đúng một câu: "Hàng của tôi. Ai mở?"
+Bào Hào không chào hỏi, cũng không xưng tên, chỉ hỏi đúng một câu: "Hàng của tao. Đứa nào mở?"
 
 Mối chợ đen tỉnh ngủ ngay lập tức.
 
 Lão lắp bắp rằng hàng chưa giao, thằng giao hàng báo hàng chưa về, hẹn tối nay mang tới, chắc nó đang trên đường. Lão chưa nói hết câu thì Bào Hào đã cắt ngang.
 
-"Hàng đã về từ hôm qua. Đã bị mở. Đã bị dùng." Một quãng im lặng. "Tôi cho anh một tiếng."
+"Hàng đã về từ hôm qua. Đã bị mở. Đã bị dùng." Một quãng im lặng. "Tao cho mày một tiếng."
 
 Rồi đầu dây bên kia cúp máy.
 
@@ -48,7 +48,7 @@ Họ không bắt Bào Hào. Bắt một người như Bào Hào giữa thành p
 
 Hai mươi ba giờ năm mươi mốt phút, cả tổ chức có cảm ứng, mà không ai biết nguồn ở đâu.
 
-Không phút sau, sổ trực ghi "đã báo lên trên, chờ chỉ thị".
+Chưa đầy mười phút sau, người trực ghi vào sổ: "Đã báo lên trên, chờ chỉ thị."
 
 Và chỉ thị đến lúc không giờ mười tám phút, sau khi người ta đặt hai tờ giấy cạnh nhau: tờ sổ trực ghi giờ cảm ứng, và tờ báo cáo theo dõi từ quán đêm chợ phía tây. Hai tờ ghi cùng một giờ: hai mươi ba giờ năm mươi mốt.
 

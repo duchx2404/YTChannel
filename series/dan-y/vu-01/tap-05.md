@@ -35,4 +35,4 @@
 
 ## Móc cuối tập
 
-- Bào Hào nhấc điện thoại: "Hàng của tôi. Ai mở?"
+- Bào Hào nhấc điện thoại: "Hàng của tao. Đứa nào mở?"

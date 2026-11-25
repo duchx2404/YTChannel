@@ -74,13 +74,13 @@ Lão Hầu cất tiền vào túi áo trong, rồi mới quay ra nhìn hai đứ
 
 "Về rồi à. Mấy điểm?"
 
-Hầu Tử đọc điểm của nó. Lão Hầu nghe xong, không nói gì, chỉ rút điếu thuốc sau tai ra, châm, hít một hơi thật dài.
+"Tám mươi lăm," Hầu Tử nói. Lão Hầu nghe xong, không nói gì, chỉ rút điếu thuốc sau tai ra, châm, hít một hơi thật dài.
 
 "Thôi," ông nói. "Nhà này ba đời không có ai đọc sách. Mày đỗ thì tao lại phải lo."
 
 Rồi ông quay sang tôi. "Còn mày?"
 
-"Hơn Hầu Tử mười hai điểm, chú ạ," tôi nói.
+"Hơn nó mười hai điểm," tôi chỉ tay vào Hầu Tử, nói.
 
 Lão Hầu nhìn thằng con, rồi nhìn tôi, gật đầu như thể đó là con số ông đã đoán từ trước. "Mười hai điểm. Thế mà cũng khoe."
 
@@ -300,7 +300,7 @@ Thằng giao hàng đứng trước bàn, hai tay chùi mãi vào quần.
 
 "Hàng đâu?" gã đàn ông hỏi. Giọng gã nhỏ, khàn, như người lâu ngày không nói.
 
-"Anh... anh ạ." Thằng giao hàng nuốt nước bọt. "Bên trên chưa giao cho em. Hàng chưa về. Mai. Mai em mang tận tay anh, em thề."
+"Anh... anh Điêu." Thằng giao hàng nuốt nước bọt. "Bên trên chưa giao cho em. Hàng chưa về. Mai. Mai em mang tận tay anh, em thề."
 
 Gã đàn ông không nói gì. Gã chỉ nhìn nó.
 
@@ -320,7 +320,7 @@ Gã đàn ông đặt cánh tay lên bàn, cạnh bát canh dê đông mỡ. Ng�
 
 Rồi gã mỉm cười. Một nụ cười mỏng, khoé miệng nhếch lên, không chạm tới mắt.
 
-"Mai," gã nói. "Một hộp không thiếu."
+"Mai," gã nói. "Nguyên hộp. Nguyên niêm."
 
 ---
 

@@ -74,7 +74,7 @@ Lưng cô nóng.
 
 Không phải nóng vì trời. Nóng từ bên trong da, từ chỗ có hình xăm. Cô có một hình xăm kín lưng, hai con chim lớn quấn lấy nhau, một trống một mái, lông đuôi dài rủ xuống tận thắt lưng. Người trong tổ chức gọi bức ấy là **Phượng cầu Hoàng đồ**. Lúc ấy, cả bức đồ trên lưng cô nóng âm ỉ, căng tức, giống cái oi của buổi chiều trước một trận giông lớn, dù ngoài cửa sổ trời vẫn còn đầy sao.
 
-Về sau tôi biết người ta gọi cô là Linh Vũ. Tên thật của cô, đến lúc tôi sẽ nói. Đêm ấy, cô kể với tôi rất lâu sau này, cô ngồi trên giường đến sáng, không nằm xuống lại.
+Về sau tôi biết người ta gọi cô là Linh Vũ. Tên thật của cô, đến lúc tôi sẽ nói. Rất lâu sau này, cô mới kể với tôi rằng đêm ấy cô ngồi trên giường đến sáng, không nằm xuống nữa.
 
 Cô không phải người duy nhất.
 
@@ -268,4 +268,4 @@ Bào Hào rút khăn ăn, lau miệng, lau từng ngón tay một, chậm rãi. 
 
 Bào Hào nói, giọng nhỏ, đều, không lên không xuống:
 
-"Hàng của tôi. Ai mở?"
+"Hàng của tao. Đứa nào mở?"

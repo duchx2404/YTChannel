@@ -114,7 +114,7 @@ Chúng không nói với tôi. Chúng nói với nhau, nhỏ và nhanh, câu nà
 
 "Nóng." Là Lão Tam. Nói đúng một chữ rồi im. Tôi nằm chờ nó nói tiếp, chê cái gối, chê mùi cồn, chê gì cũng được. Nó không nói gì nữa.
 
-Lão Nhị nói một câu gì đó, tôi không nghe rõ. Lão Tứ đáp lại, vẫn giọng ông già, nhưng nhanh hơn mọi khi: "Cứ giữ. Đừng buông bên nào."
+Lão Nhị nói một câu gì đó, tôi không nghe rõ. Lão Tứ đáp lại, vẫn giọng ông già, nhưng nhanh hơn mọi khi: "Giữ chắc. Đừng cho nó thoát."
 
 Mỗi lần một giọng cất lên, một chỗ trên lưng tôi lại lạnh đi, như có ai ấn ngón tay ướt vào da. Dưới gáy. Rồi bên hông phải. Rồi vai trái. Tôi không hiểu sao lại thế, và cũng không dám cựa.
 
