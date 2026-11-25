@@ -9,6 +9,12 @@
       ]
     },
     {
+      "name": "Kịch bản video · Vụ 1",
+      "docs": [
+        { "id": "kb-v1-t01", "title": "Tập 1 · Bất lão nhân (kịch bản mẫu)", "file": "docs/kich-ban/vu01/tap-01.md" }
+      ]
+    },
+    {
       "name": "Truyện chi tiết · Vụ 1",
       "docs": [
         { "id": "tr-v1-t01", "title": "Tập 1 · Bất lão nhân (bản viết)", "file": "docs/truyen/vu01/tap-01.md" },
