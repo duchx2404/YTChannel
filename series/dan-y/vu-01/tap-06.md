@@ -15,7 +15,7 @@
 3. **Tiệm xăm:** Trường Sinh sốt, ngủ li bì ở phòng sau. Hầu Tử dọn dẹp, thấy lọ sứ nứt, mực đã vơi gần nửa, bắt đầu thấy lo.
 4. **Cửu Đỉnh:**
    - Thất Xứ (tình báo) vốn đang theo dõi người của Bào Hào, rồi giao việc cho Cửu Xứ ("Đội 9"). Họ biết lão vào Huyền Kinh để làm một "giao dịch lớn", nhưng chưa rõ hàng gì.
-   - Sau dị tượng, **đội năm người của Cửu Xứ (đội Bách Kiên)** được lệnh bám sát gã Cổ Điêu: trưởng đội Bách Kiên "Bạch Thủ" (Thiên Cẩu), trinh sát lái xe Dương Phi "Tuần Hải" (Anh Chiêu), người bám đuôi Tang Tịch "Thiện Phục" (Mạnh Cực), thầy thuốc Đỗ Lan "Thập Thân" (Hà La Ngư), và Thu Phương "Linh Vũ", thành viên trẻ nhất.
+   - Sau dị tượng, **đội năm người của Cửu Xứ (đội Bách Kiên)** được lệnh bám sát gã Cổ Điêu: đội trưởng Bách Kiên "Bạch Thủ" (Thiên Cẩu), trinh sát lái xe Dương Phi "Tuần Hải" (Anh Chiêu), người bám đuôi Tang Tịch "Thiện Phục" (Mạnh Cực), thầy thuốc Đỗ Lan "Y Giả" (Hà La Ngư), và Thu Phương "Linh Vũ", sinh viên đại học của Dưỡng đường đang đi thực tập cùng đội (chưa là đội viên chính thức).
    - Gã rời quán đêm vội vã. Mạnh Cực bám sát nhất, nấp trong bóng tối không ai nhận ra; cả đội theo sau trên một chiếc xe.
 
 ## Vì sao

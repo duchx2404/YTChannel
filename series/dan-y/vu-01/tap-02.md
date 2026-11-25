@@ -23,4 +23,4 @@
 
 ## Móc cuối tập
 
-- "Khách lớn" ở chợ đêm, một gã gầy cao, tay áo xắn lên, để lộ hình con chim có sừng xăm trên cánh tay. Gã nghe thằng giao hàng nói dối, không nói gì, chỉ mỉm cười rồi bảo: "Mai. Nguyên hộp. Nguyên niêm."
+- "Khách lớn" ở chợ đêm, một gã cao gầy, tay áo xắn lên, để lộ hình con chim có sừng xăm trên cánh tay. Gã nghe thằng giao hàng nói dối, không nói gì, chỉ mỉm cười rồi bảo: "Mai. Nguyên hộp. Nguyên niêm."

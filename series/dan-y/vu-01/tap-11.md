@@ -4,7 +4,7 @@
 
 ## Cảnh
 
-1. **Thích sư lão làng khám:** lão Liễu (Liễu Văn Uyên, hiệu Tri Vạn, mang Bạch Trạch). Giọng kể dày, giải thích nghề xăm dị liệu:
+1. **Thích sư lão làng khám:** lão Liễu (Liễu Văn Uyên, biệt danh Tri Vạn, mang Bạch Trạch). Giọng kể dày, giải thích nghề xăm dị liệu:
    - Soi đường kim, ngửi mực, nhỏ thuốc thử. Mực "nuốt" luôn giọt thuốc. Lão xếp: "Ngoài phẩm."
    - **Xếp bậc hình xăm** [CHỐT: luật tay nghề]: lão lần ngón tay theo từng đường kim, chỗ run, chỗ đậm nhạt không đều. "Dị liệu ngoài phẩm, hình đầu sỏ, mà nét kim của thợ vỉa hè. Có sức, không có hồn. Trung thượng cấp." Lão giảng: hình cao cấp phải do bậc thầy xăm, giữ được hồn, hình nói chuyện được với người mang. Lão hỏi anh: "Nó có bao giờ nói gì với cậu không?" Anh đáp thật: "Không." (Anh nghĩ đến bốn giọng nhưng không nói ra: ông nội đã dặn không được kể với bất kỳ ai, tập 1.)
    - Giảng ba trục bằng lời một ông thầy khó tính: độ tương đồng, độ tịnh, độ hợp tâm tính. Lão chửi Hầu Tử "thằng thợ lậu ngu" vì dùng dị liệu sống, xăm trọn hình, không xem mệnh.

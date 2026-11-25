@@ -4,107 +4,117 @@
 
 ## Chương 1: Tuýp sắt
 
-"Bắt nó," gã gầy cao nói.
+Gã cao gầy nói:
 
-Gã không nói to. Gã cũng không nhìn đám đàn em. Hai mắt gã vẫn dán chặt vào lưng tôi, như sợ chỉ cần chớp mắt một cái là cái túi đỏ ấy sẽ biến mất.
+"Bắt nó."
 
-"Sống," gã nói thêm. "Đừng đụng vào cái lưng."
+Gã không nói to, cũng chẳng nhìn đám đàn em, hai mắt vẫn dán chặt vào lưng tôi như sợ chớp mắt một cái là cái túi đỏ ấy biến mất.
 
-Mối chợ đen đứng ở cửa, gật đầu một cái. Đám đàn em nhìn nhau, rồi siết chặt tuýp sắt trong tay.
+Gã nói thêm:
 
-Tôi đứng giữa tiệm, ngực trần, chân đất, người còn hầm hập sốt. Tôi vẫn không hiểu chuyện gì đang xảy ra. Tôi chỉ hiểu một điều đơn giản như mọi trận đánh nhau ngoài chợ: có bảy thằng cầm tuýp sắt, và chúng đang đi về phía tôi.
+"Sống. Đừng đụng vào cái lưng."
 
-"Bảy đánh một, một thằng đang sốt bốn mươi độ," tôi nói to, cho cả bọn cùng nghe. "Thắng xong về kể với ai cũng ngại mồm."
+Mối chợ đen đứng ở cửa gật đầu một cái. Đám đàn em nhìn nhau, siết chặt tuýp sắt trong tay.
 
-Thằng đi đầu khựng lại nửa nhịp, quay sang nhìn đồng bọn, như muốn hỏi có nên ngại thật không.
+Tôi đứng giữa tiệm, ngực trần, chân đất, người còn hầm hập sốt, vẫn chưa hiểu chuyện gì đang xảy ra. Tôi chỉ hiểu một điều đơn giản như mọi trận đánh nhau ngoài chợ: 7 thằng cầm tuýp sắt đang đi về phía mình.
 
-Nửa nhịp ấy là tôi cần. Ở chợ đồ cổ, đánh nhau với đám côn đồ, tôi học được đúng một điều: đứa nào mở mồm trước thì phải ra tay trước.
+Tôi nói to cho cả bọn cùng nghe:
 
----
+"7 đánh 1, một thằng đang sốt 40 độ. Thắng xong về kể với ai cũng ngại mồm."
 
-Tôi đã nói, tôi khoẻ hơn người thường một chút. Chỉ một chút thôi.
+Thằng đi đầu khựng lại nửa nhịp, quay sang nhìn đồng bọn như muốn hỏi có nên ngại thật không. Tôi cần đúng nửa nhịp ấy. Đánh nhau với côn đồ ngoài chợ đồ cổ, tôi học được mỗi một điều: đã mở mồm trước thì phải ra tay trước.
 
-Một chút ấy đủ để tôi khiêng một cái tủ chè mà người khác phải hai người khiêng. Đủ để tôi đánh nhau với đám côn đồ ngoài chợ mà ít khi thua. Nhưng đám côn đồ ngoài chợ đánh nhau bằng tay không, bằng ghế nhựa, cùng lắm là cái chai bia. Chúng không cầm tuýp sắt dài nửa mét, và chúng không đi bảy đứa một lúc.
+Tôi đã nói tôi khoẻ hơn người thường một chút, chỉ một chút thôi, đủ để một mình khiêng cái tủ chè người ta phải 2 người khiêng, đánh nhau với đám côn đồ ngoài chợ ít khi thua. Có điều côn đồ ngoài chợ đánh bằng tay không, bằng ghế nhựa, cùng lắm là cái chai bia, chứ không cầm tuýp sắt dài nửa mét, càng không đi 7 đứa một lúc.
 
-Nhưng thằng bên trái nhanh hơn. Nó vung tuýp nhắm vào đùi tôi. Đánh vào chân để người ta ngã, đúng kiểu đánh của dân có nghề.
+Tôi định ra tay trước, nhưng thằng bên trái nhanh hơn. Nó vung tuýp nhắm vào đùi tôi, đánh vào chân cho người ta ngã, đúng kiểu dân có nghề.
 
-"Trái," Lão Nhị nói.
+Lão Nhị nói:
 
-Một chữ. Lạnh, gọn, đúng lúc. Cả năm nó nói được vài câu, câu nào cũng ngắn, mà lần nào nói cũng đúng lúc như thế.
+"Trái."
 
-Tôi lùi chân trái lại nửa bước. Cây tuýp sượt qua đầu gối, đập vào chân ghế xăm đánh "keng" một tiếng. Tôi tóm lấy cổ tay thằng ấy, giật mạnh về phía mình, rồi húc đầu vào mặt nó. Mũi nó kêu "rắc" một tiếng. Nó ngã ngửa, cây tuýp rơi xuống nền.
+Cả năm nó nói được dăm câu, câu nào cũng cụt lủn, mà lần nào nói cũng trúng lúc như thế.
 
-Thằng thứ hai xông tới từ phía trước. Tôi nhặt cái ghế đẩu mà mối chợ đen vừa ngồi, ném thẳng vào ngực nó. Nó bật ngửa, đập lưng vào tủ kính. Mấy lọ mực trên ngăn trên cùng rơi xuống, vỡ toang, mực đen mực đỏ bắn tung toé ra nền xi măng.
+Tôi lùi chân trái nửa bước, cây tuýp sượt qua đầu gối, đập vào chân ghế xăm đánh "keng" một tiếng. Tôi tóm cổ tay thằng ấy giật mạnh về phía mình rồi húc đầu vào mặt nó. Mũi nó kêu "rắc", nó ngã ngửa, cây tuýp rơi xuống nền.
 
-Hai thằng.
+Thằng thứ hai xông tới từ phía trước. Tôi vớ cái ghế đẩu mối chợ đen vừa ngồi, ném thẳng vào ngực nó, nó bật ngửa, đập lưng vào tủ kính. Mấy lọ mực trên ngăn cao nhất rơi xuống vỡ toang, mực đen mực đỏ bắn tung toé ra nền xi măng. Vừa xong được 2 thằng thì thằng thứ ba từ phía sau vụt vào vai phải tôi.
 
-Rồi thằng thứ ba vụt vào vai phải tôi từ phía sau.
+Tôi nghe tiếng xương mình kêu trước khi thấy đau, cả cánh tay phải tê dại như bị điện giật. Tôi quay lại, chưa kịp nhìn ra mặt đứa nào thì một cây tuýp khác đã nện vào bắp đùi, chân tôi khuỵu xuống. Cây thứ ba quất ngang lưng, ngay dưới mép băng gạc, đúng chỗ chúng được dặn đừng đụng vào.
 
-Tôi nghe tiếng xương mình kêu trước khi thấy đau. Cả cánh tay phải tê dại đi như bị điện giật. Tôi quay lại, chưa kịp thấy mặt đứa nào thì một cây tuýp khác đã nện vào bắp đùi. Chân tôi khuỵu xuống. Cây thứ ba quất ngang lưng, ngay dưới mép băng gạc, chỗ chúng được dặn là đừng đụng vào, nhưng trong lúc đánh nhau, không ai còn nhớ lời dặn nữa.
+Gã cao gầy chửi. Giọng vẫn khàn, có điều lần này to đến mức cả đám đàn em giật mình:
 
-Tôi quỳ một gối xuống nền nhà. Máu từ đâu đó trên đầu tôi chảy xuống, nhoè mất một bên mắt.
+"Mẹ kiếp! Thằng nào vừa vụt vào lưng nó? Tai chúng mày mọc ra để làm cảnh à? Tao dặn bao nhiêu lần rồi, cấm đụng vào cái hình trên lưng nó! Hỏng cái hình ấy thì lão giết cả lũ, cả tao cũng không thoát!"
 
-"Đứng dậy!" Lão Đại quát trong đầu tôi.
+Thằng vừa vụt khựng lại, cây tuýp trong tay chúc xuống. Cả đám lùi ra nửa bước, từ đấy chỉ nhắm vào chân tay tôi mà đánh.
 
-Từ đầu đến giờ nó im. Đây là câu đầu tiên của nó trong đêm ấy. Nó vẫn quát to như mọi khi, chỉ có chữ cuối là lạc đi.
+Tôi quỳ một gối xuống nền. Máu ở đâu đó trên đầu chảy xuống, nhoè mất một bên mắt.
+
+Câu chửi ấy thì tôi nghe rõ từng chữ. Đầu tôi quay mòng mòng, vậy mà cái máu chợ búa trong người vẫn kịp tính ra: cả gian tiệm này, chỗ duy nhất trên người tôi không đứa nào dám đánh là cái lưng. Tôi gượng đứng dậy, thằng nào giơ tuýp lên thì tôi quay lưng về phía thằng ấy. Thằng bên phải giơ lên rồi khựng lại, chẳng biết đập vào đâu. Nó khựng một cái là đủ. Tôi lùi thẳng vào lòng nó, thúc cùi chỏ trái ra sau trúng mạng sườn, nó gập người xuống, tôi ngửa đầu ra sau đập thêm một cái vào mặt nó. Thằng bên trái lao tới, tôi xoay sang chìa lưng ra, nó cũng đứng đơ, cây tuýp lơ lửng trên đầu, tôi đá hậu một cú vào đầu gối nó, nó quỳ sụp xuống ôm chân.
+
+Gã cao gầy chửi, lần này là chửi tôi:
+
+"Thằng ranh con! Mày tưởng cứ chìa cái lưng ra là xong à? Còn chúng mày, đứng đực ra đấy làm gì? Vòng ra trước! Đánh vào chân nó, vào tay nó, đánh cho nó quỳ xuống!"
+
+Bọn kia phải chạy vòng ra trước mặt tôi mà đánh, mà tôi thì cứ xoay theo, lưng lúc nào cũng chĩa vào đứa gần nhất, đứa nào khựng lại là ăn ngay cái cùi chỏ. Có điều chúng đông quá. Được một lúc, một cây tuýp lách được xuống thấp, nện trúng đầu gối, tôi lại khuỵu xuống.
+
+Lão Đại quát trong đầu tôi:
+
+"Đứng dậy!"
+
+Từ đầu tới giờ nó im, đấy là câu đầu tiên của nó trong đêm. Vẫn quát to như mọi khi, chỉ có chữ cuối là lạc giọng đi.
 
 "Đứng dậy, ngươi! Đứng dậy!"
 
-Tôi chống tay xuống nền, cố đứng lên. Một cây tuýp nện xuống cánh tay đang chống. Tôi ngã sấp.
+Tôi chống tay xuống nền cố đứng lên, một cây tuýp nện ngay xuống cánh tay đang chống, tôi ngã sấp.
 
 ---
 
-Hầu Tử lao vào lúc ấy.
+Hầu Tử lao vào đúng lúc ấy. Nó bò dậy từ dưới chân tủ kính, mặt còn tèm lem nước mắt, vớ được cái khay inox trên bàn xăm, hét lên một tiếng không ra chữ rồi đập cái khay vào gáy thằng đang đứng trên người tôi. Cái khay móp một góc, thằng kia lảo đảo quay lại.
 
-Nó bò dậy từ dưới chân tủ kính, mặt còn tèm lem nước mắt, tay vớ được cái khay inox trên bàn xăm. Nó hét lên một tiếng không ra chữ, rồi đập cái khay vào gáy thằng đang đứng trên người tôi.
+Tôi nằm sấp dưới nền, nhìn qua làn máu, thấy rõ cảnh ấy. Thằng kia vung tuýp quất ngang một đường vào mạng sườn Hầu Tử, tiếng "bộp" nghe đục như đập vào bao gạo. Hầu Tử gập người, há miệng mà không thở được. Thằng kia quất thêm một cái vào đúng chỗ ấy. Hầu Tử ngã xuống cạnh tôi, mặt đập vào nền xi măng, nằm im.
 
-Cái khay móp vào một góc. Thằng kia lảo đảo, quay lại.
-
-Tôi nằm sấp dưới nền nhà, nhìn qua làn máu, thấy rõ cảnh ấy. Thằng kia vung tuýp sắt lên, quất ngang một đường vào mạng sườn Hầu Tử. Tiếng "bộp" nghe đục như ai đập vào bao gạo. Hầu Tử gập người lại, há miệng mà không thở được. Thằng kia quất thêm một cái nữa vào đúng chỗ ấy.
-
-Hầu Tử ngã xuống cạnh tôi, mặt đập vào nền xi măng, nằm im.
+Tôi gào lên:
 
 "Hầu Tử!"
 
-Nó không trả lời. Hai mắt nó nhắm nghiền, một dòng máu mảnh chảy ra từ khoé miệng, nhỏ xuống nền nhà, hoà vào vũng mực đỏ từ lọ vỡ.
+Nó không trả lời. Hai mắt nhắm nghiền, một dòng máu mảnh chảy ra từ khoé miệng, nhỏ xuống nền, hoà vào vũng mực đỏ từ lọ vỡ. 2 cú ấy làm gãy của nó 2 cái xương sườn, nhưng đấy là chuyện biết sau. Đêm ấy tôi chỉ thấy thằng bạn thân nhất đời mình nằm im bên cạnh, sống chết thế nào không biết.
 
-Về sau tôi mới biết, hai cú ấy làm gãy hai cái xương sườn của nó. Đêm ấy, tôi chỉ thấy thằng bạn thân nhất đời mình nằm im bên cạnh, và tôi không biết nó còn sống hay đã chết.
+Tôi cố bò về phía nó thì một bàn chân đạp lên gáy ghì xuống. Rồi đám đàn em dạt ra, có tiếng giày bước tới chậm rãi, từng bước một, ngay trước mặt tôi hiện ra hai mũi giày da đen bóng với hai ống quần may thẳng nếp. Gã cao gầy ngồi xổm xuống, nghiêng đầu nhìn tôi theo cái kiểu của loài chim.
 
----
+"Mày khoẻ đấy. Nhưng mới chỉ khoẻ hơn người bình thường thôi. Nó còn chưa tỉnh."
 
-Tôi cố bò về phía nó. Một bàn chân đạp lên lưng tôi, ghì xuống.
+Tôi đáp, má vẫn áp xuống nền xi măng:
 
-Rồi đám đàn em dạt ra. Tôi nghe tiếng giày bước tới, chậm rãi, từng bước một. Rồi tôi thấy, ngay trước mặt, hai mũi giày da đen bóng, và hai ống quần may thẳng nếp.
+"Tỉnh rồi đây. Mày muốn hỏi gì thì hỏi nhanh, tao còn phải đi ngủ tiếp."
 
-Gã gầy cao ngồi xổm xuống trước mặt tôi. Gã nghiêng đầu nhìn tôi, cái kiểu nghiêng đầu của chim.
+Gã nói "nó" là ai thì tôi không hiểu, tôi chỉ biết loại người như gã ghét nhất là bị coi thường. Tôi nhổ một bãi nước bọt lẫn máu vào mũi giày gã.
 
-"Mày khoẻ đấy," gã nói. "Nhưng mới chỉ khoẻ như người thôi. Nó còn chưa tỉnh."
+Gã nhìn bãi nước bọt, không giận, chỉ đứng dậy vòng ra sau lưng tôi.
 
-"Tỉnh rồi đây," tôi nói, má vẫn áp xuống nền xi măng. "Ông muốn hỏi gì thì hỏi nhanh, tôi còn phải đi ngủ tiếp."
+Gã nói, giọng nhỏ hơn, như nói với chính mình:
 
-Tôi không hiểu gã nói "nó" là ai. Tôi chỉ biết loại người như gã ghét nhất là bị coi thường. Tôi nhổ một bãi nước bọt lẫn máu vào mũi giày gã.
+"Lão cần mày còn sống. Lão đâu cần mày còn nhấc nổi tay."
 
-Gã nhìn bãi nước bọt, không giận. Gã chỉ đứng dậy, vòng ra phía sau tôi.
-
-"Lão cần mày còn sống," gã nói, giọng nhỏ hơn, như nói với chính mình. "Lão đâu cần mày còn nhấc nổi tay."
-
-Tôi nghe thấy một tiếng động rất lạ. Tiếng răng rắc khe khẽ, như tiếng người ta bẻ từng đốt ngón tay. Về sau, Hầu Tử và cả những người đứng ngoài ngõ đêm ấy đều tả lại cho tôi cùng một cảnh: những ngón tay gầy guộc của gã dài ra, cong xuống, móng tay đen lại, cứng lại, nhọn hoắt như móc câu. Trong chớp mắt, hai bàn tay người ấy đã thành hai bộ vuốt chim, mỗi cái vuốt dài bằng một đốt ngón tay.
-
-Con chim có sừng trên cánh tay gã, mực xanh cũ, đôi mắt chim như sáng lên.
-
-Gã vung tay.
+Tôi nghe một tiếng răng rắc khe khẽ, như người ta bẻ từng đốt ngón tay. Lúc ấy Hầu Tử đã ngất. Về sau mấy người có mặt ngoài ngõ đêm ấy tả lại cho tôi y như nhau: mấy ngón tay gầy guộc của gã dài ra, cong xuống, móng đen lại, cứng lại, nhọn hoắt như móc câu, chớp mắt đã thành hai bộ vuốt chim, mỗi cái vuốt dài bằng một đốt ngón tay. Con chim có sừng xăm mực xanh cũ trên cánh tay gã, đôi mắt chim như sáng lên. Gã vung tay.
 
 ---
 
-Tôi không biết phải tả cái đau ấy thế nào.
+Cái đau ấy tôi không biết tả thế nào. Bị dao cắt thì đau ở một đường, cái này đau khắp chỗ. Gã nhắm vào bả vai phải, chỗ gân, để tôi không bao giờ vung tay được nữa. 5 cái vuốt cắm vào bả vai rồi kéo chéo xuống, vì tôi giãy, cũng vì gã hăng quá, kéo một mạch xuống tận giữa lưng, xé toạc lớp băng gạc, xé qua lớp da còn rớm máu của hình xăm mới, xé ngang cái túi đỏ nằm giữa lưng tôi. Tôi hét lên.
 
-Nó không giống bị dao cắt. Bị dao cắt thì đau ở một đường. Cái này đau ở mọi chỗ. Gã nhắm vào bả vai phải, chỗ gân, để tôi không bao giờ còn vung tay được nữa. Năm cái vuốt cắm vào bả vai rồi kéo chéo xuống, vì tôi giãy, vì gã quá hăng, kéo một mạch xuống tận giữa lưng, xé toạc lớp băng gạc, xé qua lớp da còn rớm máu của hình xăm mới, xé ngang qua cái túi đỏ đang nằm giữa lưng tôi.
+Tiếng hét chưa dứt thì sau lưng tôi, gã cao gầy chửi, giọng run hẳn đi:
 
-Tôi hét lên.
+"Chết mẹ... Chết mẹ rồi! Tao nhắm cái vai thôi mà! Ai bảo mày giãy! Ai bảo mày giãy!"
 
-Vết cào ấy, về sau, lành lại nhanh đến mức không ai tin. Chỉ để lại trên hình xăm một vệt hằn mờ, mảnh như vết móng tay miết lên giấy dầu. Phải mấy hôm sau tôi mới biết vệt hằn ấy nằm đúng ở đâu trên cái túi không mặt, và suýt nữa thì nó đã làm gì.
+Tôi rít qua kẽ răng:
 
-Đêm ấy, trong đầu tôi, bốn giọng cũng hét lên cùng lúc với tôi.
+"Mày cào tao như đánh vảy cá mà bắt tao nằm im à? Đau thế mà không giãy thì tao là cái thớt chắc!"
+
+Tôi úp mặt xuống nền, không thấy mặt gã, chỉ nghe tiếng gã thở dồn dập, rồi tiếng gã lẩm bẩm như đang tự dỗ mình:
+
+"Không sao... vẫn còn nguyên hình... chỉ xước ngoài da thôi... Lão không biết được đâu..."
+
+Vết cào ấy về sau lành nhanh đến mức không ai tin, chỉ để lại trên hình xăm một vệt hằn mờ, mảnh như vết móng tay miết lên giấy dầu. Mấy hôm sau tôi mới biết vệt hằn ấy nằm đúng chỗ nào trên cái túi không mặt, và suýt nữa thì nó đã làm gì.
+
+Đêm ấy, trong đầu tôi, 4 giọng hét lên cùng lúc với tôi:
 
 "Không!"
 
@@ -112,69 +122,51 @@ Vết cào ấy, về sau, lành lại nhanh đến mức không ai tin. Chỉ �
 
 "Đừng để nó..."
 
-Tôi không nghe hết câu ấy.
+Tôi không nghe hết câu ấy, vì ngay lúc ấy có thứ gì đó từ giữa lưng tôi trồi lên.
 
-Vì ngay lúc ấy, có một thứ gì đó từ giữa lưng tôi trồi lên.
+## Chương 2: Vô diện
 
-## Chương 2: Không mặt
+Ở đầu câu chuyện này tôi có kể lúc mình đứng giữa tiệm xăm tan hoang, bóp cổ một gã cao gầy, và bảo đấy là ký ức đầu tiên tôi còn giữ được của đêm ấy. Giờ phải kể cho đúng hơn.
 
-Ở đầu câu chuyện này, tôi đã kể khoảnh khắc tôi đứng giữa tiệm xăm tan hoang, bóp cổ một gã đàn ông gầy cao. Tôi đã nói đó là ký ức đầu tiên tôi còn giữ được của đêm ấy.
+Từ lúc 5 cái vuốt rạch xuống lưng đến lúc thấy tay mình đang bóp cổ gã, có một khoảng trống tính bằng phút, có lẽ 5, có lẽ 10. Trong khoảng ấy tôi không nhớ được gì theo kiểu người ta vẫn nhớ. Những gì kể dưới đây, phần là mấy mảnh vụn còn sót lại trong tôi, phần là những gì người khác thấy.
 
-Bây giờ tôi phải kể cho đúng hơn.
-
-Từ lúc năm cái vuốt rạch xuống lưng tôi, đến lúc tôi thấy tay mình đang bóp cổ gã, có một khoảng trống. Một khoảng trống tính bằng phút, có lẽ năm phút, có lẽ mười phút. Trong khoảng trống ấy, tôi không nhớ được gì theo cái cách người ta vẫn nhớ. Những gì tôi kể dưới đây, một phần là những mảnh vụn còn sót lại trong tôi, một phần là những gì người khác thấy.
-
-Người thấy rõ nhất là một người đêm ấy đang nấp trên mái hiên nhà đối diện, nhìn qua khung cửa kính vỡ. Người đó đã bám theo gã gầy cao từ quán đêm tới tận đây, đã ghi lại từng phút. Rất lâu về sau, tôi được đọc bản ghi ấy, chữ viết tay, nét chữ rất nhỏ, có mấy chỗ bút ấn mạnh đến rách giấy.
+Người thấy rõ nhất là Thiện Phục. Đêm ấy anh ta nấp trên mái hiên nhà đối diện, nhìn qua khung cửa kính vỡ. Anh bám theo gã cao gầy từ quán đêm tới tận đây, ghi lại từng phút. Rất lâu về sau tôi mới được đọc bản ghi ấy, chữ viết tay nhỏ li ti, có mấy chỗ bút ấn mạnh đến rách giấy.
 
 ---
 
-Mảnh vụn đầu tiên tôi còn giữ được là cái lưng nóng như có người áp cả một mảng than đỏ vào. Và cảm giác mất mặt.
+Mảnh vụn đầu tiên tôi còn giữ được là cái lưng nóng như có người áp cả mảng than đỏ vào, và cảm giác cái mặt mình không còn nữa, mất theo đúng nghĩa đen.
 
-Không phải mất mặt theo nghĩa xấu hổ. Là mất mặt thật sự.
+Đèn vẫn sáng, máu trên trán đã khô, vậy mà tôi không thấy gì, vì tôi không còn mắt. Tiếng đàn em la hét, tiếng mối chợ đen chửi thề, cả cái quạt trần kẽo kẹt cũng mất sạch, như có ai đóng sập một cánh cửa. Chỗ lẽ ra là mặt tôi chỉ còn một khoảng trơn nhẵn như vỏ trứng.
 
-Tôi không còn nhìn thấy gì. Đèn vẫn sáng, máu trên trán cũng đã khô. Chỉ là tôi không còn mắt. Tôi không còn nghe thấy gì. Tiếng đàn em la hét, tiếng mối chợ đen chửi thề, tiếng quạt trần kẽo kẹt, tất cả biến mất như ai đó đóng sập một cánh cửa. Tôi không còn ngửi thấy mùi cồn, mùi mực, mùi máu. Tôi không còn cảm thấy cái miệng của mình.
+Người tự dưng vừa mù vừa điếc thì lẽ ra phải hoảng loạn, vậy mà tôi không sợ. Vết cào trên lưng cũng hết đau, chỉ còn cái nóng ở giữa lưng, đều đều. Tôi lại thấy khoẻ, khoẻ đến mức buồn cười, như thể cả đời chỉ được dùng một ngón tay, giờ mới được dùng cả bàn tay.
 
-Chỗ lẽ ra là mặt tôi, chỉ còn một khoảng trơn nhẵn. Như một quả trứng.
+Mà mọi thứ quanh mình tôi vẫn biết, biết qua da. Không khí trong tiệm như tấm vải mỏng phủ lên người, chỗ nào có thứ cử động thì tấm vải rung lên đúng chỗ ấy. Tôi còn biết qua hơi nóng. Loài rắn săn đêm cũng thấy được hơi ấm của con mồi, nhưng chỉ lờ mờ. Cái tôi thấy đêm ấy rõ như mấy cái máy chụp ảnh nhiệt bây giờ, mãi về sau tôi mới được cầm thử một cái mà so. Mỗi người trong tiệm hiện ra thành một đốm đỏ mang hình người, đỏ đậm nhất ở đầu với ngực, nhạt dần xuống tới gót chân. Thứ lạnh cũng hiện ra hết, rõ từng đường nét. Mấy cây tuýp sắt trong tay chúng xanh lét, nền xi măng xanh thẫm, mảnh kính vỡ dưới chân lấp lánh như vụn băng, chỗ gió đêm lùa qua khung cửa vỡ là một dải tím luồn sát mặt đất. Lạnh nhất là cái tủ lạnh cũ ở góc tiệm, ngăn đá hiện thành một khối tím đen, đặc sệt như mực. Có một đốm đỏ nằm sát dưới chân tôi, nhạt dần, nguội dần như hòn than sắp tàn. Còn một đốm đứng ngay sau lưng tôi thì khác hẳn, đỏ rực từ đầu tới chân, riêng cánh tay có con chim sừng thì như thanh sắt vừa rút ra khỏi lò. Chẳng cần nhìn tôi cũng biết đấy là gã cao gầy.
 
-Lẽ ra tôi phải hoảng loạn. Một người đột nhiên mù, điếc, không còn mặt mũi, thì phải hoảng loạn. Nhưng tôi không thấy sợ. Vết cào trên lưng cũng hết đau, chỉ còn cái nóng ở giữa lưng, đều đều.
-
-Mà tôi thấy khoẻ. Khoẻ đến mức buồn cười. Như thể cả đời tôi chỉ dùng có một ngón tay, giờ mới được dùng cả bàn tay.
-
-Và tôi vẫn biết mọi thứ quanh mình.
-
-Tôi biết qua da. Không khí trong tiệm như một tấm vải mỏng phủ lên người tôi, và mỗi khi có thứ gì cử động, tấm vải ấy rung lên ở đúng chỗ ấy. Tôi biết qua hơi nóng. Mỗi người trong tiệm là một đốm nóng, như một cái đèn lồng thắp trong bóng tối. Có những đốm nóng đều đều, ấm như than hồng. Có một đốm nằm sát dưới chân tôi, rất yếu, chập chờn như sắp tắt. Và có một đốm nóng khác hẳn, nóng rực, gay gắt, đứng ngay sau lưng tôi, nóng như một con thú đang hăng máu.
-
-Tôi biết đốm nóng ấy là gã gầy cao. Tôi không cần nhìn thấy gã cũng biết.
-
-Đó là mảnh vụn thứ nhất. Rồi mọi thứ tối sầm lại.
+Mảnh vụn thứ nhất chỉ có thế, rồi mọi thứ tối sầm lại.
 
 ---
 
-Bản ghi trên mái hiên chép thế này:
+Bản ghi của Thiện Phục chép thế này:
 
-> 01 giờ 09. Đối tượng (gầy cao) rạch lưng thanh niên cởi trần. Ngay sau đó, đèn trong tiệm tối đi rõ rệt, không phải mất điện, như bị cái gì đó hút ánh sáng. Thanh niên đứng dậy. Mặt thanh niên không nhìn rõ được, dù đèn vẫn sáng. Chỉ thấy một khoảng mờ.
+> 01 giờ 09. Đối tượng (cao gầy) rạch lưng thanh niên cởi trần. Ngay sau đó, đèn trong tiệm tối đi rõ rệt, không phải mất điện, như bị cái gì đó hút ánh sáng. Thanh niên đứng dậy. Mặt thanh niên không nhìn rõ được, dù đèn vẫn sáng. Chỉ thấy một khoảng mờ.
 
-Một khoảng mờ. Người ghi đã viết như vậy, rồi gạch đi, viết lại, rồi lại gạch, cuối cùng để nguyên. Tôi hiểu vì sao. Không có chữ nào tả cho đúng được.
+Chữ "một khoảng mờ" Thiện Phục viết ra rồi gạch, viết lại rồi lại gạch, cuối cùng để nguyên. Tôi hiểu vì sao, chả có chữ nào tả cho đúng được.
 
 > 01 giờ 09. Đàn em thứ nhất lao vào, vung tuýp sắt. Thanh niên không tránh. Thanh niên đưa tay bắt lấy tuýp sắt giữa chừng. Bẻ cong.
 
-Hầu Tử, về sau, tả lại cảnh ấy cho tôi theo cách của nó, vì nó đã tỉnh dậy được một lúc ở đoạn này, nằm dưới nền nhà mà nhìn. Nó nói cây tuýp sắt dài nửa mét, ống thép đặc, trong tay tôi cong lại như một sợi mì kéo. Cong thành hình chữ U. Rồi tôi buông tay, cây tuýp rơi xuống nền xi măng kêu "loảng xoảng", và thằng cầm nó vẫn đứng nguyên chỗ cũ, hai tay còn giữ tư thế cầm tuýp, mặt trắng bệch.
+Hầu Tử thì tả cảnh ấy theo kiểu của nó, vì đến đoạn này nó đã tỉnh được một lúc, nằm dưới nền nhìn lên. Nó bảo cây tuýp dài nửa mét, ống thép đặc, vào tay tôi cong lại như sợi mì kéo, cong thành hình chữ U. Rồi tôi buông tay, cây tuýp rơi xuống nền xi măng kêu loảng xoảng, còn thằng cầm nó vẫn đứng nguyên chỗ cũ, hai tay giữ nguyên tư thế cầm tuýp, mặt trắng bệch.
 
 > 01 giờ 10. Thanh niên túm áo đàn em thứ nhất, ném đi. Đối tượng bay qua nửa gian tiệm, đập vào tủ kính. Tủ kính vỡ hoàn toàn.
 
-Tôi nhớ có một tiếng vỡ. Không phải nghe. Là cảm thấy, qua da, một làn sóng chấn động lan ra từ góc phòng, và vô số mảnh nhỏ bắn ra như mưa đá.
+Tôi nhớ có một tiếng vỡ, nói nhớ cho dễ chứ tôi đâu có nghe. Qua da tôi thấy một đợt chấn động lan ra từ góc phòng, rồi vô số mảnh nhỏ bắn ra như mưa đá.
 
 > 01 giờ 10. Đàn em thứ hai và thứ ba cùng lao vào. Thanh niên quét tay. Cả hai bị hất vào tường. Một người ngất. Một người bò ra cửa. Đèn tuýp trên trần bị va trúng, đứt một đầu dây.
 
-Cái bóng đèn tuýp ấy, tôi đã kể ở đầu câu chuyện, đung đưa trên trần, chớp tắt. Tôi đã tả nó như thể tôi nhìn thấy. Thật ra tôi không nhìn thấy. Tôi chỉ cảm thấy hơi nóng của nó đung đưa qua lại trên đầu, và người ghi trên mái hiên đã chép lại rằng nó chớp tắt. Mọi thứ tôi tả ở đầu câu chuyện, tủ kính vỡ, lọ mực lăn lóc, con chim rỉ máu, đều là ghép lại như thế. Một nửa từ da, một nửa từ mắt người khác.
+Cái bóng đèn tuýp đung đưa chớp tắt trên trần ấy, ở đầu câu chuyện tôi tả như thể chính mắt mình thấy. Thật ra tôi chỉ cảm được hơi nóng của nó đung đưa qua lại trên đầu, còn chuyện nó chớp tắt là Thiện Phục chép lại. Mọi thứ tôi tả ở đầu câu chuyện, tủ kính vỡ, lọ mực lăn lóc, con chim rỉ máu, đều ghép lại như thế, phần từ da mình, phần từ mắt người khác.
 
-> 01 giờ 11. Đàn em còn lại bỏ chạy ra ngõ. Mối chợ đen chạy ra theo, la hét gì đó với hai xe van.
+> 01 giờ 11. Đàn em còn lại bỏ chạy ra ngõ. Mối chợ đen chạy ra theo, la hét gì đó với 2 xe van.
 
----
-
-Mảnh vụn thứ hai tôi còn giữ được là bốn giọng.
-
-Trong khoảng không không mặt ấy, ở một chỗ rất sâu, rất xa, có bốn giọng đang gào lên.
+Mảnh vụn thứ hai tôi còn giữ được là 4 giọng. Ở một chỗ rất sâu, rất xa trong cái khoảng không không mặt ấy, 4 giọng đang gào lên.
 
 "Dừng lại!"
 
@@ -182,60 +174,40 @@ Trong khoảng không không mặt ấy, ở một chỗ rất sâu, rất xa, c
 
 "Ngươi nghe ta! Dừng lại!"
 
-Tôi nghe thấy chúng, nhưng nghe như người chìm dưới đáy giếng nghe tiếng gọi trên miệng giếng. Tiếng gào nào rơi xuống cũng chìm mất trước khi chạm được vào tôi. Tôi biết chúng đang cố kéo tôi lên.
+Tôi nghe thấy chúng, nhưng như người chìm dưới đáy giếng nghe tiếng gọi trên miệng giếng, tiếng nào rơi xuống cũng chìm mất trước khi chạm tới tôi. Tôi biết chúng đang cố kéo tôi lên, có điều tôi không muốn lên. Dưới ấy tôi khoẻ, chả cây tuýp sắt nào bắt tôi quỳ xuống được.
 
-Và tôi không muốn lên. Dưới ấy tôi khoẻ. Dưới ấy không có tuýp sắt nào làm tôi quỳ xuống được. Về sau nghĩ lại, đó là điều đáng sợ nhất của đêm ấy, và cũng là điều tôi nhớ lâu nhất.
+> 01 giờ 11. Đối tượng (cao gầy) lùi ra phía cửa. Lần đầu tiên thấy đối tượng có biểu hiện sợ hãi. Đối tượng mở miệng, phát ra tiếng khóc trẻ con.
 
----
-
-> 01 giờ 11. Đối tượng (gầy cao) lùi ra phía cửa. Lần đầu tiên thấy đối tượng có biểu hiện sợ hãi. Đối tượng mở miệng, phát ra tiếng khóc trẻ con.
-
-Tiếng khóc ấy, mười phút trước làm cả tiệm quỵ xuống, giờ không chạm được vào tôi. Tôi không có tai. Tôi chỉ cảm thấy không khí quanh gã rung lên lăn tăn, như mặt nước khi có con muỗi đậu.
+Tiếng khóc 10 phút trước làm cả tiệm quỵ xuống, giờ chẳng chạm được vào tôi, tôi làm gì còn tai. Tôi chỉ thấy không khí quanh gã rung lăn tăn, như mặt nước có con muỗi đậu.
 
 > 01 giờ 11. Thanh niên bước tới. Đối tượng vung vuốt. Thanh niên không tránh, vuốt trúng cánh tay trái thanh niên, không để lại vết.
 
-Tôi không nhớ đoạn này. Hầu Tử nhớ. Nó nói năm cái vuốt đen ấy cào vào cánh tay tôi, kêu "két" một tiếng như cào vào tấm tôn, rồi trượt đi. Trên tay tôi chỉ còn năm vệt trắng mờ, không rướm một giọt máu.
+Đoạn này tôi không nhớ, Hầu Tử thì nhớ. Nó bảo 5 cái vuốt đen ấy cào vào cánh tay tôi kêu "két" một tiếng như cào lên tấm tôn rồi trượt đi, trên tay tôi chỉ còn 5 vệt trắng mờ, không rướm một giọt máu.
 
 > 01 giờ 12. Thanh niên túm cổ đối tượng. Nhấc lên khỏi mặt đất.
 
-Và đây là mảnh vụn thứ ba. Mảnh tôi đã kể ở đầu câu chuyện.
+Đây là mảnh vụn thứ ba, cái mảnh tôi đã kể ở đầu câu chuyện. Tay tôi đang bóp cổ một đốm đỏ, đốm đỏ ấy vùng vẫy, hai chân đá loạn trong không khí. Tôi biết đấy là gã cao gầy, cổ gã nhỏ đến mức một bàn tay tôi vòng gần hết, chỉ cần siết thêm một chút nữa thôi.
 
-Tay tôi đang bóp cổ một đốm nóng. Đốm nóng ấy vùng vẫy, hai chân đá loạn trong không khí. Tôi biết nó là gã gầy cao. Tôi biết cổ gã nhỏ đến mức một bàn tay tôi vòng gần hết. Tôi biết chỉ cần siết thêm một chút nữa thôi.
+Trên cánh tay gã, chỗ con chim có sừng, có thứ gì ướt và nóng đang rỉ ra. Thiện Phục ghi lại: hình xăm trên cánh tay đối tượng chảy máu ở đúng hai con mắt chim, như con chim đang khóc ra máu.
 
-Trên cánh tay gã, chỗ con chim có sừng, có một thứ ướt và nóng đang rỉ ra. Người trên mái hiên ghi lại: hình xăm trên cánh tay đối tượng chảy máu ở đúng hai con mắt chim, như con chim đang khóc ra máu.
-
-Ở đâu đó dưới chân tôi, đốm nóng yếu ớt ấy cựa quậy. Hầu Tử tỉnh lại. Nó chống tay, ngóc đầu lên, gào tên tôi đến khản cổ. Nó kể, nó gào đến mức xương sườn gãy đau như có ai lấy dao khoét, mà nó vẫn gào.
-
-Tôi không nghe thấy.
-
-Tôi siết tay lại.
+Ở đâu đó dưới chân tôi, cái đốm đỏ yếu ớt kia cựa quậy. Hầu Tử tỉnh lại, chống tay ngóc đầu lên, gào tên tôi đến khản cổ. Nó kể nó gào đến mức chỗ xương sườn gãy đau như có ai lấy dao khoét, mà vẫn cứ gào. Tôi chẳng nghe thấy gì, tay vẫn siết lại.
 
 ---
 
-Ngoài ngõ, hai chiếc xe van rồ máy.
+Ngoài ngõ, 2 chiếc xe van rồ máy.
 
-Mối chợ đen, Lão Hầu kể lại, chạy ra đến xe thì mặt đã cắt không còn hột máu. Ông ta gào lên với thằng lái xe: "Đi! Đi! Đi ngay!" Thằng lái xe hỏi lại có chờ gã gầy cao không. Mối chợ đen tát nó một cái.
+Lão Hầu kể, mối chợ đen chạy ra tới xe thì mặt đã cắt không còn hột máu, gào lên với đứa đàn em cầm lái:
 
-Lão Hầu bị trói giật cánh khuỷu, nằm sấp trên sàn chiếc xe van thứ nhất, mặt áp xuống tấm thảm cao su hôi mùi xăng. Ông không nhìn thấy gì trong tiệm. Ông chỉ nghe thấy tiếng đổ vỡ, tiếng người la hét, tiếng khóc trẻ con rồi im bặt. Rồi tiếng cửa xe đóng sầm, tiếng động cơ gầm lên. Chiếc xe van giật lùi, bánh xe nghiến trên đá lát đường rít lên.
+"Đi! Đi! Đi ngay!"
 
-Ông nghĩ, ông kể, chắc thằng con ông chết rồi. Và ông sẽ chết ở dưới sông.
+Đứa cầm lái hỏi lại có chờ gã cao gầy không, bị ông ta tát cho một cái.
 
----
+Lão Hầu bị trói giật cánh khuỷu, nằm sấp trên sàn chiếc xe van thứ nhất, mặt áp xuống tấm thảm cao su hôi mùi xăng. Trong tiệm có gì ông không nhìn thấy, chỉ nghe tiếng đổ vỡ, tiếng người la hét, tiếng khóc trẻ con rồi im bặt. Rồi cửa xe đóng sầm, động cơ gầm lên, chiếc xe van giật lùi, bánh nghiến trên đá lát đường rít lên. Ông kể lúc ấy ông nghĩ thằng con chắc chết rồi, còn mình thì sẽ chết dưới sông.
 
-Gã gầy cao, trong tay tôi, đã thôi đá chân. Đốm nóng của gã nhạt dần, nhạt dần.
+Gã cao gầy trong tay tôi đã thôi đá chân, đốm đỏ của gã nhạt dần, nhạt dần. 4 giọng ở miệng giếng vẫn gào, mỗi lúc một xa.
 
-Bốn giọng dưới miệng giếng vẫn gào. Ngày càng xa.
+Rồi có một âm thanh lọt được vào khoảng không ấy. Tôi không có tai, tiếng Hầu Tử gào hay tiếng xe van rồ máy tôi đều không nghe được, vậy mà âm thanh ấy vẫn lọt vào, như mũi kim xuyên qua lớp sáp ong. Một tiếng chim hót, ngắn, trong vắt, như tiếng chim đầu tiên lúc trời vừa rạng. Nó xuyên thẳng xuống đáy giếng, và trong một khoảnh khắc rất ngắn, tôi nghe rõ 4 giọng gọi mình, gần như ngay bên tai.
 
-Rồi có một âm thanh lọt vào khoảng không ấy.
-
-Tôi không có tai. Tôi không nghe được tiếng Hầu Tử gào, không nghe được tiếng xe van rồ máy, không nghe được tiếng khóc trẻ con. Nhưng âm thanh ấy lọt vào, như một mũi kim xuyên qua lớp sáp ong.
-
-Một tiếng chim hót.
-
-Một tiếng ngắn, trong vắt, như tiếng chim đầu tiên lúc trời vừa rạng. Nó xuyên thẳng xuống đáy giếng, và trong một khoảnh khắc rất ngắn, tôi nghe rõ tiếng bốn giọng gọi tôi, gần như ngay bên tai.
-
-Và tôi cảm thấy, qua da, một đốm nóng mới.
-
-Nó không đứng trong tiệm. Nó ở trên cao, trên mái nhà đối diện. Rồi nó rơi xuống. Rơi thẳng xuống ngõ, nhẹ như một chiếc lá, nóng như một ngọn lửa.
+Cùng lúc ấy, qua da, tôi thấy một đốm đỏ mới. Nó không ở trong tiệm mà ở trên cao, trên mái nhà đối diện, rồi nó rơi thẳng xuống ngõ, nhẹ như một chiếc lá mà đỏ rực.
 
 Một ngọn lửa đang đi về phía tôi.

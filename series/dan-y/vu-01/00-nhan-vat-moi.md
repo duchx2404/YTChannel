@@ -33,15 +33,15 @@
 
 ### Đội bám gã Cổ Điêu đêm 0 (Cửu Xứ, "Đội 9"; 5 người)
 
-Tên và hiệu [CHỐT 2026-11-24]: trưởng đội **Bách Kiên** "Bạch Thủ"; trinh sát **Dương Phi** "Tuần Hải"; bám đuôi **Tang Tịch** "Thiện Phục"; thầy thuốc **Đỗ Lan** "Thập Thân" (nữ); **Ngô Thu Phương** "Linh Vũ". Ngoài đội: **Mai Thọ** "Tam Vĩ" (lão Mai); **Liễu Văn Uyên** "Tri Vạn" (lão Liễu). Trẻ mồ côi Dưỡng đường lấy họ theo cây trong sân.
+Tên và biệt danh [CHỐT 2026-11-24]: đội trưởng **Bách Kiên** "Bạch Thủ"; trinh sát **Dương Phi** "Tuần Hải"; bám đuôi **Tang Tịch** "Thiện Phục"; thầy thuốc **Đỗ Lan** "Y Giả" (nữ); **Ngô Thu Phương** "Linh Vũ". Ngoài đội: **Mai Thọ** "Tam Vĩ" (lão Mai); **Liễu Văn Uyên** "Tri Vạn" (lão Liễu). Trẻ mồ côi Dưỡng đường lấy họ theo cây trong sân.
 
 | Vai trong đội | Hình xăm | Nguyên văn SHK | Năng lực trong truyện |
 |---|---|---|---|
-| **Trưởng đội** | **Thiên Cẩu** (天狗) | Tây Sơn Kinh: "như mèo rừng, đầu trắng… trừ được điều hung" | Đánh hơi người mang hung thú; khắc chế hung thú |
+| **Đội trưởng** | **Thiên Cẩu** (天狗) | Tây Sơn Kinh: "như mèo rừng, đầu trắng… trừ được điều hung" | Đánh hơi người mang hung thú; khắc chế hung thú |
 | **Trinh sát, lái xe** | **Anh Chiêu** (英招) | Tây Sơn Kinh: "thân ngựa, mặt người, vằn hổ, cánh chim, đi tuần khắp bốn biển" | Tốc độ |
 | **Bám đuôi, ẩn nấp** | **Mạnh Cực** (孟极) | Bắc Sơn Kinh: "như báo, trán có vằn, mình trắng… giỏi ẩn nấp" | Nấp, theo dõi không bị phát hiện |
 | **Thầy thuốc** | **Hà La Ngư** (何罗鱼) | Bắc Sơn Kinh: "một đầu mười thân… ăn vào khỏi ung nhọt" | Chữa thương |
-| **Thành viên trẻ nhất** | **Phượng cầu Hoàng đồ** (bộ đồ hình) | Ngô Thu Phương, đã chốt | Thiên tài: 18 tuổi đã mang trọn một bộ đồ hình; người duy nhất đỡ được Đế Giang |
+| **Sinh viên thực tập** (đại học của Dưỡng đường, chưa là đội viên chính thức) | **Phượng cầu Hoàng đồ** (bộ đồ hình) | Ngô Thu Phương, đã chốt | Thiên tài: 18 tuổi đã mang trọn một bộ đồ hình; người duy nhất đỡ được Đế Giang |
 
 ### Ngoài đội
 

@@ -2,269 +2,191 @@
 
 > Vụ 1 · Ngày 0, 23 giờ 51, đúng giây phút bức đồ trọn · nhiều nơi trong Huyền Kinh, một con sông, Hồng Kông · [BẢN VIẾT]
 
-## Chương 1: Hai mươi ba giờ năm mốt
+## Chương 1: 23 giờ 51
 
-Đêm ấy tôi nằm sốt trong phòng sau tiệm Phúc Mãn, nhìn vết ố trên trần, nghĩ chắc mai là hết.
+Đêm ấy, tôi sốt 39.5 độ. Nằm ở phòng sau tiệm Phúc Mãn, mắt dán lên mấy vết ố trên trần, đinh ninh sáng mai là hết.
 
-Tôi không biết rằng cùng giây phút Hầu Tử kéo nốt đường kim cuối cùng trên lưng tôi, cả thành phố Huyền Kinh, và cả những nơi rất xa Huyền Kinh, đã có rất nhiều người không ngủ được.
+Tôi đâu biết đúng lúc Hầu Tử kéo nốt đường kim cuối cùng trên lưng tôi, khắp Huyền Kinh, cả những nơi cách Huyền Kinh xa lắc xa lơ, có bao nhiêu người mất ngủ.
 
-Mãi rất nhiều năm sau, tôi mới ghép lại được những gì đã xảy ra trong thành phố đúng giây phút ấy. Có chuyện tôi đọc được trong hồ sơ. Có chuyện chính người trong cuộc kể lại cho tôi. Có chuyện tôi chỉ đoán.
-
-Tôi kể theo thứ tự mà về sau tôi hiểu được. Đêm ấy có những người không ngủ được vì sướng, và những người không ngủ được vì sợ.
+Những gì xảy ra trong thành phố đúng giây phút ấy, phải nhiều năm sau tôi mới ghép lại được. Có chuyện tôi đọc trong hồ sơ, có chuyện chính người trong cuộc kể lại cho tôi, có chuyện tôi chỉ đoán. Tôi kể theo thứ tự mà về sau tôi hiểu ra. Đêm ấy có người mất ngủ vì sướng, có người mất ngủ vì sợ.
 
 ---
 
-Phía bắc thành Huyền Kinh, khu Bắc Quan, có một xưởng mì sợi bỏ hoang. Tầng trên là máy cán bột gỉ sét, bao tải rách phủ bụi trắng. Tầng hầm, nếu biết đường xuống, là một sòng bạc.
+Phía bắc thành Huyền Kinh, khu Bắc Quan, có một xưởng mì sợi bỏ hoang. Tầng trên toàn máy cán bột gỉ sét với bao tải rách phủ bụi trắng, còn tầng hầm, ai biết lối xuống thì biết, là một sòng bạc.
 
-Đêm ấy sòng bạc đông. Mười mấy cái bàn kê sát nhau dưới những bóng đèn vàng treo trần, khói thuốc đặc đến mức đứng đầu phòng không nhìn thấy cuối phòng. Đàn ông cởi trần, mồ hôi nhễ nhại, đập bài xuống mặt bàn, chửi thề, cười, khóc. Ba tên bảo kê to như hộ pháp đứng chắn ở chân cầu thang, khoanh tay.
+Đêm ấy sòng đông. Mười mấy cái bàn kê sát nhau dưới mấy bóng đèn vàng treo trần, khói thuốc đặc đến mức đứng đầu phòng không trông thấy cuối phòng. Đàn ông cởi trần, mồ hôi nhễ nhại, đập bài chan chát, chửi bới om sòm. 3 tên bảo kê to như hộ pháp khoanh tay đứng chắn chân cầu thang.
 
-Ở bàn xúc xắc trong cùng, có một người đàn ông đang thua.
+Ở bàn xúc xắc trong cùng có một người đàn ông đang thua. Hồ sơ về sau ghi rõ tên tuổi ông ta, nhưng tên tuổi thì chẳng quan trọng. Ông ta ngoài 40, làm nghề mổ lợn ở chợ Bắc Quan, nợ 3 sòng bạc, trên ngực trái có một hình xăm lậu xăm ở tiệm vỉa hè nào đó ngoài ga xe lửa: một con thú quái gở mình trâu, lông đỏ, mặt người, bốn chân là chân ngựa. Ông ta bảo với mọi người là xăm cái này cho có sức, mổ lợn không mỏi tay. Con thú ấy tên gì thì ông ta chịu, chắc người xăm cho ông ta cũng chả biết.
 
-Hồ sơ về sau chép rõ tên tuổi người này, nhưng tên tuổi ông ta không quan trọng. Chỉ cần biết ông ta ngoài bốn mươi, làm nghề mổ lợn ở chợ Bắc Quan, nợ ba sòng bạc, và trên ngực trái có một hình xăm lậu, xăm ở một tiệm vỉa hè nào đó ngoài ga xe lửa. Một con thú kỳ quái, mình trâu, lông đỏ, mặt người, bốn chân là chân ngựa. Ông ta bảo người ta rằng xăm cái này cho có sức, mổ lợn không mỏi tay. Ông ta không biết con thú ấy tên gì. Người xăm cho ông ta có lẽ cũng không biết.
+Nó tên là **Yết Dữ**. Sơn Hải Kinh chép:
 
-Về sau tôi mới biết tên nó: **Yết Dữ**. Sơn Hải Kinh chép: "như trâu, mình đỏ, mặt người, chân ngựa, tiếng như trẻ con, ăn thịt người."
+"Như trâu, mình đỏ, mặt người, chân ngựa, tiếng như trẻ con, ăn thịt người."
 
-Đêm ấy ông ta đã thua sạch. Tiền mang theo, tiền vay, cả cái đồng hồ đeo tay. Ông ta ngồi đó, mắt đỏ ngầu, nhìn ba con xúc xắc trong bát.
+Đêm ấy ông ta thua sạch, tiền mang theo, tiền vay, cả cái đồng hồ đeo tay cũng đi nốt. Ông ta ngồi đấy, mắt đỏ ngầu, nhìn trừng trừng 3 con xúc xắc trong bát.
 
-Đúng hai mươi ba giờ năm mươi mốt phút, ông ta bật cười.
+Đúng 23 giờ 51 phút, ông ta bật cười. Tiếng cười the thé, cao vút, chẳng giống tiếng người lớn, nghe như trẻ con đang khóc dở lại cười.
 
-Một tiếng cười the thé, cao vút, không giống tiếng người lớn. Giống tiếng một đứa trẻ con đang khóc mà lại cười.
+Người ngồi cạnh quay sang nhìn. Ông ta cứ cười mãi, nước mắt chảy ròng ròng, tay đập bồm bộp xuống mặt bàn. Rồi ông ta đứng dậy, hai tay nắm mép bàn xúc xắc, bàn gỗ lim dày cộp, 4 người khiêng chưa chắc đã nổi, lật ngửa lên như lật cái chiếu. Xúc xắc, tiền, bát, chén văng tứ tung.
 
-Người ngồi cạnh ông ta quay sang. Ông ta vẫn cười, cười mãi, nước mắt chảy ròng ròng, tay đập xuống mặt bàn. Rồi ông ta đứng dậy, hai tay nắm lấy mép bàn xúc xắc, bàn gỗ lim dày, bốn người khiêng chưa chắc đã nổi, và lật ngửa nó lên như lật một cái chiếu.
+3 tên bảo kê lao vào. Ông ta quay lại, cúi đầu húc thẳng vào tên thứ nhất như trâu húc, tên ấy bay ngược ra đập vào tường, rơi xuống rồi nằm luôn. Tên thứ hai vung gậy sắt đập trúng vai ông ta, gậy cong đi mà ông ta chẳng hề kêu đau, túm cổ áo hắn quăng qua đầu. Tên thứ ba thấy thế thì quay đầu chạy biến lên cầu thang.
 
-Xúc xắc, tiền, bát, chén bay tứ tung.
+Cả sòng gào thét, chen nhau tháo chạy. Người đàn ông mổ lợn đứng giữa đống đổ nát, ngực phập phồng, con trâu mặt người trên ngực trái đỏ rực như vừa được tô lại bằng máu tươi. Ông ta vẫn cười, vẫn cái tiếng the thé ấy.
 
-Ba tên bảo kê lao tới. Người đàn ông mổ lợn quay lại, cúi đầu, húc thẳng vào tên đầu tiên như một con trâu húc. Tên bảo kê bay ngược ra sau, đập vào tường, rơi xuống, không dậy nữa. Tên thứ hai vung gậy sắt, gậy đập trúng vai ông ta, cong đi. Ông ta không đau. Ông ta túm lấy cổ áo tên ấy, quăng qua đầu. Tên thứ ba nhìn thấy, quay đầu chạy lên cầu thang.
+Theo lời mấy người còn nán lại, chừng 10 phút sau ông ta bỗng ngồi phịch xuống đất, ôm mặt, ngơ ngác như người vừa tỉnh cơn mơ, quay sang hỏi người bên cạnh:
 
-Cả sòng bạc gào thét, chen nhau chạy. Người đàn ông mổ lợn đứng giữa đống đổ nát, ngực phập phồng, trên ngực trái hình con trâu mặt người đỏ rực lên như vừa được tô lại bằng máu tươi. Ông ta vẫn cười, tiếng cười the thé như trẻ con khóc.
+"Tôi làm gì thế này?"
 
-Rồi, theo lời những người còn ở lại, chừng mười phút sau, ông ta bỗng ngồi phịch xuống đất, ôm mặt, ngơ ngác như người vừa tỉnh một cơn mơ, hỏi người bên cạnh: "Tôi làm gì thế này?"
+Trong trí nhớ của tôi, đó là lần đầu tiên ở Huyền Kinh người ta tận mắt thấy một hình xăm có sức mạnh. Báo hôm sau đưa tin:
 
-Đó là lần đầu tiên ở Huyền Kinh, trong ký ức của tôi, người ta thấy tận mắt một hình xăm có sức mạnh. Báo hôm sau đưa tin: "Ẩu đả tại tụ điểm cờ bạc, ba người bị thương." Không một dòng nào nhắc tới hình xăm.
+"Ẩu đả tại tụ điểm cờ bạc, 3 người bị thương."
 
-Vụ ấy, về sau có trong hồ sơ. Tôi được đọc. Trong hồ sơ có một dòng mà tôi nhớ mãi: "Đối tượng khai, lúc ấy thấy trong người vui sướng chưa từng có, như có ai đó vừa về nhà."
+Không một dòng nào nhắc tới hình xăm. Vụ ấy về sau có trong hồ sơ, tôi được đọc, trong đó có một dòng tôi nhớ mãi:
 
----
+"Đối tượng khai, lúc ấy thấy trong người vui sướng chưa từng có, như có ai đó vừa về nhà."
 
-Cùng lúc ấy, ở quán đêm góc chợ phía tây, gã gầy cao có con chim sừng trên cánh tay ngửa cổ cười.
+Cùng lúc ấy, ở quán đêm góc chợ phía tây, gã cao gầy có con chim sừng trên cánh tay cũng ngửa cổ cười. Chuyện này tôi kể rồi, ở đây chỉ nói thêm là gã cười y một kiểu với người mổ lợn ở Bắc Quan. 2 người cách nhau gần 5 cây số, chưa từng biết mặt nhau, mà cười đúng cùng một giây.
 
-Tôi đã kể chuyện này rồi. Ở đây chỉ nói thêm một điều: gã cười cùng một kiểu với người đàn ông mổ lợn ở Bắc Quan. Hai người cách nhau gần năm cây số, chưa từng biết mặt nhau, mà cười đúng cùng một giây.
-
-Những người mang hung thú trên người, đêm ấy, đều cười như vậy.
-
-Không phải tất cả. Về sau tôi mới biết, chỉ những người có hình xăm dị liệu, những người như gã gầy cao, như người đàn ông mổ lợn may mắn hay xui xẻo xăm phải thứ mực có dị liệu thật ở cái tiệm vỉa hè nào đó, mới cảm thấy. Còn hàng nghìn người xăm rồng xăm hổ bằng mực thường ở Huyền Kinh năm ấy, họ ngủ ngon lành, không biết gì.
-
-Phe hung thú, đêm ấy, hưng phấn. Như một đàn chó hoang nghe tiếng chủ cũ huýt sáo ở đầu làng.
+Đêm ấy ai mang hung thú trên người cũng cười như thế, có điều chỉ những người xăm bằng dị liệu thật, như gã cao gầy, như ông hàng thịt kia may hay xui mà gặp đúng thứ mực có dị liệu ở cái tiệm vỉa hè nào đó. Còn hàng nghìn người xăm rồng xăm hổ bằng mực thường ở Huyền Kinh năm ấy thì vẫn ngủ say, chẳng hay biết gì. Phe hung thú đêm ấy rạo rực cả lên, chẳng khác gì đàn chó hoang nghe chủ cũ huýt sáo ở đầu làng.
 
 ---
 
-Phe còn lại thì không ngủ được vì một lý do khác.
+Phe bên kia thì mất ngủ vì lẽ khác.
 
-Ở phía bắc thành, có một khu nhà tường gạch đỏ ba tầng, nằm khuất sau một hàng ngô đồng cổ thụ. Ngoài cổng treo biển của một cơ quan nhà nước, cái tên dài đến mức người đi đường chẳng ai đọc hết. Bên trong, tầng ba, là khu ký túc của những người mà về sau tôi sẽ gọi là đồng đội.
+Phía bắc thành có một khu nhà 3 tầng tường gạch đỏ, khuất sau hàng ngô đồng cổ thụ. Đấy là ký túc xá nữ của một trường đại học, biển trường ngoài cổng tên dài đến mức người qua đường chẳng ai buồn đọc hết, mà đọc hết cũng chẳng biết trường ấy dạy gì. Trong ấy có những người mà về sau tôi gọi là đồng đội. Hồi ấy tôi còn chưa biết trên đời có họ.
 
-Lúc ấy, tôi chưa biết họ tồn tại.
+23 giờ 51 phút, trong căn phòng 4 người cuối hành lang tầng 3, một cô gái 18 tuổi choàng tỉnh, ngồi bật dậy trên giường, thở dốc. Phòng tối, chỉ có ánh đèn đường lọt qua khe rèm in một vệt xiên lên bức tường vôi trắng. 3 cô bạn cùng phòng cũng đã ngồi dậy cả, cùng năm học, cùng tuổi, lớn lên với nhau từ bé, chẳng ai nói câu nào. Bàn học của cô có chồng sách xếp thẳng từng mép, một cốc nước, một cái đồng hồ báo thức, ngoài ra chẳng có gì, gọn như bàn của lính.
 
-Hai mươi ba giờ năm mươi mốt phút, trong một căn phòng nhỏ cuối hành lang tầng ba, một cô gái mười tám tuổi bừng mắt tỉnh dậy.
+Cô đặt tay lên vai rồi vòng ra sau lưng. Lưng cô nóng hầm hập từ dưới da lên, đúng chỗ có hình xăm, trong khi trời đêm đã dịu từ lâu. Cô xăm kín lưng 2 con chim lớn quấn lấy nhau, một trống một mái, lông đuôi dài rủ tới tận thắt lưng. Người trong tổ chức gọi bức ấy là **Phượng cầu Hoàng đồ**. Lúc này cả bức đồ nóng âm ỉ, căng tức, giống cái oi của buổi chiều sắp đổ giông, dù ngoài cửa sổ trời vẫn đầy sao.
 
-Cô ngồi bật dậy trên giường, thở gấp. Căn phòng tối, chỉ có ánh đèn đường lọt qua khe rèm, vẽ một vệt sáng xiên lên bức tường quét vôi trắng. Trên bàn học là một chồng sách xếp ngay ngắn đến từng mép, một cốc nước, một cái đồng hồ báo thức. Không có gì khác. Căn phòng ngăn nắp như phòng của một người lính.
+Người ta gọi cô là Linh Vũ, còn tên thật thì đến lúc tôi sẽ nói. Mãi sau này cô mới kể với tôi, đêm ấy cô ngồi nguyên trên giường đến sáng, không nằm xuống lần nào.
 
-Cô đặt tay lên vai, rồi vòng ra sau lưng.
+Cả tầng 3 đêm ấy chẳng ai ngủ được. Phòng này mở cửa, phòng kia mở cửa, mấy cô sinh viên ra hành lang tựa lan can nhìn nhau. Ai mang hình thần thú cũng bồn chồn y như nhau. Có người đi tới đi lui, có người ôm gối ngồi bệt ở đầu cầu thang, lâu lâu lại ngoái ra cửa sổ như đang chờ ai gõ cửa. Chờ cái gì, ở đâu, thì chẳng ai biết.
 
-Lưng cô nóng.
+Tầng 1 có phòng trực của nhà trường, sáng đèn suốt đêm. Sổ trực đêm ấy, về sau tôi được đọc, ghi thế này:
 
-Không phải nóng vì trời. Nóng từ bên trong da, từ chỗ có hình xăm. Cô có một hình xăm kín lưng, hai con chim lớn quấn lấy nhau, một trống một mái, lông đuôi dài rủ xuống tận thắt lưng. Người trong tổ chức gọi bức ấy là **Phượng cầu Hoàng đồ**. Lúc ấy, cả bức đồ trên lưng cô nóng âm ỉ, căng tức, giống cái oi của buổi chiều trước một trận giông lớn, dù ngoài cửa sổ trời vẫn còn đầy sao.
-
-Về sau tôi biết người ta gọi cô là Linh Vũ. Tên thật của cô, đến lúc tôi sẽ nói. Rất lâu sau này, cô mới kể với tôi rằng đêm ấy cô ngồi trên giường đến sáng, không nằm xuống nữa.
-
-Cô không phải người duy nhất.
-
-Cả tầng ba khu ký túc đêm ấy không ai ngủ được. Cửa phòng này mở, cửa phòng kia mở. Người ta ra hành lang, đứng tựa lan can, nhìn nhau. Ai cũng mang một hình thần thú trên người, và ai cũng bồn chồn như nhau. Có người đi đi lại lại. Có người đứng hút thuốc liền ba điếu. Một anh thanh niên ngồi bệt ở đầu cầu thang, hai tay ôm gối, cứ một lúc lại ngoái nhìn ra cửa sổ, như chờ ai gõ cửa.
-
-Nhưng không ai biết mình đang chờ cái gì, ở đâu.
-
----
-
-Tầng một của toà nhà ấy có một phòng trực, sáng đèn suốt đêm.
-
-Người trực đêm ấy, theo sổ trực về sau tôi được đọc, đã ghi lại thế này:
-
-> 23 giờ 51. Toàn bộ nhân viên mang hình có cảm ứng bất thường cùng lúc. Mức độ: mạnh. Tính chất: bồn chồn, bất an. Nguồn: không xác định. Hướng: không xác định.
+> 23 giờ 51. Toàn bộ người mang hình trong khu có cảm ứng bất thường cùng lúc. Mức độ: mạnh. Tính chất: bồn chồn, bất an. Nguồn: không xác định. Hướng: không xác định.
 >
-> 00 giờ 10. Đã báo lên trên. Chờ chỉ thị.
+> 23 giờ 59. Đã báo lên trên. Chờ chỉ thị.
 
-Không xác định. Không xác định.
+2 chữ "không xác định" bị gạch chân 2 lần.
 
-Hai chữ ấy được gạch chân hai lần.
-
-Họ có hàng trăm người mang thần thú. Họ có kho dị liệu, có thợ xăm giỏi nhất, có quyền điều cả quân đội. Nhưng đêm ấy, không một người mang thần thú nào biết thứ vừa thức giấc kia đang nằm ở đâu. Về sau tôi mới biết, cả thiên hạ chỉ có bốn người định vị được nó.
-
-Và không ai trong bốn người ấy đứng về phía họ.
+Trong tay họ có hàng trăm người mang thần thú, có kho dị liệu, có thợ xăm giỏi nhất, có quyền điều cả quân đội, vậy mà đêm ấy không một ai biết thứ vừa thức giấc kia nằm ở đâu. Cả thiên hạ chỉ có 4 người định vị được nó, mà 4 người ấy chẳng ai đứng về phía họ.
 
 ---
 
-Cuối dãy phố thứ ba của chợ đồ cổ, trên căn gác gỗ phía sau cái sạp nhỏ nhất chợ, lão Mai ngồi dậy.
+Cuối dãy phố thứ ba của chợ đồ cổ, trên căn gác gỗ sau cái sạp nhỏ nhất chợ, lão Mai ngồi dậy.
 
-Lão không bật đèn. Lão mò tìm bao diêm trên bàn, quẹt một que, châm điếu thuốc lá cuốn. Ánh lửa vàng loé lên một giây, chiếu sáng con mắt đục trắng như sữa của lão, rồi tắt.
+Lão không bật đèn, mò bao diêm trên bàn, quẹt một que châm điếu thuốc lá cuốn. Ánh lửa vàng loé lên 1 giây, soi con mắt đục trắng như sữa của lão, rồi tắt. Lão ngồi bên cửa sổ hút thuốc, nhìn ra dãy mái ngói chợ đồ cổ chìm trong bóng tối.
 
-Lão ngồi bên cửa sổ, hút thuốc, nhìn ra cả dãy mái ngói chợ đồ cổ chìm trong bóng tối.
+Chó cả khu chợ vừa sủa rộ lên rồi im bặt. Lão nghe thấy, mà còn nghe được nhiều hơn thế. Lão nghiêng con mắt đục về phía cửa sổ như người khác nghiêng tai: tiếng trẻ con khóc cách 3 con phố, tiếng cửa sổ nhà ai đóng sầm, tiếng xe tải rì rì trên đường vành đai, đến tiếng tim chính lão đập cũng nghe rõ mồn một.
 
-Ngoài kia, chó cả khu chợ vừa đồng loạt sủa rồi im. Lão nghe được tiếng sủa ấy. Lão còn nghe được nhiều hơn thế. Lão nghiêng đầu, nghiêng con mắt đục về phía cửa sổ, như người khác nghiêng tai. Tiếng một đứa trẻ khóc cách ba con phố. Tiếng một cánh cửa sổ đóng sầm. Tiếng một chiếc xe tải chạy trên đường vành đai. Tiếng tim lão đập.
+Lão biết có chuyện lớn, chỉ không biết ở đâu. Lão ngồi thế đến sáng, hút hết nửa bao thuốc, sáng ra dọn hàng muộn hơn mọi ngày nửa tiếng. Chuyện này về sau chính lão kể cho tôi, cũng vào một buổi trưa, bên một bát mì.
 
-Lão biết có chuyện. Một chuyện rất lớn.
+## Chương 2: 4 ngọn đèn
 
-Lão không biết ở đâu.
+4 người định vị được nó, tôi kể lần lượt từng người.
 
-Lão ngồi như thế đến sáng, hút hết nửa bao thuốc. Sáng hôm sau, lão dọn hàng muộn hơn mọi ngày nửa tiếng. Chuyện này, mãi về sau, chính lão kể cho tôi, trong một buổi trưa, cũng bên một bát mì.
-
-## Chương 2: Bốn ngọn đèn
-
-Bốn người ấy, tôi sẽ kể từng người.
-
-Họ ở bốn nơi khác nhau, cách nhau hàng trăm, hàng nghìn cây số. Họ không ưa nhau, không tin nhau, mỗi người đều mong ba người kia chết trước mình. Nhưng đêm ấy, cùng một giây, cả bốn người đều quay đầu về cùng một hướng.
-
-Về Huyền Kinh.
+Họ ở 4 nơi, cách nhau hàng trăm hàng nghìn cây số, chẳng ưa gì nhau, chẳng tin gì nhau, ai cũng mong 3 người kia chết trước mình. Vậy mà đêm ấy, cả 4 cùng lúc quay đầu về một hướng, Huyền Kinh.
 
 ---
 
-Người thứ nhất ngồi trong một thư phòng cổ.
+Người thứ nhất ngồi trong một thư phòng cổ. Thư phòng ấy ở đâu thì đến giờ tôi vẫn không biết chắc, chỉ biết nó cũ lắm: tường dán giấy dó đã ngả màu, kệ sách cao chạm trần chất đầy sách đóng chỉ, ngọn đèn dầu trên án thư gỗ tử đàn, khói trầm bay lờ lững.
 
-Tôi không biết thư phòng ấy ở đâu. Đến tận bây giờ tôi vẫn không biết chắc. Tôi chỉ biết nó cũ, rất cũ, tường dán giấy dó đã ngả màu, kệ sách cao đến trần chất đầy sách đóng chỉ, đèn dầu thắp trên án thư gỗ tử đàn, khói hương trầm bay lững lờ.
+Một ông già ngồi sau án thư, lưng thẳng như thước kẻ, tay cầm bút lông chép sử. Ông ta tên **Thượng Quan Lục**, tự Vấn Thiên.
 
-Một ông già ngồi sau án thư, lưng thẳng như cây thước, tay cầm bút lông, đang chép sử.
+Tôi đoán lúc ấy ông ta đang chép dở một trang. Nói là đoán vì chẳng ai ở trong căn phòng ấy kể lại cho tôi cả. Có điều một chuyện thì tôi chắc: đúng đêm ấy ông ta đã viết một dòng, vì về sau chính tay tôi cầm một mảnh giấy có cùng nét chữ ấy.
 
-Tên ông ta là **Thượng Quan Lục**, tự Vấn Thiên.
-
-Lúc ấy, theo tôi đoán, ông ta đang chép dở một trang. Tôi nói "đoán", vì không ai ở trong căn phòng ấy kể lại cho tôi cả. Nhưng tôi biết chắc một điều: đúng đêm ấy, ông ta đã viết một dòng. Vì về sau, chính tôi được cầm trong tay một mảnh giấy có cùng nét chữ ấy.
-
-Hai mươi ba giờ năm mươi mốt phút, cây bút lông rơi khỏi tay ông ta, lăn trên mặt giấy, để lại một vệt mực dài.
-
-Ông ta không nhặt bút lên ngay. Ông ta ngồi im, hai mắt nhắm lại, như người đang lắng nghe một tiếng chuông rất xa. Rất lâu. Rồi ông ta mở mắt, nhặt cây bút, chấm mực, và viết vào giữa trang giấy bốn chữ triện, nét chữ cứng như dao khắc:
+23 giờ 51 phút, cây bút lông rơi khỏi tay ông ta, lăn trên mặt giấy, kéo thành một vệt mực dài. Ông ta không nhặt lên ngay mà ngồi im, nhắm mắt, như đang nghe một hồi chuông ở rất xa. Lâu lắm ông ta mới mở mắt, nhặt bút, chấm mực, viết vào giữa trang 4 chữ triện, nét cứng như dao khắc:
 
 **Trung Thổ hữu chủ.**
 
-Trung Thổ đã có chủ.
-
-Rồi ông ta mỉm cười. Một nụ cười hiền hậu, như một người hầu già chờ đã rất nhiều năm, cuối cùng nghe tin chủ nhân trở về.
-
-Trong bốn người, Thượng Quan Lục là người duy nhất trung thành với nó.
+Nghĩa là Trung Thổ đã có chủ. Viết xong ông ta mỉm cười, nụ cười hiền hậu của một lão gia nhân chờ bao nhiêu năm, cuối cùng cũng nghe tin chủ về. Trong 4 người, Thượng Quan Lục là người duy nhất trung thành với nó.
 
 ---
 
-Người thứ hai đứng trên một chiếc thuyền.
+Người thứ hai đứng trên một chiếc thuyền gỗ lớn mui thấp, neo giữa một con sông rộng đến mức đêm tối không thấy bờ bên kia. Trên mui treo một ngọn đèn bão lắc lư. Mặt sông đen kịt, phẳng lặng, chỉ có tiếng nước vỗ nhẹ vào mạn thuyền. Một người đàn ông chắp tay sau lưng đứng ở mũi thuyền, nhìn xuống nước. Ông ta tên **Hồng Cửu**.
 
-Một chiếc thuyền gỗ lớn, mui thấp, neo giữa một con sông rộng đến mức đêm tối không nhìn thấy bờ bên kia. Trên mui thuyền treo một ngọn đèn bão lắc lư. Mặt sông đen như mực, phẳng lặng, chỉ có tiếng nước vỗ nhẹ vào mạn thuyền.
+Chuyện trên thuyền đêm ấy, sau này tôi nghe lại từ một người đứng trên chính chiếc thuyền ấy. Người đó kể, đúng giây phút ấy, cả một vòng nước quanh thuyền rộng chừng 30 mét bỗng sủi lên lục bục như nồi canh sôi, bọt trắng xoá, mùi tanh nồng bốc lên, cá chết nổi lềnh bềnh, bụng trắng hếu. Thuyền chòng chành như có thứ gì to lắm vừa quẫy mình dưới đáy sông.
 
-Một người đàn ông đứng ở mũi thuyền, hai tay chắp sau lưng, nhìn xuống nước.
+Hồng Cửu đứng im, không bám vào đâu, mắt nhìn về phía bắc, phía Huyền Kinh cách đấy mấy trăm cây số. Rồi ông ta nói với một người nào đó đứng trong bóng tối sau mui thuyền, đầu không quay lại:
 
-Tên ông ta là **Hồng Cửu**.
+"Tìm và giết nó. Tao không muốn nghe thấy tin nó tỉnh lại."
 
-Câu chuyện trên chiếc thuyền đêm ấy, về sau tôi được nghe lại từ một người đã đứng trên chính chiếc thuyền ấy. Người đó kể, đúng giây phút ấy, mặt sông quanh thuyền bỗng sủi bọt.
-
-Không phải một chỗ. Cả một vòng tròn quanh thuyền, rộng chừng ba chục mét, nước sủi lên lục bục như nồi canh đang sôi, bọt trắng xoá, mùi tanh nồng bốc lên. Cá chết nổi lềnh bềnh, bụng trắng hếu. Chiếc thuyền chòng chành như có cái gì to lớn vừa quẫy mình dưới đáy sông.
-
-Hồng Cửu đứng im, không bám vào đâu. Ông ta nhìn về phía bắc, nơi lẽ ra là Huyền Kinh, cách đó mấy trăm cây số.
-
-Rồi ông ta nói, không quay lại, với một người nào đó đứng trong bóng tối sau mui thuyền:
-
-"Tìm nó. Giết trước khi nó tỉnh."
-
-Nước sông thôi sủi. Cá chết trôi dần đi theo dòng.
-
-Hồng Cửu không muốn thứ vừa thức giấc kia trở lại ngôi vua. Ông ta muốn giết nó, rồi tự mình ngồi lên cái ngôi ấy.
+Nước sông thôi sủi, cá chết trôi dần theo dòng. Hồng Cửu không muốn thứ vừa thức giấc kia trở lại ngôi vua, ông ta muốn giết nó rồi tự mình ngồi lên cái ngôi ấy.
 
 ---
 
-Người thứ ba ở Hồng Kông.
+Người thứ ba ở Hồng Kông, trong một phòng mổ tư trên tầng 12 một toà nhà bên cảng Victoria. Đèn mổ trắng chói, mùi thuốc sát trùng nồng nặc, máy đo nhịp tim kêu tít tít đều đều. Ngoài cửa kính, đèn cả thành phố lấp lánh như một khay kim cương.
 
-Đó là một phòng mổ tư, tầng mười hai một toà nhà bên bờ cảng Victoria. Đèn mổ sáng trắng chói mắt. Mùi thuốc sát trùng. Tiếng máy đo nhịp tim kêu tít tít đều đặn. Ngoài cửa kính, đèn của cả thành phố lấp lánh như một khay kim cương.
+Một người phụ nữ mặc áo mổ xanh, đeo khẩu trang, đeo găng, đang cúi xuống bàn mổ. Bà ta tên **Ôn Như Cẩm**, bác sĩ ghép da có tiếng ở Hồng Kông. Nhà giàu tìm đến bà ta để xoá sẹo, xoá vết bỏng, xoá dấu vết của những năm tháng họ không muốn nhớ. Trên bàn mổ là một tấm da người mỏng, trắng, căng trên khung.
 
-Một người phụ nữ mặc áo mổ xanh, đeo khẩu trang, đeo găng, đang cúi xuống bàn mổ.
+Về đêm ấy ở Hồng Kông, tôi chỉ biết được đúng một câu và tin câu ấy là thật, phần còn lại là tôi đoán. Đúng giây phút ấy, lưỡi dao trong tay Ôn Như Cẩm khựng lại giữa chừng trên tấm da. Bà ta đứng im, đầu hơi nghiêng như con thú đánh hơi, rồi đặt dao xuống khay, tháo găng, quay sang cô y tá đứng cạnh:
 
-Tên bà ta là **Ôn Như Cẩm**. Ở Hồng Kông, bà ta là một bác sĩ ghép da có tiếng. Người giàu tìm đến bà ta để xoá sẹo, xoá vết bỏng, xoá dấu vết của những năm tháng không muốn nhớ.
+"Đặt vé đi Huyền Kinh. Chuyến sớm nhất."
 
-Trên bàn mổ là một tấm da. Một tấm da người, mỏng, trắng, căng trên khung.
+Cô y tá ngớ ra mấy giây, liếc xuống tấm da còn căng trên khung:
 
-Về đêm ấy ở Hồng Kông, tôi chỉ biết được một câu, và tôi tin câu ấy là thật. Phần còn lại, tôi đoán.
+"Còn ca này thì sao ạ? Lịch của bà kín đến hết tuần, sáng mai 2 ca, chiều có hẹn với khách bên Ma Cao."
 
-Đúng giây phút ấy, lưỡi dao mổ trong tay Ôn Như Cẩm khựng lại giữa chừng trên tấm da. Bà ta đứng im, đầu hơi nghiêng, như một con thú đang đánh hơi.
+Ôn Như Cẩm vừa cởi áo mổ vừa đi ra cửa, không quay lại:
 
-Rồi bà ta đặt dao xuống khay. Tháo găng. Quay sang cô y tá đứng cạnh.
+"Huỷ hết."
 
-"Đặt vé lên Huyền Kinh."
-
-Ôn Như Cẩm không muốn giết nó, cũng không muốn thờ nó. Bà ta muốn nó theo một cách khác. Cách mà mãi về sau tôi mới hiểu, và mỗi lần nghĩ lại, sống lưng tôi vẫn lạnh toát.
+Ôn Như Cẩm không muốn giết nó, cũng chẳng muốn thờ nó. Bà ta muốn nó theo một cách khác, cái cách mà mãi về sau tôi mới hiểu, đến giờ nghĩ lại sống lưng vẫn còn lạnh.
 
 ---
+
+Kể đến đấy thì người thẩm vấn lại giơ tay lên. Đây là lần thứ hai trong ngày ông ta ngắt lời tôi.
 
 "Khoan đã."
 
-Người đàn ông ngồi đối diện tôi giơ tay lên. Lần thứ hai trong ngày ông ta ngắt lời tôi.
+Lúc ấy đã gần trưa. Đèn huỳnh quang vẫn trắng như cũ, có điều ngoài hành lang đã nghe tiếng xe đẩy cơm hộp lách cách đi qua. Tôi nghĩ đến nửa cân ba chỉ của mình, chẳng biết giờ đang nằm trong tủ lạnh nhà ai. Cuốn sổ trước mặt ông ta đã kín 3 trang chữ.
 
-Phòng thẩm vấn đã gần trưa. Ánh đèn huỳnh quang vẫn trắng như cũ, nhưng ngoài hành lang đã có tiếng xe đẩy cơm hộp lách cách đi qua. Tôi nghĩ đến nửa cân thịt ba chỉ của tôi, không biết giờ đang nằm trong tủ lạnh của ai. Trước mặt ông ta, cuốn sổ đã kín ba trang chữ.
+Ông ta lật ngược lại mấy trang, đọc lướt, rồi nhìn tôi, gõ bút lên mặt sổ từng cái một:
 
-Ông ta lật ngược lại mấy trang, đọc lướt, rồi nhìn tôi.
+"Sòng bạc ở Bắc Quan. Khu ký túc nào đó. Thư phòng. Thuyền trên sông. Rồi cả Hồng Kông. Lúc ấy anh đang nằm sốt ở phòng sau một tiệm xăm. Mấy chuyện này anh ghép lại từ đâu ra?"
 
-"Một sòng bạc ở Bắc Quan. Một khu ký túc nào đó. Một thư phòng. Một chiếc thuyền trên sông. Hồng Kông." Ông ta gõ bút lên mặt sổ, từng cái một. "Anh lúc ấy đang nằm sốt trong phòng sau một tiệm xăm. Những chuyện này, anh ghép lại từ đâu?"
+Hỏi thế là trúng chỗ. Tôi đáp:
 
-Một câu hỏi đúng, như mọi câu hỏi của ông ta.
-
-"Có chuyện tôi được đọc trong hồ sơ," tôi nói. "Sòng bạc. Phòng trực. Có người ghi lại, có sổ sách, có chữ ký."
+"Có chuyện tôi đọc trong hồ sơ, sòng bạc với phòng trực. Có người ghi lại, có sổ sách, có chữ ký hẳn hoi."
 
 "Hồ sơ của ai?"
 
-Tôi nhìn cốc trà nguội trên bàn, không trả lời. Ông ta cũng không hỏi lại.
+Tôi nhìn cốc trà nguội trên bàn, không trả lời. Ông ta cũng không hỏi lại. Tôi nói tiếp:
 
-"Có chuyện chính người trong cuộc kể lại với tôi, nhiều năm sau," tôi nói tiếp. "Cô gái ở khu ký túc. Ông già ở chợ đồ cổ. Một người đã đứng trên chiếc thuyền ấy."
+"Có chuyện nhiều năm sau chính người trong cuộc kể với tôi. Cô gái ở khu ký túc, ông già ở chợ đồ cổ, một người đã đứng trên chiếc thuyền ấy."
 
-"Còn thư phòng? Còn Hồng Kông?" ông ta hỏi.
+"Thế còn thư phòng? Còn Hồng Kông?"
 
-"Thư phòng, tôi đoán. Hồng Kông, tôi biết đúng một câu. Còn lại là đoán."
+"Thư phòng là tôi đoán. Hồng Kông thì tôi biết đúng một câu, còn lại cũng đoán."
 
-Ông ta nhìn tôi rất lâu.
+Ông ta nhìn tôi rất lâu. Tôi nói thêm:
 
-"Chỗ nào tôi đoán," tôi nói, "tôi sẽ nói là đoán."
+"Chỗ nào tôi đoán, tôi sẽ nói là đoán."
 
-Ông ta im lặng thêm một lúc. Rồi ông ta gật đầu, chậm rãi, cúi xuống ghi một dòng vào sổ. Lần này ông ta không gạch chân.
+Ông ta im thêm một lúc, rồi chậm rãi gật đầu, cúi xuống ghi một dòng vào sổ. Lần này ông không gạch chân chữ nào. Tôi nghĩ đến lúc ấy ông ta mới tin tôi được một chút.
 
-Tôi nghĩ, đó là lần đầu tiên trong ngày, ông ta tin tôi được một chút.
+"Còn người thứ tư?"
 
-"Còn người thứ tư?" ông ta hỏi.
-
-"Người thứ tư," tôi nói, "là người tôi biết rõ nhất. Vì cái hộp gỗ ấy là của ông ta."
+"Người thứ tư là người tôi biết rõ nhất, vì cái hộp gỗ ấy là của ông ta."
 
 ---
 
-Người thứ tư nằm trong phòng khách sạn sang nhất Huyền Kinh.
+Người thứ tư ở trong khách sạn sang nhất Huyền Kinh, 18 tầng, mới xây bên đường vành đai, cả thành phố hồi ấy chỉ có mỗi cái này. Cửa xoay bằng kính, thang máy lồng kính chạy dọc mặt tiền, người gác cửa mặc đồng phục đỏ cài khuy đồng, dân Huyền Kinh đi ngang chỉ dám đứng ngoài ngước lên nhìn. Ông ta ở tầng 18, phòng tổng thống.
 
-Đó là một khách sạn mười tám tầng mới xây bên đường vành đai, cả thành phố lúc ấy chỉ có một cái, có cửa xoay bằng kính, có thang máy lồng kính chạy dọc mặt tiền, có người gác cửa mặc đồng phục đỏ cài khuy đồng. Người Huyền Kinh đi ngang qua chỉ dám đứng ngoài ngước nhìn.
+Đấy là một người đàn ông béo, ngồi trên chiếc sô pha da rộng như cái giường, trước mặt là cái bàn kính bày la liệt đồ ăn: vịt quay, chân giò hầm, cua hấp, bào ngư, nguyên một cái đầu lợn quay, mấy chai rượu ngoại đã khui. Đồ ăn đủ cho 20 người, ông ta ăn một mình.
 
-Tầng mười tám, phòng tổng thống.
+Ông ta béo đến mức sơ mi lụa căng ra ở từng hàng cúc, cổ ngấn 3 lớp mỡ, hai má xệ xuống chạm cằm. Hai bàn tay to bè, mười ngón như mười khúc dồi, đeo 7 cái nhẫn vàng. Ông ta ăn nhanh, ăn không ngơi, chẳng nhai mấy, xé thịt vịt bằng tay, hút tuỷ xương kêu sồn sột. Ông ta tên **Bào Hào**.
 
-Một người đàn ông béo ngồi trên chiếc sô pha da rộng như cái giường, trước mặt là một chiếc bàn kính bày la liệt đồ ăn. Vịt quay, chân giò hầm, cua hấp, bào ngư, một cái đầu lợn quay nguyên con, mấy chai rượu ngoại đã mở. Đồ ăn đủ cho hai chục người. Ông ta ăn một mình.
+Ông ta đến Huyền Kinh từ 3 hôm trước để tự tay nhận một món hàng, đặt qua một mối buôn chợ đen ở chợ đồ cổ, trả tiền trước, giá đủ mua cả cái khách sạn này. Đáng lẽ tối hôm trước người của ông ta đã nhận được hàng ở chợ đêm, nhưng thằng giao hàng bảo hàng chưa về, hẹn sang tối nay. Tối nay, đến giờ này, thằng giao hàng vẫn chưa thấy mặt.
 
-Ông ta béo đến mức chiếc sơ mi lụa căng ra từng hàng cúc, cổ ngấn ba lớp mỡ, hai má xệ xuống chạm cằm. Hai bàn tay to bè, mười ngón như mười khúc dồi, đeo bảy cái nhẫn vàng. Ông ta ăn nhanh, ăn liên tục, ăn không nhai kỹ, xé thịt vịt bằng tay, hút tuỷ xương kêu sồn sột.
+23 giờ 51 phút, Bào Hào đang đưa nửa cái chân giò lên miệng thì khựng lại. Cái chân giò rơi xuống bàn kính, lăn một vòng rồi rơi xuống thảm, ông ta cũng không nhặt. Ông ta ngồi im, hai mắt híp lại trong đống mỡ trên mặt, cái miệng bóng nhẫy dầu mỡ hơi há ra.
 
-Tên ông ta là **Bào Hào**.
+Ông ta cảm thấy nó. Ở đâu đó không xa, ngay trong thành phố này, có một thứ vừa thức dậy. Bảo là mở mắt thì không đúng, vì nó làm gì có mắt. Ông ta cảm được cả hướng của nó, như có một sợi chỉ vô hình kéo căng từ ngực ông ta về phía đông thành phố, chỗ khu chợ đồ cổ.
 
-Ông ta đến Huyền Kinh từ ba hôm trước, để tự tay nhận một món hàng. Món hàng đặt mua qua một mối buôn chợ đen ở chợ đồ cổ, trả tiền trước, giá đủ mua cả cái khách sạn này. Lẽ ra tối hôm trước, người của ông ta đã nhận được nó ở chợ đêm. Nhưng thằng giao hàng nói hàng chưa về. Hẹn tối nay. Tối nay, đến giờ này, thằng giao hàng vẫn chưa xuất hiện.
+Ông ta còn cảm được một chuyện nữa, chuyện làm 7 cái nhẫn vàng trên tay ông ta siết lại kêu ken két: thứ vừa thức dậy kia có mùi hàng của ông ta. Cái lọ ông ta trả bằng giá cả một khách sạn, đáng lẽ phải còn nguyên sáp niêm, nằm yên trong hộp gỗ cho đến khi tới tay ông ta, đã bị đứa nào đó mở ra, lại còn đem dùng.
 
-Hai mươi ba giờ năm mươi mốt phút, Bào Hào đang cầm nửa cái chân giò lên miệng.
-
-Ông ta dừng lại.
-
-Cái chân giò rơi xuống bàn kính, lăn một vòng, rơi xuống thảm. Ông ta không nhặt. Ông ta ngồi im, hai mắt híp lại trong đống mỡ trên mặt, cái miệng dính đầy dầu mỡ hơi há ra.
-
-Ông ta cảm thấy nó.
-
-Ở đâu đó, không xa, trong chính thành phố này, có một thứ vừa mở mắt. Không, không phải mở mắt. Nó không có mắt. Một thứ vừa thức dậy. Ông ta cảm được hướng của nó, như có một sợi chỉ vô hình kéo căng từ ngực ông ta về phía đông thành phố, nơi có khu chợ đồ cổ.
-
-Và ông ta cảm được một điều nữa. Điều khiến bảy cái nhẫn vàng trên tay ông ta siết lại, kêu ken két.
-
-Thứ vừa thức dậy kia có mùi hàng của ông ta. Cái lọ ông ta trả bằng giá cả một khách sạn, lẽ ra phải còn nguyên sáp niêm, nằm yên trong hộp gỗ cho đến khi tới tay ông ta, đã bị ai đó mở ra, và đã bị dùng.
-
-Bào Hào rút khăn ăn, lau miệng, lau từng ngón tay một, chậm rãi. Rồi ông ta với lấy chiếc điện thoại trên bàn đầu giường, chiếc điện thoại bàn màu đỏ của phòng tổng thống, nhấc ống nghe, quay một số.
-
-Đầu bên kia đổ chuông ba tiếng, rồi có người nhấc máy, giọng ngái ngủ.
+Bào Hào rút khăn ăn lau miệng, rồi chậm rãi lau từng ngón tay. Xong ông ta với lấy chiếc điện thoại bàn màu đỏ của phòng tổng thống ở đầu giường, nhấc ống nghe, quay số. Đầu bên kia đổ 3 hồi chuông mới có người nhấc máy, giọng còn ngái ngủ.
 
 Bào Hào nói, giọng nhỏ, đều, không lên không xuống:
 

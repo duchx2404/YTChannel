@@ -4,13 +4,14 @@
     {
       "name": "Hồ sơ series",
       "docs": [
-        { "id": "ho-so", "title": "Hồ sơ thế giới và nhân vật", "file": "docs/ho-so.md" }
+        { "id": "ho-so", "title": "Hồ sơ thế giới và nhân vật", "file": "docs/ho-so.md" },
+        { "id": "xep-hang", "title": "Xếp hạng thần thú và hung thú", "file": "docs/xep-hang-di-thu.md" }
       ]
     },
     {
       "name": "Truyện chi tiết · Vụ 1",
       "docs": [
-        { "id": "tr-v1-t01", "title": "Tập 1 · Người không già (bản viết)", "file": "docs/truyen/vu01/tap-01.md" },
+        { "id": "tr-v1-t01", "title": "Tập 1 · Bất lão nhân (bản viết)", "file": "docs/truyen/vu01/tap-01.md" },
         { "id": "tr-v1-t02", "title": "Tập 2 · Tiệm xăm nhà họ Hầu (bản viết)", "file": "docs/truyen/vu01/tap-02.md" },
         { "id": "tr-v1-t03", "title": "Tập 3 · Lật sách chọn hình (bản viết)", "file": "docs/truyen/vu01/tap-03.md" },
         { "id": "tr-v1-t04", "title": "Tập 4 · Đường kim cuối (bản viết)", "file": "docs/truyen/vu01/tap-04.md" },
@@ -30,7 +31,7 @@
       "name": "Dàn ý · Vụ 1 · Mở màn",
       "docs": [
         { "id": "v1-nhan-vat", "title": "Nhân vật và hình xăm mới", "file": "docs/vu01/00-nhan-vat-moi.md" },
-        { "id": "v1-t01", "title": "Tập 1 · Người không già", "file": "docs/vu01/tap-01.md" },
+        { "id": "v1-t01", "title": "Tập 1 · Bất lão nhân", "file": "docs/vu01/tap-01.md" },
         { "id": "v1-t02", "title": "Tập 2 · Tiệm xăm nhà họ Hầu", "file": "docs/vu01/tap-02.md" },
         { "id": "v1-t03", "title": "Tập 3 · Lật sách chọn hình", "file": "docs/vu01/tap-03.md" },
         { "id": "v1-t04", "title": "Tập 4 · Đường kim cuối", "file": "docs/vu01/tap-04.md" },

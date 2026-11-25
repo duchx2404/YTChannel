@@ -4,27 +4,27 @@
 
 ## Chương 1: Nước sôi
 
-Tôi nằm úp mặt trên ghế xăm và chờ.
+Tôi nằm úp mặt trên ghế xăm mà chờ, chờ Lão Đại hừ một tiếng hay Lão Tam cười khúc khích, chờ bất cứ âm thanh nào, dù chỉ là tiếng lầm rầm rất xa như người nói chuyện ở phòng bên. Chẳng có gì cả.
 
-Chờ Lão Đại hừ một tiếng. Chờ Lão Tam cười khúc khích. Chờ Lão Tứ bảo tôi thở chậm thôi. Chờ bất cứ âm thanh nào, dù chỉ là một tiếng lầm rầm rất xa, như tiếng người nói chuyện ở phòng bên.
+Trong đầu tôi trống trơn, trống đến mức nghe được cả tiếng máu chảy trong tai. 18 năm, đến giờ tôi mới biết đầu người ta không có ai bên trong thì yên ắng đến mức nào.
 
-Không có gì cả.
+Lẽ ra tôi phải mừng. Hồi nhỏ, chẳng biết bao nhiêu đêm tôi trùm chăn kín đầu, cầu trời cho chúng im đi một hôm thôi. Giờ chúng im thật, thế mà tôi nằm đấy lạnh cả gáy.
 
-Trong đầu tôi trống trơn, trống đến mức tôi nghe được cả tiếng máu chảy trong tai mình. Mười tám năm, đây là lần đầu tiên tôi biết đầu một con người khi không có ai bên trong thì yên tĩnh đến mức nào.
+Tôi gọi thầm:
 
-Lẽ ra tôi phải mừng. Hồi nhỏ, không biết bao nhiêu đêm tôi trùm chăn kín đầu, cầu trời cho chúng im đi một hôm thôi. Bây giờ chúng im thật, và tôi nằm đó, lạnh cả gáy.
+"Lão Đại?"
 
-Tôi gọi thầm trong đầu: "Lão Đại?"
-
-Không ai đáp.
+Không ai đáp. Tôi gọi tiếp:
 
 "Lão Tam? Lão Tứ?"
 
-Không ai đáp.
+Vẫn không ai đáp. Tiếng Hầu Tử vang lên ngay sau gáy tôi, lẫn với tiếng máy xăm rè rè:
 
-"Tỉnh rồi à?" Giọng Hầu Tử vang lên ngay sau gáy tôi, kèm theo tiếng máy xăm rè rè. "Nằm yên. Tao bắt đầu rồi đấy. Mày mà cựa là lệch nét."
+"Tỉnh rồi à? Nằm yên. Tao bắt đầu rồi đấy. Mày mà cựa là lệch nét."
 
-"Hình gì?" tôi hỏi, giọng khàn đặc vì vừa ngủ dậy.
+Tôi hỏi, giọng khàn đặc vì mới ngủ dậy:
+
+"Hình gì?"
 
 "Bảo rồi. Xong mới cho xem."
 
@@ -32,278 +32,266 @@ Không ai đáp.
 
 "Rùa thì tao xăm lên trán mày, xăm lên lưng làm gì cho phí mực."
 
-Đáp xong câu ấy tôi mới thấy mình chẳng còn hứng cãi. Cả cái đầu tôi chỉ còn chỗ cho một câu hỏi: chúng đi đâu rồi. Hình xăm là gì, tôi không còn tâm trí để hỏi lần thứ hai.
+Đáp xong câu ấy tôi mới thấy mình chẳng còn bụng dạ nào mà cãi. Trong đầu chỉ còn chỗ cho mỗi một câu hỏi, chúng đi đâu rồi, còn hình xăm là hình gì thì tôi chẳng buồn hỏi lần thứ hai.
 
-Tôi úp mặt trở lại vào khuỷu tay. Hầu Tử nhúng kim vào cốc mực, rồi mũi kim lại chạm vào da tôi.
+Tôi úp mặt lại vào khuỷu tay. Hầu Tử nhúng kim vào cốc mực, rồi mũi kim lại chạm vào da tôi.
 
----
+Ai từng đi xăm cũng kể với bạn xăm đau như mèo cào, như kiến đốt liên hồi, đau rát, đau nhói, nhưng là cái đau ở ngoài da. Cái đau đêm ấy khác hẳn.
 
-Ai từng đi xăm đều sẽ kể với bạn rằng xăm đau như bị mèo cào, hoặc như bị kiến đốt liên tục, hoặc như có người cầm dao lam rạch nhẹ trên da. Đau rát, đau nhói, nhưng là cái đau ở ngoài da.
+Mũi kim thứ nhất chỉ hơi nhói. Đến mũi thứ mười thì bắt đầu nóng. Lúc Hầu Tử kéo xong đường viền đầu tiên, một đường cong dài chừng 1 gang tay ngay giữa lưng, tôi thấy như có ai đang rót nước sôi theo đúng đường kim ấy. Nước sôi chẳng loang ra chỗ khác, cứ chảy chậm rãi theo đúng nét vẽ rồi thấm thẳng xuống thịt.
 
-Cái đau đêm ấy không như thế.
+Tôi nghiến răng, hai tay bám chặt thành ghế, lớp da đỏ cũ kêu ken két dưới ngón tay. Hầu Tử hỏi:
 
-Mũi kim thứ nhất chỉ hơi nhói. Mũi kim thứ mười bắt đầu nóng. Đến khi Hầu Tử kéo xong đường viền đầu tiên, một đường cong dài chừng một gang tay ngay giữa lưng tôi, thì tôi cảm thấy như có ai đang rót nước sôi theo đúng đường kim ấy. Dòng nước sôi ấy không loang ra chỗ khác, cứ chảy chậm rãi theo đúng nét vẽ rồi thấm thẳng xuống thịt.
+"Đau à?"
 
-Tôi nghiến răng, hai tay bám chặt thành ghế. Lớp da đỏ cũ kêu ken két dưới ngón tay tôi.
+Tôi rít qua kẽ răng:
 
-"Đau à?" Hầu Tử hỏi.
+"Đau gì. Mày xăm như gãi ngứa. Bố mày mà biết mày xăm nhẹ tay thế này, ông lại bắt tập thêm 3 năm da lợn."
 
-"Đau gì," tôi rít qua kẽ răng. "Mày xăm như gãi ngứa. Bố mày mà biết mày xăm nhẹ tay thế này, ông lại bắt tập thêm ba năm da lợn."
+Nó bắt chước giọng bố nó, chậm rãi, đều đều:
 
-"Đau thì cứ kêu." Nó bắt chước giọng bố nó, chậm rãi, đều đều. "Hình to là phải đau."
+"Đau thì cứ kêu. Hình to là phải đau."
 
-Tôi không kêu. Tôi đếm vết nứt trên chân ghế. Có mười bốn vết.
+Tôi không kêu, nằm đếm vết nứt trên chân ghế. Có 14 vết.
 
----
-
-Được chừng nửa tiếng, Hầu Tử bắt đầu lẩm bẩm một mình.
+Được chừng nửa tiếng thì Hầu Tử bắt đầu lẩm bẩm một mình.
 
 "Lạ thật."
 
-"Cái gì lạ?" tôi hỏi.
+"Cái gì lạ?"
 
-"Mực." Nó ngừng máy, cúi sát xuống lưng tôi. Tôi cảm thấy hơi thở của nó phả lên da. "Mày có biết xăm bình thường thì thế nào không? Kim đâm vào, mực vào, nhưng da nó cũng đẩy ra một ít. Mực trộn với máu với nước vàng, rỉ ra ngoài, phải lau liên tục. Bố tao lau một hình nhỏ mất nửa xấp giấy."
+Nó ngừng máy, cúi sát xuống lưng tôi, hơi thở phả lên da:
 
-"Thế thì sao?" tôi hỏi.
+"Mực. Mày có biết xăm bình thường thì thế nào không? Kim đâm vào, mực vào, nhưng da nó cũng đẩy ra một ít. Mực trộn với máu với nước vàng, rỉ ra ngoài, phải lau liên tục. Bố tao lau một hình nhỏ mất nửa xấp giấy."
 
-"Thì mực này không rỉ." Giọng nó đầy kinh ngạc. "Không một giọt. Kim vừa rút ra là da khép lại, mực nằm im bên trong như người ta in vào. Tao lau mãi mà tờ giấy vẫn trắng."
+"Thế thì sao?"
+
+Giọng nó đầy kinh ngạc:
+
+"Thì mực này không rỉ. Không một giọt. Kim vừa rút ra là da khép lại, mực nằm im bên trong như người ta in vào. Tao lau mãi mà tờ giấy vẫn trắng."
 
 Nó giơ ra trước mặt tôi nửa tờ giấy lau, đúng loại cắt đôi của Lão Hầu. Tờ giấy trắng tinh, chỉ lấm tấm vài chấm hồng nhạt.
 
-Tôi nhìn tờ giấy ấy, rồi nhìn sang cái cốc mực trên khay. Mực trong cốc đỏ sẫm, dưới ánh đèn cổ cò vẫn ánh lên từng lớp vảy li ti. Lúc tôi nhìn, tôi có cảm giác mặt mực hơi gợn lên, như mặt nước khi có con cá vừa quẫy bên dưới. Tôi chớp mắt. Mặt mực lại phẳng lì.
+Tôi nhìn tờ giấy rồi nhìn sang cốc mực trên khay. Mực trong cốc đỏ sẫm, dưới ánh đèn cổ cò vẫn ánh lên từng lớp vảy li ti. Đang nhìn thì tôi thấy mặt mực hơi gợn lên, như mặt nước có con cá vừa quẫy bên dưới. Tôi chớp mắt, mặt mực lại phẳng lì.
 
-"Hàng ngoại có khác," Hầu Tử kết luận, khoái chí.
+Hầu Tử khoái chí kết luận:
 
-"Thế thì tốt quá còn gì," tôi nói. "Đỡ tốn giấy. Bố mày về thấy xấp giấy lau còn nguyên, khéo ông thưởng cho mày."
+"Hàng ngoại có khác."
 
-Hầu Tử cười khùng khục, bật máy lên làm tiếp. Còn tôi vẫn liếc về phía cái cốc mực thêm mấy lần nữa, chờ xem mặt mực có gợn lên lần nữa không.
+"Thế thì tốt quá còn gì. Đỡ tốn giấy. Bố mày về thấy xấp giấy lau còn nguyên, khéo ông thưởng cho mày."
+
+Hầu Tử cười khùng khục, bật máy lên làm tiếp. Còn tôi cứ liếc về phía cốc mực thêm mấy lần nữa, chờ xem nó có gợn lên lần nữa không.
 
 ---
 
-Tôi không biết chính xác lúc ấy là mấy giờ.
+Lúc ấy chính xác là mấy giờ thì tôi không biết. Cái đồng hồ treo tường vẫn nhanh gần 2 tiếng vì trò vặn kim lúc chiều của Hầu Tử, kim chỉ 10 giờ mà ngoài ngõ vẫn còn tiếng bà bán chè đẩy xe qua, tiếng mấy đứa trẻ nhà bên tranh nhau cái tivi. Về sau ghép lại mọi chuyện tôi mới tính ra, mũi kim đầu tiên chạm vào lưng tôi lúc khoảng 8 giờ tối.
 
-Cái đồng hồ treo tường của tiệm vẫn nhanh gần hai tiếng, vì trò vặn kim lúc chiều của Hầu Tử. Kim đồng hồ chỉ mười giờ, nhưng ngoài ngõ vẫn còn tiếng bà bán chè đẩy xe đi qua, tiếng mấy đứa trẻ con nhà bên cãi nhau tranh cái tivi. Về sau, ghép lại mọi chuyện, tôi mới tính được: mũi kim đầu tiên chạm vào lưng tôi lúc khoảng tám giờ tối.
+Chiếc đài bán dẫn trên nóc tủ đang mở chương trình ca nhạc theo yêu cầu, một giọng nữ hát bài gì đó về con thuyền với bến sông. Hầu Tử ngâm nga hát theo, lệch tông.
 
-Chiếc đài bán dẫn trên nóc tủ đang mở một chương trình ca nhạc theo yêu cầu. Một giọng nữ hát bài gì đó về con thuyền và bến sông. Hầu Tử ngâm nga hát theo, lệch tông.
-
-Rồi giữa tiếng hát lệch tông của nó và tiếng máy xăm rè rè, tôi nghe thấy một tiếng khác.
-
-Một tiếng thì thầm.
-
-Không phải trong tai. Trong đầu.
-
-Tôi nín thở.
-
-Đó là Lão Đại. Tôi nhận ra ngay, dù giọng nó nhỏ hẳn đi, nhỏ đến mức tôi phải nín thở mới nghe được.
+Giữa tiếng hát lệch tông của nó với tiếng máy xăm rè rè, tôi nghe thấy một tiếng thì thầm, mà tiếng ấy chẳng lọt qua tai, nó vang lên ngay trong đầu. Tôi nín thở. Là Lão Đại, tôi nhận ra ngay, dù giọng nó nhỏ hẳn đi, nhỏ đến mức phải nín thở mới nghe được.
 
 "Nó vào rồi."
 
-Rồi một giọng khác, chậm hơn, trầm hơn. Lão Tứ.
+Rồi đến Lão Tứ, chậm hơn, trầm hơn:
 
 "Giữ chặt."
 
-Tôi gọi thầm: "Lão Đại! Cái gì vào? Các người đi đâu nãy giờ?"
+Tôi gọi thầm:
 
-Không ai trả lời tôi.
+"Lão Đại! Cái gì vào? Các người đi đâu nãy giờ?"
 
-Chúng không nói với tôi. Chúng nói với nhau, nhỏ và nhanh, câu này chưa dứt câu kia đã chen vào. Nhiều chỗ tôi chỉ bắt được nửa câu.
+Chẳng giọng nào trả lời tôi. Chúng nói với nhau, nhỏ và nhanh, câu này chưa dứt câu kia đã chen vào, nhiều chỗ tôi chỉ bắt được nửa câu.
 
 "...bên này chưa sao..."
 
 "...lỏng ra thì..."
 
-"Nóng." Là Lão Tam. Nói đúng một chữ rồi im. Tôi nằm chờ nó nói tiếp, chê cái gối, chê mùi cồn, chê gì cũng được. Nó không nói gì nữa.
+Lão Tam nói đúng một chữ:
 
-Lão Nhị nói một câu gì đó, tôi không nghe rõ. Lão Tứ đáp lại, vẫn giọng ông già, nhưng nhanh hơn mọi khi: "Giữ chắc. Đừng cho nó thoát."
+"Nóng."
 
-Mỗi lần một giọng cất lên, một chỗ trên lưng tôi lại lạnh đi, như có ai ấn ngón tay ướt vào da. Dưới gáy. Rồi bên hông phải. Rồi vai trái. Tôi không hiểu sao lại thế, và cũng không dám cựa.
+Rồi nó im. Tôi nằm chờ nó nói tiếp, chê cái gối, chê mùi cồn, chê gì cũng được, mà nó chẳng nói thêm câu nào.
 
-Có một chữ chúng cứ nhắc đi nhắc lại, lẫn giữa những câu tôi nghe không trọn: Trung Thổ. Lúc thì Lão Đại nói, lúc thì Lão Tứ. Tôi chỉ nghe rõ được đúng một câu, không biết của giọng nào:
+Lão Nhị nói câu gì đó tôi nghe không rõ. Lão Tứ đáp lại, vẫn giọng ông già nhưng nhanh hơn mọi khi:
+
+"Giữ chắc. Đừng cho nó thoát."
+
+Mỗi lần một giọng cất lên, một chỗ trên lưng tôi lại lạnh đi như có ai ấn ngón tay ướt vào da, lúc dưới gáy, lúc bên hông phải, lúc vai trái. Tôi không hiểu sao lại thế, mà cũng không dám cựa.
+
+Có một chữ chúng cứ nhắc đi nhắc lại, lẫn giữa những câu tôi nghe không trọn, là Trung Thổ. Lúc thì Lão Đại nói, lúc thì Lão Tứ. Tôi chỉ nghe rõ được đúng một câu, chẳng biết của giọng nào:
 
 "...đừng để nó mở mắt."
 
-Tôi nằm nghĩ mãi không ra. Nó là cái gì, mắt nào. Thằng bạn tôi đang xăm một cái hình lên lưng tôi, chứ có phải đang nhét con gì vào đấy đâu.
+Tôi nằm nghĩ mãi không ra nó là cái gì, mắt nào. Thằng bạn tôi đang xăm cái hình lên lưng tôi, chứ có phải đang nhét con gì vào đấy đâu.
 
-Tôi nằm úp mặt trên ghế, mồ hôi chảy ròng ròng hai bên thái dương, nghe bốn giọng nói đã sống cùng tôi mười tám năm bàn chuyện về một thứ gì đó đang chui vào lưng tôi, và không một giọng nào quay sang giải thích cho tôi một chữ.
+Tôi nằm úp mặt trên ghế, mồ hôi chảy ròng ròng hai bên thái dương, nghe 4 giọng đã sống cùng tôi 18 năm bàn tán về một thứ đang chui vào lưng tôi, mà chẳng giọng nào quay sang giải thích cho tôi một chữ.
 
-"Mày làm sao thế?" Hầu Tử hỏi. "Run như cầy sấy."
+Hầu Tử hỏi:
 
-"Lạnh," tôi nói dối.
+"Mày làm sao thế? Run như cầy sấy."
 
-"Lạnh gì. Ba mươi mấy độ." Nó với tay bật quạt trần lên số lớn nhất. Cái quạt kẽo kẹt quay, gió thổi xuống lưng tôi, chạm vào những đường mực mới, và chỗ nào gió chạm vào, chỗ ấy như bị dí sắt nung.
+Tôi nói dối:
+
+"Lạnh."
+
+"Lạnh gì. Ba mươi mấy độ."
+
+Nó với tay bật quạt trần lên số lớn nhất. Cái quạt kẽo kẹt quay, gió thổi xuống lưng tôi, chạm vào mấy đường mực mới, chỗ nào gió chạm vào là chỗ ấy như bị dí sắt nung.
 
 ## Chương 2: Cái túi không mặt
 
-Bốn tiếng.
+4 tiếng đồng hồ tôi nằm sấp trên chiếc ghế da đỏ, nghe nước sôi chảy theo từng đường kim, nghe 4 giọng thì thầm với nhau. Có lúc Hầu Tử dừng tay, ra sau uống nước, vươn vai bẻ cổ răng rắc. Có lúc nó lấy khăn lau mồ hôi trên trán tôi, lẩm bẩm khen tôi chịu đau giỏi. Có lúc nó im rất lâu, chỉ còn tiếng máy xăm.
 
-Bốn tiếng nằm sấp trên chiếc ghế da đỏ, nghe nước sôi chảy theo từng đường kim, nghe bốn giọng thì thầm với nhau. Có lúc Hầu Tử dừng tay nghỉ, đi ra sau uống nước, vươn vai bẻ cổ răng rắc. Có lúc nó lấy khăn lau mồ hôi trên trán tôi, lẩm bẩm: "Mày chịu đau giỏi thật đấy." Có lúc nó im lặng rất lâu, chỉ còn tiếng máy xăm.
+Chiếc đài bán dẫn hết ca nhạc thì chuyển sang bản tin cuối ngày, rồi im hẳn, chỉ còn rè rè sóng trống mà chẳng ai tắt. Ngoài ngõ, xe chè đi từ lâu, nhà bên đã tắt tivi, cả con ngõ chợ chìm vào cái im của nửa đêm, chỉ còn côn trùng rả rích dưới chân tường.
 
-Chiếc đài bán dẫn hết chương trình ca nhạc, chuyển sang bản tin cuối ngày, rồi im hẳn, chỉ còn tiếng rè rè của sóng trống. Không ai tắt nó.
+Hầu Tử nói, giọng mệt nhưng nén một cơn hưng phấn:
 
-Ngoài ngõ, tiếng xe chè đã tắt từ lâu. Nhà bên đã tắt tivi. Cả con ngõ chợ chìm vào im lặng của nửa đêm, chỉ còn tiếng côn trùng rả rích dưới chân tường.
+"Gần xong rồi. Còn đường cuối."
 
-"Gần xong rồi," Hầu Tử nói. Giọng nó mệt, nhưng có một sự hưng phấn nén lại. "Còn đường cuối."
+Về sau có người hỏi tôi, đường kim cuối cùng ấy là nét gì. Tôi đã hỏi Hầu Tử. Nó nhớ rất rõ, vì nó cố tình để dành nét ấy đến cuối, như thợ vẽ để dành nét điểm mắt cho con rồng. Đấy là nét khép miệng túi.
 
----
+Cả cái túi đỏ trên lưng tôi được vẽ bằng một đường viền tròn lớn, bắt đầu từ giữa hai bả vai, vòng xuống, vòng lên rồi quay lại. Hầu Tử vẽ 6 cái chân, vẽ 4 cái cánh, tô màu cả thân, xong mới quay lại nối hai đầu đường viền ấy. Một đoạn ngắn thôi, chưa đến 1 đốt ngón tay.
 
-Về sau, có người hỏi tôi: đường kim cuối cùng ấy là nét gì?
-
-Tôi đã hỏi Hầu Tử. Nó nhớ rất rõ, vì nó đã cố tình để dành nét ấy đến cuối cùng, như thợ vẽ để dành nét điểm mắt cho con rồng.
-
-Đó là nét khép miệng túi.
-
-Cả cái túi đỏ trên lưng tôi được vẽ bằng một đường viền tròn lớn, bắt đầu từ chỗ giữa hai bả vai, vòng xuống, vòng lên, rồi quay trở lại. Hầu Tử vẽ sáu cái chân, vẽ bốn cái cánh, tô màu cho toàn thân, rồi mới quay lại nối hai đầu của đường viền ấy. Một đoạn ngắn thôi, chưa đến một đốt ngón tay.
-
-Nó nhúng kim vào cốc mực lần cuối cùng. Tôi nghe tiếng máy xăm rè lên.
-
-Bốn giọng trong đầu tôi đồng loạt hét lên một chữ:
+Nó nhúng kim vào cốc mực lần cuối, tôi nghe máy xăm rè lên. 4 giọng trong đầu tôi đồng loạt hét lên một chữ:
 
 "Giữ!"
 
-Mũi kim chạy nốt đoạn ngắn ấy. Rồi rời khỏi da tôi.
+Mũi kim chạy nốt đoạn ngắn ấy rồi rời khỏi da tôi.
 
----
+Bóng đèn tuýp trên trần chớp tắt 3 lần liền. Mỗi lần tắt, cả căn tiệm chìm vào bóng tối đen kịt, chỉ còn ngọn đèn cổ cò trên bàn hắt một vòng sáng vàng nhỏ lên lưng tôi. Mỗi lần sáng lại, tôi thấy mấy con rồng, con hổ, mấy cái đầu lâu trong tranh mẫu trên bức tường trước mặt như vừa nhích đi một chút.
 
-Bóng đèn tuýp trên trần chớp tắt.
+Ngoài ngõ một con chó sủa, rồi con thứ hai, con thứ ba, rồi cả con ngõ, cả dãy phố, cả khu chợ đồ cổ, chẳng biết bao nhiêu con chó cùng sủa lên một lúc như có ai vừa ra lệnh. Tiếng sủa dồn dập, hoảng loạn, lẫn cả tiếng tru dài. Có người mở cửa sổ quát chó nhà ai thế này, rồi thêm cửa sổ thứ hai, thứ ba.
 
-Một lần. Hai lần. Ba lần. Mỗi lần tắt là cả căn tiệm chìm vào bóng tối đen kịt, chỉ còn ngọn đèn cổ cò trên bàn hắt một vòng sáng vàng nhỏ lên lưng tôi. Mỗi lần sáng lại, tôi thấy trên bức tường trước mặt, những con rồng, con hổ, những cái đầu lâu trong tranh mẫu như vừa nhích đi một chút.
+Trên khay inox cạnh tôi bỗng có một tiếng "tách" rất khẽ.
 
-Ngoài ngõ, một con chó sủa.
+Tôi quay đầu sang. Cạnh cốc mực có một cái lọ sứ trắng vẽ men lam mà tôi chưa thấy bao giờ, vừa nứt. Một đường nứt mảnh như sợi tóc chạy thẳng từ miệng lọ xuống đáy, qua đúng giữa mấy đường mây vẽ trên thân.
 
-Rồi con thứ hai. Rồi con thứ ba. Rồi cả con ngõ, cả dãy phố, cả khu chợ đồ cổ, không biết bao nhiêu con chó, đồng loạt sủa lên cùng một lúc, như có ai vừa ra lệnh. Tiếng sủa dồn dập, hoảng loạn, lẫn cả tiếng tru dài. Tôi nghe tiếng ai đó mở cửa sổ quát: "Chó nhà ai thế này!" Rồi có tiếng cửa sổ thứ hai, thứ ba.
+Hầu Tử đứng sững, tay vẫn cầm máy xăm, hỏi:
 
-Và trên khay inox cạnh tôi, có một tiếng "tách" rất khẽ.
+"Cái gì thế?"
 
-Tôi quay đầu sang. Cạnh cốc mực có một cái lọ sứ trắng vẽ men lam, cái lọ tôi chưa thấy bao giờ. Nó vừa nứt. Một đường nứt mảnh như sợi tóc, chạy thẳng từ miệng lọ xuống đáy, qua đúng giữa mấy đường mây vẽ trên thân.
+Chẳng ai trả lời nó. Rồi lưng tôi nóng lên.
 
-Hầu Tử đứng sững, tay vẫn cầm máy xăm.
+Lần này khác hẳn cái nóng nước sôi chạy theo từng đường kim suốt 4 tiếng vừa rồi. Cả mảng lưng, cả hình xăm cùng nóng rực một lúc, như có ai úp cái chảo gang vừa nhấc khỏi bếp lên giữa lưng tôi. Tôi há miệng mà không kêu được thành tiếng.
 
-"Cái gì thế?" nó hỏi. Không ai trả lời nó.
+Rồi nó lạnh toát, đột ngột y như lúc nóng, cả cái lưng lạnh như vừa áp vào tảng băng. Cái lạnh chạy từ giữa lưng ra bốn phía, lên gáy, xuống thắt lưng, ra hai cánh tay, rồi dừng lại đúng ở 4 chỗ. Cảm giác ấy tôi nhớ rất rõ, dù lúc đó không hiểu gì: 4 điểm trên lưng, trên dưới trái phải quanh cái hình vừa xăm, như có 4 bàn tay lạnh ấn xuống giữ chặt.
 
-Rồi lưng tôi nóng lên.
+Bóng đèn tuýp sáng lại, đứng yên. Ngoài ngõ, đàn chó im dần, con nọ đến con kia, như lúc bắt đầu. Trong đầu tôi, 4 giọng thở dốc như vừa cùng nhau khiêng xong một vật gì rất nặng.
 
-Không phải cái nóng nước sôi theo từng đường kim như suốt bốn tiếng vừa rồi. Lần này cả mảng lưng, cả hình xăm cùng một lúc, nóng rực như có ai úp một cái chảo gang vừa nhấc khỏi bếp lên giữa lưng tôi. Tôi há miệng, nhưng không kêu được thành tiếng.
-
-Rồi nó lạnh toát.
-
-Đột ngột như khi nóng. Cả cái lưng lạnh như vừa áp vào một tảng băng. Cái lạnh chạy từ giữa lưng ra bốn phía, lên gáy, xuống thắt lưng, ra hai cánh tay, rồi dừng lại.
-
-Dừng lại đúng ở bốn chỗ. Tôi nhớ rất rõ cảm giác ấy, dù lúc đó tôi không hiểu. Bốn điểm trên lưng tôi, trên dưới trái phải, quanh cái hình vừa xăm, như có bốn bàn tay lạnh ấn xuống, giữ chặt.
-
-Bóng đèn tuýp sáng lại, đứng yên.
-
-Ngoài ngõ, đàn chó im dần, con nọ đến con kia, như khi bắt đầu.
-
-Trong đầu tôi, bốn giọng nói thở dốc, như vừa cùng nhau khiêng xong một vật gì rất nặng.
-
-Rất lâu sau, Lão Tứ nói một câu, khẽ đến mức tôi suýt không nghe thấy:
+Rất lâu sau Lão Tứ mới nói một câu, khẽ đến mức tôi suýt không nghe thấy:
 
 "Xong rồi."
 
----
+Hầu Tử mặt tái mét:
 
-"Mày... mày thấy gì không?" Hầu Tử hỏi. Mặt nó tái mét.
+"Mày... mày thấy gì không?"
 
-"Đèn chập," tôi đáp, môi khô khốc. "Chó sủa thì chắc có trộm."
+Môi tôi khô khốc:
 
-Hầu Tử chỉ vào cái lọ sứ trên bàn, đường nứt chạy dọc từ miệng xuống đáy. "Thế còn cái lọ? Tự dưng nó nứt."
+"Đèn chập. Chó sủa thì chắc có trộm."
 
-Lúc nãy tôi chỉ kịp thấy nó nứt. Giờ tôi mới nhìn cho kỹ: lọ sứ trắng, vẽ mấy đường mây xanh, miệng còn dính vụn sáp ong.
+Hầu Tử chỉ vào cái lọ sứ trên bàn, đường nứt chạy dọc từ miệng xuống đáy:
 
-"Lọ gì đấy?" tôi hỏi.
+"Thế còn cái lọ? Tự dưng nó nứt."
+
+Lúc nãy tôi chỉ kịp thấy nó nứt, giờ mới nhìn cho kỹ: lọ sứ trắng, vẽ mấy đường mây xanh, miệng còn dính vụn sáp ong.
+
+"Lọ gì đấy?"
 
 "Mực tao xăm cho mày. Hàng xịn bố tao để dành."
 
-"Đồ sứ cũ, đang nóng gặp lạnh là nứt," tôi nói. "Bà bán chè đầu ngõ tháng nào chẳng vỡ mấy cái bát."
+"Đồ sứ cũ, đang nóng gặp lạnh là nứt. Bà bán chè đầu ngõ tháng nào chẳng vỡ mấy cái bát."
 
-Tôi biết mình nói bừa. Nhưng nếu thừa nhận đêm ấy có gì đó không bình thường, tôi sẽ phải kể ra cả bốn giọng nói trong đầu mình, thứ ông nội đã dặn không bao giờ được kể với ai.
+Tôi biết mình nói bừa. Có điều đã nhận đêm ấy có gì đó không bình thường thì tôi sẽ phải kể ra cả 4 giọng nói trong đầu mình, cái thứ ông nội đã dặn không bao giờ được kể với ai.
 
-Hầu Tử nhìn tôi, nhìn cái lọ, rồi gật đầu, như người ta gật đầu khi rất muốn tin một điều.
+Hầu Tử nhìn tôi, nhìn cái lọ, rồi gật đầu, kiểu người ta gật khi rất muốn tin một điều:
 
-"Ừ. Chắc thế." Nó đặt máy xăm xuống, lau tay, rồi bất chợt cười toe toét, như vừa nhớ ra chuyện quan trọng hơn. "Mà kệ. Xong rồi! Dậy xem đi!"
+"Ừ. Chắc thế."
 
-Nó lau lưng tôi bằng nước muối, xoa một lớp kem mỡ mỏng, rồi kéo tôi đứng dậy. Hai chân tôi tê dại vì nằm quá lâu, đứng lên suýt ngã. Người tôi nóng hầm hập, đầu nhẹ bẫng. Hình như tôi đang sốt.
+Nó đặt máy xăm xuống, lau tay, rồi bất chợt cười toe toét như vừa nhớ ra chuyện quan trọng hơn:
 
-Hầu Tử dắt tôi đến trước tấm gương lớn treo ở góc tiệm, chỗ khách xăm xong vẫn đứng ngắm. Nó cầm thêm một cái gương tròn nhỏ, giơ ra sau lưng tôi, xoay xoay cho đến khi tôi nhìn thấy hình trong gương lớn.
+"Mà kệ. Xong rồi! Dậy xem đi!"
 
-Tôi nhìn.
+Nó lau lưng tôi bằng nước muối, xoa một lớp kem mỡ mỏng, rồi kéo tôi dậy. Hai chân tôi tê dại vì nằm lâu quá, đứng lên suýt ngã. Người tôi nóng hầm hập, đầu nhẹ bẫng, hình như đang sốt.
 
-Giữa lưng tôi, chiếm gần trọn khoảng giữa hai bả vai và thắt lưng, là một cái túi.
+Hầu Tử dắt tôi đến trước tấm gương lớn treo ở góc tiệm, chỗ khách xăm xong vẫn đứng ngắm. Nó cầm thêm cái gương tròn nhỏ giơ ra sau lưng tôi, xoay xoay cho đến khi tôi nhìn được hình trong gương lớn.
 
-Một cái túi tròn căng, màu đỏ sẫm pha vàng, như một cái đèn lồng đang thắp. Từ thân túi thò ra sáu cái chân ngắn ngủn, mập mạp. Hai bên mọc bốn cái cánh, xoè ra như cánh con dơi. Nó không có đầu, chỗ lẽ ra là mặt chỉ là một khoảng tròn trơn nhẵn, tô một màu đỏ đều, không một nét nào.
+Giữa lưng tôi, chiếm gần trọn khoảng giữa hai bả vai với thắt lưng, là một cái túi tròn căng, đỏ sẫm pha vàng như cái đèn lồng đang thắp. Thân túi thò ra 6 cái chân ngắn ngủn, mập mạp, hai bên mọc 4 cái cánh xoè ra như cánh dơi. Nó không có đầu, chỗ lẽ ra là mặt chỉ là một khoảng tròn trơn nhẵn, tô một màu đỏ đều, không một nét nào.
 
-Mực mới xăm, dưới ánh đèn tuýp, ánh lên từng lớp vảy li ti, đổi màu từ đỏ sang vàng mỗi khi tôi thở.
+Mực mới xăm, dưới ánh đèn tuýp, ánh lên từng lớp vảy li ti, cứ mỗi lần tôi thở là đổi màu từ đỏ sang vàng. Tôi thử hít một hơi thật sâu, lớp vảy chuyển sang vàng nhanh hơn. Tôi thở ra rồi hít vào lần nữa, lần nữa, như thằng trẻ con vừa được cho món đồ chơi mới.
 
-Tôi thử hít một hơi thật sâu. Lớp vảy chuyển sang vàng nhanh hơn. Tôi thở ra, rồi hít vào lần nữa, lần nữa, như thằng trẻ con vừa được cho món đồ chơi mới.
+Hầu Tử hỏi:
 
-"Mày làm gì thế?" Hầu Tử hỏi.
+"Mày làm gì thế?"
 
-"Xem nó đổi màu." Tôi quay qua quay lại trước gương. "Cái gì đây? Mày xăm cho tao cái túi gạo à? Mai tao ra chợ cởi áo khiêng hàng, người ta tưởng tao đeo biển quảng cáo cho nhà máy xay."
+"Xem nó đổi màu."
 
-"Túi đựng gạo cái đầu mày." Hầu Tử chạy đi lấy cuốn sách trên nóc tủ, lật ào ào đến trang ấy, dí vào mặt tôi. "Đọc đi! Đọc đi!"
+Tôi quay qua quay lại trước gương:
 
-Nó không đợi tôi đọc. Nó tự đọc, to, rõ ràng, như ông đồ đọc văn tế:
+"Cái gì đây? Mày xăm cho tao cái túi gạo à? Mai tao ra chợ cởi áo khiêng hàng, người ta tưởng tao đeo biển quảng cáo cho nhà máy xay."
+
+"Túi đựng gạo cái đầu mày."
+
+Hầu Tử chạy đi lấy cuốn sách trên nóc tủ, lật ào ào đến trang ấy, dí vào mặt tôi:
+
+"Đọc đi! Đọc đi!"
+
+Nó chẳng đợi tôi đọc mà tự đọc, to, rõ ràng, như ông đồ đọc văn tế:
 
 "Có thần, hình như túi vàng, đỏ như lửa đan, sáu chân bốn cánh, hỗn độn không mặt mũi, biết ca múa, đó là Đế Giang."
 
-"Thần đấy!" Nó gập sách lại đánh bộp. "Mày đòi oai còn gì. Đây là thần! Không phải con thú, con chim gì đâu, là thần!"
+Nó gập sách đánh bộp:
+
+"Thần đấy! Mày đòi oai còn gì. Đây là thần! Con thú con chim gì đâu, thần hẳn hoi!"
 
 Rồi nó mở sách ra lần nữa, chỉ vào mấy dòng bình nhỏ bên dưới, đọc chậm từng chữ:
 
 "Đế Giang tức Hỗn Độn, vua của Trung Thổ. Trước khi trời đất phân, đã có nó. Muôn thú trong sách này, đều ở dưới nó."
 
-"Vua của muôn thú," Hầu Tử nói, mắt sáng rực. "Rồng có cánh cũng ở dưới. Cả Huyền Kinh này có đứa nào xăm được vua của muôn thú chưa? Chưa! Chỉ có mày!"
+Hầu Tử mắt sáng rực:
 
-"Thế mặt nó đâu?" tôi hỏi.
+"Vua của muôn thú. Rồng có cánh cũng ở dưới. Cả Huyền Kinh này có đứa nào xăm được vua của muôn thú chưa? Chưa! Chỉ có mày!"
+
+Tôi hỏi:
+
+"Thế mặt nó đâu?"
 
 "Không có mặt. Sách bảo thế. Hỗn độn không mặt mũi."
 
-Tôi vặn lại: "Vua gì mà không có mặt? Lên chầu thì quan lại nhìn vào đâu mà vái?"
+Tôi vặn lại:
 
-"Thần thì cần gì mặt," Hầu Tử đáp, tỉnh bơ. "Mặt mũi là chuyện của người phàm."
+"Vua gì mà không có mặt? Lên chầu thì quan lại nhìn vào đâu mà vái?"
 
-Tôi há miệng định cãi, nghĩ một lúc, rồi ngậm lại. Lý của nó ngu, nhưng tôi lục cả đầu không ra chỗ nào để bẻ. Thằng bạn thân nhất đời tôi đứng đó, cuốn sách trên tay, cái mặt vênh lên của đứa vừa làm xong việc oai nhất đời nó.
+Hầu Tử tỉnh bơ:
 
-Tôi chờ Lão Tam cười. Chuyện này đúng là chuyện nó sẽ lôi ra cười cả tuần.
+"Thần thì cần gì mặt. Mặt mũi là chuyện của người phàm."
 
-Nó không cười. Trong đầu tôi chỉ có tiếng thở của bốn giọng ấy, nặng và chậm, và một sự im lặng tôi chưa quen.
+Tôi há miệng định cãi, nghĩ một lúc rồi ngậm lại. Lý của nó ngu, nhưng tôi lục cả đầu không ra chỗ nào để bẻ. Thằng bạn thân nhất đời tôi đứng đấy, cuốn sách trên tay, cái mặt vênh lên của đứa vừa làm xong việc oai nhất đời nó.
 
----
+Tôi chờ Lão Tam cười, chuyện này đúng là chuyện nó sẽ lôi ra cười cả tuần. Nó không cười. Trong đầu tôi chỉ có tiếng thở của 4 giọng ấy, nặng và chậm, với một cái im lặng tôi chưa quen.
 
-Đến lúc mặc áo vào thì cơn sốt đã lên rõ. Trán tôi nóng ran, hai tai ù đi, mắt nhìn ngọn đèn tuýp thấy nhoè thành hai.
+Đến lúc mặc áo vào thì cơn sốt đã lên rõ. Trán tôi nóng ran, hai tai ù đi, nhìn ngọn đèn tuýp thấy nhoè thành hai. Hầu Tử sờ trán tôi, giật tay lại:
 
-"Mày nóng quá," Hầu Tử sờ trán tôi, giật tay lại. "Xăm hình to hay sốt. Bố tao bảo thế. Mày vào phòng sau nằm đi. Mai hẵng về."
+"Mày nóng quá. Xăm hình to hay sốt, bố tao bảo thế. Mày vào phòng sau nằm đi. Mai hẵng về."
 
-Phòng sau là một gian nhỏ sau tiệm, kê một chiếc giường tre, nơi Lão Hầu hay nằm nghỉ trưa. Tôi đã ngủ ở đó không biết bao nhiêu lần. Tôi nằm nghiêng xuống, vì lưng đau không nằm ngửa được, kéo tấm chăn mỏng lên tận cằm, dù người đang nóng như lửa.
+Phòng sau là một gian nhỏ sau tiệm, kê một chiếc giường tre, chỗ Lão Hầu hay nằm nghỉ trưa. Tôi ngủ ở đấy chẳng biết bao nhiêu lần rồi. Tôi nằm nghiêng vì lưng đau không nằm ngửa được, kéo tấm chăn mỏng lên tận cằm, dù người đang nóng như lửa.
 
-Từ phòng ngoài vọng vào tiếng Hầu Tử dọn dẹp, tiếng khay inox va lách cách, tiếng nước chảy, tiếng nó huýt sáo một bài hát lệch tông.
+Phòng ngoài vọng vào tiếng Hầu Tử dọn dẹp, khay inox va lách cách, nước chảy, nó huýt sáo một bài lệch tông.
 
-Tôi nằm nhìn những vết ố trên trần nhà, nghe bốn giọng thở trong đầu mình, và nghĩ: chắc mai là hết.
-
-Tôi đã sai.
+Tôi nằm nhìn mấy vết ố trên trần, nghe 4 giọng thở trong đầu, nghĩ bụng ngủ một giấc là hết sốt, sáng mai mọi chuyện lại như cũ, cùng lắm trên lưng có thêm cái hình xăm xấu. Chuyện ấy thì tôi đã nghĩ sai.
 
 ---
 
-Cùng lúc ấy, cách tiệm Phúc Mãn chừng hai cây số, trong một quán đêm ở góc chợ phía tây, có một người đàn ông bỗng ngửa cổ cười.
+Cùng lúc ấy, cách tiệm Phúc Mãn chừng 2 cây số, trong một quán đêm ở góc chợ phía tây, có một người đàn ông bỗng ngửa cổ cười.
 
-Bản ghi của người theo dõi gã đêm ấy, về sau tôi được đọc, chỉ có hai dòng:
+Bản ghi của người theo dõi gã đêm ấy, về sau tôi được đọc, chỉ có 2 dòng:
 
-> 23 giờ 51. Đối tượng (gầy, cao) đang ngồi một mình thì đột ngột cười lớn, kéo dài khoảng nửa phút, không rõ nguyên nhân. Sau đó đứng dậy, đi đi lại lại, liên tục xoa cánh tay trái.
+> 23 giờ 51. Đối tượng (cao, gầy) đang ngồi một mình thì đột ngột cười lớn, kéo dài khoảng nửa phút, không rõ nguyên nhân. Sau đó đứng dậy, đi đi lại lại, liên tục xoa cánh tay trái.
 
-Hai dòng ấy không kể hết được.
+2 dòng ấy chẳng kể hết được. Gã cao gầy ngồi đấy từ 8 giờ tối, chờ thằng giao hàng mang cái hộp tới như đã hẹn đêm trước. Thằng giao hàng không tới. Gã gọi hết bát canh này đến bát canh khác, không động thìa, để chúng nguội dần, đông mỡ, xếp thành một hàng trên bàn.
 
-Gã gầy cao ngồi ở đó từ tám giờ tối, chờ thằng giao hàng mang cái hộp tới như lời hẹn đêm trước. Thằng giao hàng không tới. Gã gọi hết bát canh này đến bát canh khác, không động thìa, để chúng nguội dần, đông mỡ, xếp thành một hàng trên bàn.
+Đúng lúc ấy cánh tay trái của gã nóng lên. Con chim có sừng trên tay gã, mỏ quặp, móng như lưỡi liềm, nóng rực như vừa được xăm lại bằng mực đun sôi. Gã chẳng thấy đau mà thấy sướng, một cơn sướng chạy từ cánh tay lên tận óc như người nghiện vừa được một hơi thuốc. Gã thèm cắn xé, thèm bay lên mái nhà mà gào một tiếng khóc thật to.
 
-Đúng lúc ấy, cánh tay trái của gã nóng lên.
-
-Con chim có sừng trên cánh tay gã, con chim mỏ quặp, móng như lưỡi liềm, nóng rực như vừa được xăm lại bằng mực đun sôi. Nhưng gã không đau. Gã khoái trá. Một thứ khoái trá chạy từ cánh tay lên tận óc, như người nghiện vừa được một hơi thuốc. Gã muốn cắn, muốn xé, muốn bay lên mái nhà và gào lên một tiếng khóc thật to.
-
-Gã không biết thứ ấy ở đâu. Gã nhìn quanh quán, nhìn ra đường, nhìn lên trời. Không có gì. Chỉ có một cảm giác, như một con chó săn đánh hơi thấy máu mà không biết máu ở phía nào.
-
-Nhưng gã biết một điều.
-
-Gã nhìn cái ghế trống đối diện, cái ghế lẽ ra thằng giao hàng phải ngồi từ bốn tiếng trước. Gã nhìn hàng bát canh đông mỡ trên bàn. Rồi gã nhìn xuống cánh tay mình, nơi con chim có sừng như đang mở mắt.
-
-Cái hộp. Chuyện này dính tới cái hộp.
+Thứ ấy ở đâu thì gã không biết. Gã nhìn quanh quán, nhìn ra đường, chẳng thấy gì, chỉ có một cảm giác như con chó săn đánh hơi thấy máu mà không biết máu ở phía nào. Có điều gã biết chắc một chuyện. Gã nhìn cái ghế trống đối diện, cái ghế lẽ ra thằng giao hàng phải ngồi từ 4 tiếng trước, nhìn hàng bát canh đông mỡ trên bàn, rồi nhìn xuống cánh tay mình, nơi con chim có sừng như đang mở mắt. Chuyện này dính tới cái hộp.
 
 Thằng giao hàng đã nói dối.

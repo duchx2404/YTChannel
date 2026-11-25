@@ -4,109 +4,117 @@
 
 ## Chương 1: Chợ đồ cổ
 
-Muốn hiểu Huyền Kinh, phải đi chợ đồ cổ một buổi sáng.
+Muốn biết Huyền Kinh là đất thế nào thì cứ đi chợ đồ cổ một buổi sáng.
 
-Chợ họp trên ba con phố lát đá xanh chạy song song, nối với nhau bằng những con ngõ hẹp như kẽ răng. Hai bên phố là nhà gỗ hai tầng, tầng dưới mở sạp, tầng trên chủ sạp ở. Mặt tiền nào cũng treo biển chữ triện, chữ thảo, tên sạp toàn là "Cổ Vận Hiên", "Bảo Nguyên Đường", "Tụ Trân Các", nghe cái nào cũng như của một ông quan về hưu. Từ sáu giờ sáng, người bán đã bày hàng kín vỉa hè: tiền đồng xâu thành chuỗi, gương đồng xanh rỉ, bình gốm men rạn, tượng Phật mất tay, ngọc bội vàng như sáp ong, hộp gỗ sơn mài, tranh cuộn treo kín cả một bức tường.
+Chợ họp trên 3 con phố lát đá xanh chạy song song, nối nhau bằng mấy con ngõ hẹp như kẽ răng. Hai bên là nhà gỗ 2 tầng, tầng dưới mở sạp, tầng trên chủ sạp ở. Mặt tiền nào cũng treo biển chữ triện chữ thảo, tên sạp toàn "Cổ Vận Hiên", "Bảo Nguyên Đường", "Tụ Trân Các", nghe cái nào cũng như của một ông quan về hưu. Mới 6 giờ sáng hàng đã bày kín vỉa hè: tiền đồng xâu chuỗi, gương đồng xanh rỉ, bình gốm men rạn, tượng Phật cụt tay, ngọc bội vàng như sáp ong, hộp sơn mài, tranh cuộn treo kín cả một bức tường. Người ngoài nghề nhìn đâu cũng thấy báu vật, người trong nghề nhìn đâu cũng thấy đồ giả. Dân chợ lâu năm ai cũng thuộc câu: mười món thì chín món giả, món thứ mười là món mình không mua nổi.
 
-Người không biết thì nhìn đâu cũng thấy báu vật. Người biết thì nhìn đâu cũng thấy đồ giả.
+Tôi khuân vác ở đây từ năm 15 tuổi, mánh làm giả thì thuộc gần hết. Đồ đồng mới đúc sáng choang, muốn cho cũ thì đem chôn xuống một hố đất lấy từ mộ cổ về, tưới nước tiểu lên, 3 tháng sau đào lên đã xanh rỉ y như đồ nghìn năm. Gốm mới nung thì luộc với nước chè đặc rồi chà cát cho mòn đáy. Tranh mới vẽ thì hun khói nhang cả tháng cho ngả vàng, đóng thêm mấy con dấu sưu tầm của mấy ông vua chưa nhìn thấy nó bao giờ.
 
-Ở chợ này có một câu mà ai làm lâu năm cũng thuộc: mười món thì chín món giả, món thứ mười là món bạn không mua nổi.
+Có điều chợ Huyền Kinh hơn chợ nơi khác ở chỗ có đồ thật, chỉ là đồ thật chẳng ai bày lên mặt sạp. Nó nằm dưới gầm bàn, trong bao tải, trong hộp bánh quy, trong túi áo trong của mấy người đàn ông đen nhẻm, tay chai sần, móng lúc nào cũng đen đất. Dân chợ gọi họ là "dân xẻng". Dân xẻng không bán hàng mà "để lại" hàng, giá thì ghé tai nói thầm, tiền đếm sau tấm rèm. Dưới chân Huyền Kinh là mười mấy triều đại nằm chồng lên nhau, họ chỉ việc đào xuống.
 
-Tôi làm bốc vác ở đây từ năm mười lăm tuổi, nên mấy mánh làm giả, tôi thuộc gần hết. Đồ đồng mới đúc ra thì sáng choang, muốn làm cho cũ, người ta chôn nó xuống một hố đất lấy từ mộ cổ về, tưới nước tiểu lên, ba tháng sau đào lên là xanh rỉ y như đồ nghìn năm. Gốm mới nung thì đem luộc với nước chè đặc, rồi chà cát cho mòn đáy. Tranh mới vẽ thì hun khói nhang cả tháng cho ngả vàng, đóng thêm mấy con dấu sưu tầm của những ông vua chưa từng nhìn thấy nó.
-
-Nhưng chợ đồ cổ Huyền Kinh có một thứ mà chợ nơi khác không có: đồ thật.
-
-Đồ thật không nằm trên mặt sạp. Đồ thật nằm dưới gầm bàn, trong bao tải, trong hộp bánh quy, trong túi áo trong của những người đàn ông đen nhẻm, tay chai sần, móng tay lúc nào cũng đen đất. Người trong chợ gọi họ là "dân xẻng". Họ không bán hàng. Họ "để lại" hàng, giá nói thầm vào tai, tiền đếm sau tấm rèm. Huyền Kinh là đất mộ. Dưới chân thành phố này là mười mấy triều đại nằm chồng lên nhau. Dân xẻng chỉ việc đào xuống.
-
-Chính quyền biết. Thỉnh thoảng có một đợt kiểm tra, bắt vài người, tịch thu vài món. Rồi mọi thứ lại như cũ.
+Chính quyền biết cả. Thỉnh thoảng lại có một đợt kiểm tra, bắt vài người, tịch thu vài món, xong đâu lại vào đấy.
 
 ---
 
-Sáng hôm ấy, tôi khiêng cho sạp Tụ Trân Các bốn cái tủ chè gỗ hồng sắc từ xe tải xuống. Tủ thì giả, gỗ thì thật, nặng như đá.
+Sáng hôm ấy tôi khiêng cho sạp Tụ Trân Các 4 cái tủ chè gỗ hồng sắc từ xe tải xuống. Tủ giả nhưng gỗ thật, nặng như đá. Khiêng xong cái thứ tư, ông chủ sạp dúi vào tay tôi 2 đồng. Tôi không cất, cứ xoè tay ra đấy, nói to vừa đủ cho ông khách đang ngắm tủ trong sạp nghe thấy:
 
-Khiêng xong cái thứ tư, ông chủ Tụ Trân Các dúi vào tay tôi hai đồng. Tôi không cất, cứ xoè tay ra đó.
+"4 cái tủ chè đời Càn Long đấy. Đồ quý thế mà công khiêng có 2 đồng, cháu sợ người ta lại nghĩ tủ giả."
 
-"Bốn cái tủ chè đời Càn Long," tôi nói, đủ to để ông khách đang ngắm tủ bên trong nghe thấy. "Đồ quý thế mà công khiêng có hai đồng, cháu sợ người ta nghĩ tủ giả."
+Ông chủ sạp nhìn tôi, liếc vào trong, móc thêm 1 đồng, nghiến răng dằn vào tay tôi:
 
-Ông chủ sạp nhìn tôi, nhìn vào trong, rồi móc thêm một đồng, nghiến răng đặt vào tay tôi. "Cút."
+"Cút."
 
-Tôi cảm ơn rất lễ phép, rồi ngồi bệt xuống bậc đá trước cửa sạp, lau mồ hôi, nghe hai ông chủ sạp ngồi uống trà bàn chuyện.
+Tôi cảm ơn rất lễ phép, rồi ngồi bệt xuống bậc đá trước cửa sạp lau mồ hôi, nghe 2 ông chủ sạp ngồi uống trà nói chuyện.
 
 "Nghe chưa? Công trường làm đường phía nam thành lại đào trúng mộ."
 
-"Lại à? Tháng này là lần thứ mấy rồi."
+"Lại à? Tháng này lần thứ mấy rồi."
 
-"Lần này to. Nghe nói máy xúc vừa cạo lớp đất đầu tiên đã thấy gạch vòm. Đêm qua dân xẻng bên Bắc Quan đã định mò vào, đến nơi thì không vào được."
+"Lần này to. Nghe đâu máy xúc mới cạo lớp đất đầu đã lòi ra gạch vòm. Đêm qua dân xẻng bên Bắc Quan định mò vào, đến nơi thì chịu, không vào được."
 
-"Công an phong toả?"
+"Công an phong toả à?"
 
-"Không phải công an." Ông chủ sạp hạ giọng, liếc ra đường. "Là người của một cái văn phòng văn vật gì đó. Mặc thường phục, không đeo biển. Đến trước cả cục khảo cổ. Mà ông biết gì không? Lính đứng gác. Lính thật, súng thật."
+Ông kia hạ giọng, liếc ra đường:
+
+"Công an đâu. Người của một cái văn phòng văn vật gì đấy. Mặc thường phục, chả đeo biển, đến trước cả cục khảo cổ. Mà ông biết sao không? Có lính đứng gác. Lính thật, súng thật."
 
 "Khảo cổ gì mà điều được cả lính?"
 
-"Thế mới nói. Mấy năm nay, cứ chỗ nào đào lên cái mộ nào hơi lạ, y như rằng văn phòng ấy đến trước. Rào lại, chở đi, xong lấp đất. Báo chí không đưa một chữ."
+"Thế mới nói. Mấy năm nay cứ chỗ nào đào lên cái mộ hơi lạ là y như rằng văn phòng ấy đến trước. Rào lại, chở đi, xong lấp đất. Báo chí không đưa một chữ."
 
-Ông kia nhấp trà, chép miệng. "Nhà nước có việc của nhà nước. Mình buôn bán thì cứ buôn bán."
+Ông kia nhấp trà, chép miệng:
 
-Tôi ngồi nghe, không để tâm lắm. Chuyện đào trúng mộ ở Huyền Kinh nhiều như chuyện mưa. Hồi đó tôi chỉ nghĩ, cái văn phòng ấy chắc của một ông lớn nào đó thích sưu tầm.
+"Nhà nước có việc của nhà nước. Mình buôn bán thì cứ buôn bán."
 
-Trong đầu tôi, Lão Đại hừ một tiếng: "Mộ to thì có đồ to. Ngươi đi xem thử đi."
+Tôi ngồi nghe, chẳng để tâm mấy. Ở Huyền Kinh, chuyện đào trúng mộ nhiều như chuyện mưa. Hồi ấy tôi chỉ nghĩ chắc văn phòng kia là của ông lớn nào thích sưu tầm.
 
-Lão Tứ chậm rãi: "Đồ trong mộ là của người chết. Đừng đụng vào."
+Lão Đại hừ một tiếng trong đầu tôi:
 
-Lão Tam: "Đi xem! Đi xem! Biết đâu có vàng!"
+"Mộ to thì có đồ to. Ngươi đi xem thử đi."
 
-"Có vàng thì cũng là vàng của lính," tôi bảo nó, rồi đứng dậy, đi khiêng tiếp chuyến hàng sau.
+Lão Tứ chậm rãi:
 
----
+"Đồ trong mộ là của người chết. Đừng đụng vào."
 
-Gần trưa, tôi ghé sạp lão Mai.
+Lão Tam thì nhao lên:
 
-Sạp của lão Mai nằm ở cuối dãy phố thứ ba, nhỏ nhất chợ, chỉ một cái bàn gỗ kê dưới mái hiên, bày lèo tèo mấy cái ấm đất, vài cái chặn giấy bằng đá, một hộp tiền đồng loại rẻ nhất. Chẳng ai thấy lão bán được gì bao giờ. Vậy mà lão vẫn ngồi đó, ngày này qua ngày khác, mười mấy năm, sáng sớm dọn hàng, tối mịt mới cất.
+"Đi xem! Đi xem! Biết đâu có vàng!"
 
-Lão Mai năm ấy chắc đã ngoài sáu mươi. Người gầy, lưng hơi còng, tóc cắt ngắn bạc như cước. Lão chỉ có một con mắt sáng. Con mắt bên trái đục trắng như sữa, không biết bị từ bao giờ. Lão bảo hồi trẻ đi lính, bị mảnh đạn văng vào. Ở chợ chẳng ai hỏi thêm.
+Tôi bảo nó:
 
-Lão có một cái tật mà người trong chợ ai cũng biết: lão nhìn tay người ta.
+"Có vàng thì cũng là vàng của chính quyền."
 
-Ai bước vào sạp, lão nhìn mặt một giây. Rồi nhìn cánh tay, cổ tay, mu bàn tay, gáy, lâu gấp mười lần. Người ta bảo đó là tật của dân buôn đồ cổ lâu năm, nhìn tay đoán được khách giàu hay nghèo, thật thà hay gian. Tôi thì nghĩ đơn giản hơn: lão sợ trộm.
+Rồi tôi đứng dậy, đi khiêng chuyến hàng sau.
 
-"Thằng Quân." Lão gọi khi thấy tôi. "Ăn chưa?"
+Gần trưa tôi ghé sạp lão Mai.
+
+Sạp lão Mai ở cuối dãy phố thứ ba, nhỏ nhất chợ, có mỗi cái bàn gỗ kê dưới mái hiên, bày lèo tèo mấy cái ấm đất, vài cái chặn giấy bằng đá, một hộp tiền đồng loại rẻ nhất. Chưa ai thấy lão bán được món gì, vậy mà mười mấy năm nay lão vẫn ngồi đấy, ngày nào cũng sáng sớm dọn hàng, tối mịt mới cất.
+
+Năm ấy lão Mai chắc đã ngoài 60, người gầy, lưng hơi còng, tóc cắt ngắn bạc như cước. Lão chỉ có một mắt sáng, mắt trái đục trắng như sữa, chẳng biết bị từ bao giờ. Lão bảo hồi trẻ đi lính bị mảnh đạn văng vào, ở chợ cũng chẳng ai hỏi thêm.
+
+Lão có cái tật cả chợ đều biết là hay nhìn tay người ta. Ai bước vào sạp, lão nhìn mặt 1 giây, rồi nhìn cánh tay, cổ tay, mu bàn tay, gáy, lâu gấp 10. Người ta bảo dân buôn đồ cổ lâu năm đều thế, nhìn tay là đoán được khách giàu hay nghèo, thật thà hay gian. Tôi thì nghĩ đơn giản hơn, chắc lão sợ trộm.
+
+Lão thấy tôi thì gọi:
+
+"Tiểu Quân. Ăn chưa?"
 
 "Chưa ạ."
 
-Lão cúi xuống gầm bàn, lấy ra một cái cặp lồng nhôm, đổ ra bát một vắt mì trộn tương đen, đẩy sang phía tôi. Mười mấy năm nay, cứ trưa nào tôi qua là lão có một bát mì. Lão nấu dư, lão bảo vậy. Tôi chưa bao giờ thấy lão ăn phần còn lại.
+Lão cúi xuống gầm bàn lấy ra cái cặp lồng nhôm, trút ra bát một vắt mì trộn tương đen, đẩy sang phía tôi. Mười mấy năm nay trưa nào tôi qua là lão có một bát mì, lão bảo nấu dư. Phần còn lại thì tôi chưa thấy lão ăn bao giờ.
 
-Tôi ngồi xổm cạnh bàn, ăn.
+Tôi ngồi xổm cạnh bàn ăn. Lão hỏi:
 
-"Thi xong rồi hả?" lão hỏi.
+"Thi xong rồi hả?"
 
 "Xong rồi ạ. Trượt."
 
-"Ừ." Lão gật đầu, như thể chuyện tôi trượt là chuyện trời mưa. "Trượt thì thôi."
+Lão gật đầu, như thể tôi trượt cũng như trời mưa:
 
-"Trượt mà vẫn có bát mì của ông thì cháu chưa lỗ," tôi nói, miệng đầy mì.
+"Ừ. Trượt thì thôi."
 
-Lão khịt mũi một cái, không biết là cười hay chê.
+Tôi nói, miệng đầy mì:
 
-Rồi lão nhìn tôi, theo cái kiểu của lão. Nhìn mặt một giây. Nhìn cánh tay trần của tôi, từ vai xuống cổ tay. Nhìn gáy. Cái nhìn ấy tôi đã quen từ bé, quen đến mức không còn thấy lạ.
+"Trượt mà vẫn có bát mì của ông thì cháu chưa lỗ."
 
-Rất nhiều năm sau tôi mới biết, mười mấy năm ngồi ở cái sạp không bán được gì ấy, lão Mai đã nhìn tay của gần như tất cả những người từng đi qua chợ đồ cổ Huyền Kinh. Lão tìm một thứ. Và sáng hôm ấy, trên cánh tay tôi, lão chưa thấy gì cả.
+Lão khịt mũi một cái, chẳng biết cười hay chê. Rồi lão nhìn tôi theo cái kiểu của lão, nhìn mặt 1 giây, nhìn cánh tay trần của tôi từ vai xuống cổ tay, nhìn gáy. Cái nhìn ấy tôi quen từ bé, quen đến mức chẳng còn thấy lạ.
 
-Ăn xong, tôi rửa bát ở vòi nước đầu ngõ, mang trả lão. Lão đang lim dim dưới mái hiên, quạt nan đặt trên đùi.
+Mãi về sau tôi mới biết, mười mấy năm ngồi ở cái sạp không bán được gì ấy, lão Mai đã nhìn tay gần như tất cả những người từng qua chợ đồ cổ Huyền Kinh để tìm một thứ. Sáng hôm ấy, trên tay tôi lão vẫn chưa thấy gì.
 
-"Mai cháu lại qua," tôi nói.
+Ăn xong tôi ra vòi nước đầu ngõ rửa bát, mang trả lão. Lão đang lim dim dưới mái hiên, quạt nan đặt trên đùi.
 
-"Ừ," lão nói, không mở mắt.
+"Mai cháu lại qua."
+
+Lão không mở mắt.
+
+"Ừ."
 
 ## Chương 2: Sơn Hải Đồ
 
-Năm giờ chiều, Lão Hầu đi ăn cưới.
+5 giờ chiều, Lão Hầu đi ăn cưới.
 
-Ông mặc cái áo sơ mi trắng duy nhất, cổ áo đã sờn, là phẳng từ tối hôm trước. Tóc hai bên chải dầu bóng, vuốt sang che chỗ hói. Túi áo ngực cắm một cái phong bì đỏ, bên trong là năm mươi đồng mà từ sáng đến giờ ông đã đếm lại ba lần.
+Ông mặc cái sơ mi trắng duy nhất, cổ đã sờn, là phẳng từ tối hôm trước. Tóc hai bên chải dầu bóng, vuốt sang che chỗ hói. Túi áo ngực cắm cái phong bì đỏ, trong là 50 đồng mà từ sáng ông đã đếm lại 3 lần. Ra đến cửa tiệm, ông quay lại nhìn thằng con.
 
-Đứng ở cửa tiệm, ông quay lại nhìn thằng con.
-
-"Bảy giờ đóng cửa."
+"7 giờ đóng cửa."
 
 "Vâng."
 
@@ -118,212 +126,174 @@ Năm giờ chiều, Lão Hầu đi ăn cưới.
 
 "Vâng."
 
-Ông liếc lên nóc tủ kính, chỗ cái hộp sắt sơn xanh vẫn khoá móc nằm yên. Rồi ông liếc sang tôi. Tôi cúi xuống buộc lại dây giày, buộc xong mới ngẩng lên cười.
+Ông liếc lên nóc tủ kính, chỗ cái hộp sắt sơn xanh vẫn khoá móc nằm yên, rồi liếc sang tôi. Tôi cúi xuống buộc lại dây giày, buộc xong mới ngẩng lên cười.
 
-"Chú đi vui," tôi nói. "Uống ít thôi, mai còn đếm mực."
+"Chú đi vui. Uống ít thôi, mai còn đếm mực."
 
-Lão Hầu thở dài, như một người biết rõ mình đang bị lừa mà không có thời gian vạch mặt. Ông bước ra ngõ, vẫy một chiếc xe ôm, đi về phía Tây Thành.
+Lão Hầu thở dài, cái kiểu người biết thừa mình đang bị lừa mà không có thì giờ vạch mặt, rồi ra ngõ vẫy một chiếc xe ôm, đi về phía Tây Thành.
 
-Hầu Tử đứng ở cửa nhìn theo cho đến khi chiếc xe khuất hẳn sau góc phố. Rồi nó quay vào, kéo cánh cửa kính lùa lại, cài then.
+Hầu Tử đứng ở cửa nhìn theo đến khi chiếc xe khuất hẳn sau góc phố mới quay vào, kéo cánh cửa kính lùa lại, cài then. Đồng hồ trên tường chỉ 5 giờ 20.
 
-Đồng hồ trên tường chỉ năm giờ hai mươi.
+"7 giờ mới đóng cửa cơ mà."
 
-"Bảy giờ mới đóng cửa cơ mà," tôi nói.
+Hầu Tử vừa nói vừa với tay lên vặn kim đồng hồ:
 
-"Thì bây giờ là bảy giờ," nó nói, rồi với tay vặn kim đồng hồ.
+"Thì bây giờ là 7 giờ."
 
----
+Nó bật cả đèn tuýp lẫn đèn bàn, kéo ghế da đỏ ra giữa phòng, ngả lưng ghế xuống phẳng như cái giường hẹp, lau cồn, trải lên một tấm khăn sạch. Nó lôi từ kho ra một cái bao vải, bày lên bàn từng thứ: máy xăm, kim mới còn trong giấy bạc, cốc mực nhỏ bằng nắp chai, giấy than để in hình lên da, kem mỡ, băng gạc. Nó làm chậm và kỹ, y như bố nó. Tôi đứng nhìn mà lạ, thằng bạn lanh chanh không ngồi yên nổi 1 phút của tôi, cầm đồ nghề lên thì như biến thành người khác.
 
-Hầu Tử bật cả đèn tuýp lẫn đèn bàn, kéo ghế da đỏ ra giữa phòng, ngả lưng ghế xuống phẳng như một cái giường hẹp, lau bằng cồn, trải lên một tấm khăn sạch. Nó lôi từ trong kho ra một cái bao vải, mở ra, bày lên bàn từng thứ một: máy xăm, kim mới còn trong giấy bạc, cốc mực nhỏ bằng nắp chai, giấy than để in hình lên da, kem mỡ, băng gạc. Nó làm cẩn thận, chậm rãi, y như bố nó. Tôi đứng nhìn mà thấy lạ. Thằng bạn lanh chanh không ngồi yên được một phút của tôi, cầm đồ nghề lên thì như biến thành người khác.
+Nó phủi tay:
 
-"Rồi," nó nói, phủi tay. "Giờ chọn hình."
+"Rồi. Giờ chọn hình."
 
-"Tao muốn hình oai," tôi nói. "Oai nhất."
+"Tao muốn hình oai. Oai nhất."
 
 "Biết rồi. Ngồi đây."
 
-Nó trèo lên ghế, với lên nóc tủ quần áo trong góc, lấy xuống một cuốn sách.
+Nó trèo lên ghế, với lên nóc tủ quần áo trong góc, lấy xuống một cuốn sách to, dày, khâu chỉ kiểu cũ, bìa vải xanh bạc gần hết màu, rách mất một góc. Trên bìa có 3 chữ bút lông viết tay đã mờ: **Sơn Hải Đồ**.
 
-Đó là một cuốn sách to, dày, khâu chỉ kiểu cũ, bìa vải xanh đã bạc gần hết màu, rách mất một góc. Trên bìa có ba chữ viết tay, nét bút lông đã mờ: **Sơn Hải Đồ**.
+Hầu Tử thổi bụi trên bìa:
 
-"Bố tao mua ở chợ đồ cổ ba năm trước," Hầu Tử nói, thổi bụi trên bìa. "Mười đồng. Lão bán bảo đây là bản chép tay đời Thanh. Bố tao bảo lão nói phét, nhưng tranh đẹp nên mua về làm mẫu. Mấy hình độc nhất của tiệm đều chép từ đây ra."
+"Bố tao mua ở chợ đồ cổ 3 năm trước, 10 đồng. Lão bán bảo đây là bản chép tay đời Thanh. Bố tao bảo lão nói phét, nhưng tranh đẹp nên mua về làm mẫu. Mấy hình độc nhất của tiệm đều chép ở đây ra."
 
-Nó đặt cuốn sách lên bàn, dưới ngọn đèn cổ cò, rồi lật trang đầu.
+Nó đặt cuốn sách lên bàn dưới ngọn đèn cổ cò, lật trang đầu.
 
-Tôi phải công nhận, cuốn sách ấy đẹp.
+Phải công nhận cuốn sách ấy đẹp. Mỗi trang một con vật, vẽ mực tàu, nét mảnh như tơ, có chỗ tô son, tô chàm, vàng nghệ đã phai. Cạnh mỗi con có mấy dòng chữ nhỏ li ti chú giải tên gọi, hình dáng, nơi ở, ăn vào thì được gì. Trang đầu là con cáo chín đuôi, đuôi xoè ra như cái quạt. Trang thứ hai là con chim một chân, toàn thân đỏ, mỏ trắng, đứng giữa đám lửa. Trang thứ ba là con trâu có một mắt giữa trán. Rồi con cá có cánh, con rắn chín đầu, con khỉ trắng 4 tai. Con nào cũng quái, trông như sắp nhìn ra khỏi trang giấy.
 
-Mỗi trang là một con vật. Vẽ bằng mực tàu, nét mảnh như tơ, có chỗ tô màu son, màu chàm, màu vàng nghệ đã phai. Cạnh mỗi con là mấy dòng chữ nhỏ li ti, chú giải tên gọi, hình dáng, nơi ở, ăn vào thì được gì.
-
-Trang thứ nhất là một con cáo chín đuôi, đuôi xoè ra như cái quạt. Trang thứ hai là một con chim chỉ có một chân, toàn thân đỏ, mỏ trắng, đứng giữa một đám lửa. Trang thứ ba là một con trâu có một mắt ở giữa trán. Rồi một con cá có cánh. Rồi một con rắn chín đầu. Rồi một con khỉ trắng có bốn tai. Con nào cũng kỳ quái, con nào cũng như đang nhìn ra khỏi trang giấy.
-
-Hầu Tử lật chậm, tay vuốt mép giấy cẩn thận như sợ nó vỡ.
-
-Đến một trang, tôi đặt tay lên.
+Hầu Tử lật chậm, tay vuốt mép giấy như sợ nó vỡ. Đến một trang thì tôi đặt tay lên.
 
 "Con này."
 
-Đó là một con rồng. Mình dài, vảy dày, bốn chân năm móng, cuộn giữa mây và nước. Lưng nó mọc một đôi cánh lớn như cánh dơi. Chú giải bên cạnh, Hầu Tử đọc to: "Ứng Long... ở cực nam... giết Xi Vưu và Khoa Phụ..."
+Một con rồng mình dài, vảy dày, 4 chân 5 móng, cuộn giữa mây nước, lưng mọc một đôi cánh lớn như cánh dơi. Hầu Tử đọc to chú giải bên cạnh:
 
-"Rồng có cánh," tôi nói. "Oai."
+"Ứng Long... ở cực nam... giết Xi Vưu và Khoa Phụ..."
 
-"Rồng," Hầu Tử nói, mặt chán ngán. "Rồng thì cả phố xăm rồi. Thằng Béo bán bánh bao cũng có một con trên lưng. Mày muốn giống thằng Béo à?"
+"Rồng có cánh. Oai."
+
+Hầu Tử chán ngán ra mặt:
+
+"Rồng thì cả phố xăm rồi. Thằng Béo bán bánh bao cũng có một con trên lưng. Mày muốn giống thằng Béo à?"
 
 "Rồng có cánh cơ mà."
 
 "Thì thằng Béo cũng bảo con của nó có cánh. Nó trả có nửa tiền, bố tao xăm cho nửa đám mây, trông như cái cánh."
 
-Tôi chưa kịp cãi thì bốn giọng trong đầu tôi đã cãi trước.
+Tôi chưa kịp cãi thì 4 giọng trong đầu đã cãi trước. Lão Đại quát lên, đắc ý ra mặt:
 
-"Rồng!" Lão Đại quát lên, giọng tràn đầy đắc ý. "Thằng nhóc này rốt cuộc cũng có mắt nhìn. Rồng là vua của muôn loài có vảy. Xăm rồng!"
+"Rồng! Thằng nhóc này rốt cuộc cũng có mắt nhìn. Rồng là vua của muôn loài có vảy. Xăm rồng!"
 
-"Rồng cái gì mà rồng." Lão Tam the thé. "Xăm chim! Ta đã nói từ hôm qua rồi, chim lông đỏ, đuôi dài, bay lên trời là cả trời rực lửa. Rồng thì to xác, chậm chạp, mặt mũi dữ tợn, xăm lên lưng chỉ để dọa trẻ con."
+Lão Tam the thé:
+
+"Rồng cái gì mà rồng. Xăm chim! Ta đã nói từ hôm qua rồi, chim lông đỏ, đuôi dài, bay lên trời là cả trời rực lửa. Rồng thì to xác, chậm chạp, mặt mũi dữ tợn, xăm lên lưng chỉ để doạ trẻ con."
 
 "Ngươi nói ai to xác chậm chạp?"
 
 "Ta nói rồng. Ngươi chột dạ cái gì?"
 
-"Hổ," Lão Nhị nói. Một chữ duy nhất, lạnh băng. Cả năm nó mới nói một chữ, mà lại chọn đúng lúc này.
+Lão Nhị cả năm mới mở miệng vài lần, thế mà lại chọn đúng lúc này, buông một chữ lạnh băng:
 
-"Rùa sống lâu," Lão Tứ chen vào, vẫn chậm rãi, hiền lành. "Xăm con rùa, đời người bình an."
+"Hổ."
 
-"Ai lại xăm con rùa lên lưng!" Lão Đại và Lão Tam đồng thanh quát. Đó là lần duy nhất trong năm hai đứa ấy đồng ý với nhau.
+Lão Tứ vẫn chậm rãi, hiền lành chen vào:
 
-Rồi cả bốn cùng nói một lúc, câu nọ đè lên câu kia. Tôi chỉ còn nghe ra từng mẩu: mưa, lửa, lại "Hổ", rồi cái gì đó về chuyện nhẫn nại. Càng lúc càng to, như mấy cái loa phường mở cùng lúc ngay trong hộp sọ.
+"Rùa sống lâu. Xăm con rùa, đời người bình an."
 
-"Tao xăm chứ có phải chúng mày xăm đâu," tôi gắt thầm. "Cãi nữa tao xăm con rùa thật."
+Lão Đại với Lão Tam đồng thanh quát, cả năm mới có một lần hai đứa ấy cùng phe:
 
-Lão Tứ bảo: "Phải đấy." Ba giọng kia gào lên to gấp đôi.
+"Ai lại xăm con rùa lên lưng!"
 
-Mười mấy năm sống với chúng, tôi chưa thấy chúng cãi nhau dữ như thế bao giờ.
+Rồi cả 4 nói cùng một lúc, câu nọ đè câu kia, tôi chỉ còn nghe ra từng mẩu: mưa, lửa, lại "Hổ", rồi gì đó về chuyện nhẫn nại. Càng lúc càng to, như mấy cái loa phường mở cùng lúc ngay trong hộp sọ. Tôi gắt thầm:
 
-Tôi ôm đầu.
+"Tao xăm chứ có phải chúng mày xăm đâu. Cãi nữa tao xăm con rùa thật."
 
-"Mày sao thế?" Hầu Tử hỏi.
+Lão Tứ bảo:
+
+"Phải đấy."
+
+3 giọng kia gào to gấp đôi. Mười mấy năm sống với chúng, chưa bao giờ tôi thấy chúng cãi nhau dữ thế. Tôi ôm đầu. Hầu Tử hỏi:
+
+"Mày sao thế?"
 
 "Nhức đầu."
 
-Từ bé, tôi chỉ biết một cách duy nhất để bốn giọng ấy im: ngủ. Tôi ngủ thì chúng cũng lặng dần, như bốn người ngồi canh bên giường một đứa trẻ, thấy nó nhắm mắt thì tự khắc hạ giọng.
+Từ bé tôi chỉ biết mỗi một cách làm 4 giọng ấy im là đi ngủ. Tôi ngủ thì chúng cũng lặng dần, như mấy người ngồi canh bên giường đứa trẻ, thấy nó nhắm mắt thì tự khắc hạ giọng.
 
-Tôi cởi áo, vắt lên thành ghế, rồi nằm sấp xuống chiếc ghế da đỏ đã ngả phẳng, úp mặt vào khuỷu tay.
+Tôi cởi áo vắt lên thành ghế, nằm sấp xuống chiếc ghế da đỏ đã ngả phẳng, úp mặt vào khuỷu tay, nói giọng nghèn nghẹt:
 
-"Mày chọn đi," tôi nói, giọng nghẹt trong khuỷu tay. "Chọn xong thì xăm luôn, khỏi gọi tao. Tao ngủ một lúc."
+"Mày chọn đi. Chọn xong thì xăm luôn, khỏi gọi tao. Tao ngủ một lúc."
 
 "Tao chọn thật đấy nhé?"
 
 "Ừ. Miễn oai."
 
-Đó là quyết định ngu ngốc nhất đời tôi. Và tôi đã đưa ra nó chỉ để bốn cái giọng trong đầu im đi một lúc.
+Đấy là cái quyết định ngu nhất đời tôi, mà tôi quyết chỉ để trong đầu được yên một lúc.
 
 ---
 
-Tôi nằm nghe tiếng Hầu Tử lật sách sột soạt bên cạnh, tiếng quạt trần kẽo kẹt, tiếng thiêu thân đập vào bóng đèn tuýp. Bốn giọng dịu xuống dần. Lão Đại vẫn còn lầm bầm. Lão Tam vẫn còn hậm hực. Lão Tứ bảo tôi thở chậm thôi. Rồi tiếng của chúng xa dần, mỏng dần, như tiếng người nói chuyện ở phòng bên.
+Tôi nằm nghe Hầu Tử lật sách sột soạt bên cạnh, quạt trần kẽo kẹt, thiêu thân đập vào bóng đèn tuýp. 4 giọng dịu dần. Lão Đại còn lầm bầm, Lão Tam còn hậm hực, Lão Tứ bảo tôi thở chậm thôi, rồi tiếng chúng xa dần, mỏng dần như người nói chuyện ở phòng bên. Tôi ngủ thiếp đi trên ghế xăm, lưng trần, dưới ánh đèn sáng trưng.
 
-Tôi ngủ thiếp đi trên ghế xăm, lưng trần, giữa ánh đèn sáng trưng.
+Đoạn sau tôi không thấy, là Hầu Tử kể lại cho tôi. Nó kể chẳng phải một lần, lần nào giọng cũng nửa ân hận nửa tự hào.
 
-Những gì xảy ra trong tiệm sau đó, tôi không thấy. Mãi về sau Hầu Tử mới kể lại cho tôi, kể không chỉ một lần, lần nào cũng bằng cái giọng của một thằng vừa ân hận vừa có chút tự hào.
+Nó ngồi một mình dưới ngọn đèn cổ cò lật tiếp. Lật qua mấy con chim thì chê giống gà, qua mấy con hổ thì chê phố nào cũng có. Đến con rắn chín đầu nó dừng khá lâu rồi lắc đầu, 9 cái đầu xăm lên lưng thì tốn mực lắm.
 
-Hầu Tử ngồi một mình dưới ngọn đèn cổ cò, lật tiếp cuốn sách.
+Rồi nó lật đến một trang gần cuối sách. Giữa trang vẽ một thứ mà thoạt nhìn nó không hiểu là con gì: một cái túi tròn căng, vàng như lòng đỏ trứng, nhưng bên trong lại ánh lên sắc đỏ như có lửa đang cháy. Thân túi mọc ra 6 cái chân ngắn mập với 4 cái cánh xoè rộng như đang bay. Con vật ấy không có đầu, mắt mũi miệng cũng chẳng có, chỗ lẽ ra là mặt chỉ là một khoảng tròn trơn nhẵn, mờ mịt như sương.
 
-Nó lật qua mấy con chim, nó chê giống gà. Lật qua mấy con hổ, nó chê phố nào cũng có. Lật qua một con rắn chín đầu, nó dừng lại khá lâu, rồi lắc đầu, vì chín cái đầu xăm lên lưng thì tốn mực.
+Nó đang múa, 6 chân co duỗi, 4 cánh nghiêng, cả thân uốn theo một nhịp mà người nhìn tự dưng nghe ra được, dù trang giấy chẳng phát ra tiếng nào.
 
-Rồi nó lật đến một trang gần cuối sách.
+Hầu Tử kể, lần đầu nhìn thấy nó suýt bật cười. Một cái túi biết múa. Xăm cái này lên lưng thằng bạn thì cả chợ cười thối mũi.
 
-Giữa trang là một hình vẽ mà thoạt nhìn, Hầu Tử không hiểu đó là con gì.
+Rồi nó đọc chú giải. Dòng đầu chép nguyên văn sách cổ, chữ nhỏ, đều:
 
-Một cái túi.
+*Có thần, hình như túi vàng, đỏ như lửa đan, sáu chân bốn cánh, hỗn độn không mặt mũi, biết ca múa, đó là Đế Giang.*
 
-Một cái túi tròn căng, vàng như lòng đỏ trứng, nhưng ánh lên một sắc đỏ như lửa đang cháy bên trong. Từ thân túi mọc ra sáu cái chân, ngắn và mập, và bốn cái cánh, xoè rộng như đang bay. Con vật ấy không có đầu. Không có mắt, không có tai, không có mũi, không có miệng. Chỗ lẽ ra phải là mặt chỉ là một khoảng tròn trơn nhẵn, mờ mịt như sương.
+Bên dưới, khác nét bút, khác cả mực, có người viết thêm mấy dòng như lời bình của người chép sách:
 
-Nó đang múa. Sáu chân co duỗi, bốn cánh nghiêng, toàn thân uốn lượn theo một nhịp điệu mà người nhìn tự nhiên nghe ra được, dù trang giấy chẳng có âm thanh nào.
+*Đế Giang tức Hỗn Độn, vua của Trung Thổ. Trước khi trời đất phân, đã có nó. Muôn thú trong sách này, đều ở dưới nó.*
 
-Hầu Tử kể, lần đầu nhìn thấy, nó suýt bật cười. Một cái túi biết múa. Xăm cái này lên lưng thằng Quân thì cả chợ cười thối mũi.
+Hầu Tử đọc đi đọc lại câu cuối 3 lần. Muôn thú trong sách này đều ở dưới nó, tức là rồng có cánh cũng ở dưới, chim lửa cũng ở dưới, hổ với rắn chín đầu với cáo chín đuôi đều ở dưới cái túi không mặt này.
 
-Rồi nó đọc chú giải.
+Nó gấp sách lại, thế là quyết. Nó liếc sang tôi đang ngủ ngáy trên ghế, chẳng buồn gọi dậy hỏi.
 
-Dòng thứ nhất chép nguyên văn sách cổ, chữ nhỏ, đều:
+Về sau, lần nào kể đến đoạn này Hầu Tử cũng vỗ đùi:
 
-*"Có thần, hình như túi vàng, đỏ như lửa đan, sáu chân bốn cánh, hỗn độn không mặt mũi, biết ca múa, đó là Đế Giang."*
+"Mày bảo oai nhất còn gì. Sách viết thế. Vua của muôn thú. Mày tìm đâu ra con nào oai hơn?"
 
-Bên dưới, bằng một nét bút khác, mực khác, có người viết thêm mấy dòng, như lời bình của người chép sách:
+Lần nào tôi cũng cứng họng.
 
-*"Đế Giang tức Hỗn Độn, vua của Trung Thổ. Trước khi trời đất phân, đã có nó. Muôn thú trong sách này, đều ở dưới nó."*
+Chọn xong hình, Hầu Tử đi lấy mực. Hình trong sách tô vàng đỏ. Nó lấy mực đỏ trong tủ kính ra soi dưới đèn, chê nhạt, bèn lôi cái thùng các-tông tôi khiêng vào kho tối qua ra, cắt dây gai, mở nắp. Trong thùng là mấy chục lọ mực thuỷ tinh xếp nghiêng, chèn giấy báo, giữa đám lọ mực rẻ tiền ấy nằm lọt thỏm một cái hộp gỗ.
 
-Hầu Tử đọc đi đọc lại câu cuối ba lần.
+Hầu Tử kể, lúc nhấc cái hộp lên nó thấy tay mình lạnh đi một chút, như vừa chạm vào thành giếng.
 
-*Muôn thú trong sách này, đều ở dưới nó.*
+Hộp gỗ cũ, sẫm gần như đen, to cỡ hộp bánh trung thu, mép mòn tròn vì chẳng biết bao nhiêu bàn tay đã cầm qua. Nắp cài một cái chốt đồng nhỏ đã xỉn. Nó gạt chốt, mở nắp. Trong hộp lót vải đỏ đã sờn, trên lớp vải là một cái lọ sứ trắng cao chừng 1 gang tay, thân vẽ men lam mấy đường mây, miệng bịt sáp ong với giấy dầu, buộc chỉ đỏ.
 
-Rồng có cánh cũng ở dưới. Chim lửa cũng ở dưới. Hổ, rắn chín đầu, cáo chín đuôi, tất cả đều ở dưới cái túi không mặt này.
+Nó cắt chỉ, gỡ sáp. Một mùi tanh nhẹ bốc lên, chẳng giống mùi mực, nghe như mùi cái đinh cũ ngâm nước mưa, tanh tanh sắt gỉ.
 
-Nó đóng sách lại. Nó đã quyết. Nó liếc sang tôi đang ngủ ngáy trên ghế, và không đánh thức tôi dậy để hỏi.
+Nó nghiêng lọ, rót một ít ra cốc. Mực đặc hơn mực thường, đỏ sẫm đến gần như nâu. Đưa ra dưới đèn bàn thì mặt mực chẳng ánh đều như dầu mà lấm tấm từng chấm nhỏ xếp lớp chồng lên nhau, như vảy cá. Lắc nhẹ cốc, mấy chấm vảy dập dềnh, đổi từ đỏ sang vàng rồi lại về đỏ.
 
-Về sau, mỗi lần kể lại đến đoạn này, Hầu Tử lại vỗ đùi: "Mày bảo oai nhất còn gì. Sách viết thế. Vua của muôn thú. Mày tìm đâu ra con nào oai hơn?"
+Hầu Tử nhìn cốc mực ấy rất lâu, rồi ngó lên nóc tủ kính chỗ cái hộp sắt sơn xanh, rồi lại nhìn cái hộp gỗ. Nó nghĩ, theo đúng lời nó kể: hộp sắt là mực Nhật bố mua từ năm ngoái, còn đây là hàng mới về, xịn hơn cả mực Nhật, bố chưa kịp cất lên. Bố toàn thế, hàng tốt bố toàn để dành cho khách sộp. Mà tối nay khách sộp lại là thằng bạn thân nhất của nó.
 
-Lần nào tôi cũng cạn lời.
+Nó đậy nắp lọ sứ, đặt cạnh cốc mực, còn cái hộp gỗ thì bỏ lại vào thùng các-tông, đẩy vào gầm cầu thang.
 
----
+Rồi nó quay lại bên ghế xăm. Tôi vẫn ngủ. Nó kể tôi ngủ say đến mức nó lay vai 2 lần, hỏi có dậy xem hình không, tôi chỉ ừ hử một tiếng rồi ngáy tiếp. Nó nghĩ thằng này đã bảo xăm luôn, khỏi gọi, thế thì xăm luôn.
 
-Chọn xong hình, Hầu Tử đi lấy mực.
+Nó lấy cái gối mỏng nhét nhẹ xuống dưới ngực tôi cho lưng phẳng, lấy cồn sát trùng giữa lưng. Trong mơ tôi nhớ mang máng có một vệt lạnh buốt chạy dọc xương sống rồi tan đi. Nó áp tờ giấy than lên, miết nhẹ từ trong ra ngoài rồi bóc ra. Trên da tôi hiện lên mấy đường tím nhạt: một cái túi tròn, 6 cái chân, 4 cái cánh, và một khoảng trống ở chỗ lẽ ra là mặt.
 
-Hình trong sách tô màu vàng đỏ. Mực đỏ trong tủ kính của tiệm, nó lấy ra soi dưới đèn, chê nhạt. Nó lấy cái thùng các-tông tôi vừa khiêng vào kho tối qua, cắt dây gai, mở nắp. Bên trong là mấy chục lọ mực thuỷ tinh xếp nghiêng, chèn giấy báo.
+Nó ngắm hình in trên lưng tôi một lúc lâu, gật đầu, lẩm bẩm như nói với tôi mà cũng như nói với chính nó:
 
-Và ở giữa, nằm lọt thỏm giữa những lọ mực rẻ tiền, là một cái hộp gỗ.
+"Hình to, xăm giữa lưng. Mày nằm yên, để tao lo."
 
-Hầu Tử kể, lúc nhấc cái hộp lên, nó thấy tay mình lạnh đi một chút, như vừa chạm vào thành giếng.
-
-Hộp gỗ cũ, sẫm gần như đen, to cỡ hộp bánh trung thu. Mép hộp mòn tròn vì không biết bao nhiêu bàn tay đã cầm qua. Nắp cài một cái chốt đồng nhỏ, đã xỉn. Nó gạt chốt, mở nắp.
-
-Bên trong lót vải đỏ đã sờn. Trên lớp vải là một cái lọ sứ trắng, cao chừng một gang tay, miệng bịt bằng sáp ong và giấy dầu, buộc chỉ đỏ. Thân lọ vẽ men lam mấy đường mây.
-
-Nó cắt chỉ, gỡ sáp.
-
-Một mùi tanh nhẹ bốc lên. Không phải mùi tanh của mực. Là mùi sắt gỉ, như mùi của một cái đinh cũ ngâm trong nước mưa.
-
-Nó nghiêng lọ, rót một ít vào cốc mực.
-
-Mực đặc hơn mực thường. Màu đỏ sẫm, sẫm đến gần như nâu. Nhưng khi đưa ra dưới ánh đèn bàn, mặt mực ánh lên, không phải ánh đều như dầu, mà lấm tấm từng chấm nhỏ, xếp lớp chồng lên nhau, như vảy cá. Lắc nhẹ cốc, những chấm vảy ấy dập dềnh, đổi màu từ đỏ sang vàng, rồi lại đỏ.
-
-Hầu Tử nhìn cốc mực ấy rất lâu.
-
-Rồi nó nhìn lên nóc tủ kính, chỗ cái hộp sắt sơn xanh. Rồi nhìn lại cái hộp gỗ.
-
-Nó nghĩ, theo đúng lời nó kể: hộp sắt là mực Nhật bố mua từ năm ngoái. Còn đây là hàng mới về, xịn hơn cả mực Nhật, bố chưa kịp cất lên. Bố toàn thế. Hàng tốt bố toàn để dành cho khách sộp.
-
-Tối nay, khách sộp là thằng bạn thân nhất của nó.
-
-Nó đậy nắp lọ sứ, đặt cạnh cốc mực. Cái hộp gỗ, nó đặt lại vào thùng các-tông, đẩy vào gầm cầu thang.
+Hình to thì ai chả xăm giữa lưng, nó chẳng nghĩ ngợi gì chuyện ấy, còn tôi đang ngủ thì lại càng không. Nó bật máy, tiếng rè rè quen thuộc vang lên trong căn phòng nhỏ như tổ ong vò vẽ, rồi nhúng kim vào cốc mực đỏ.
 
 ---
 
-Rồi nó quay lại bên chiếc ghế xăm.
+Trong giấc ngủ tôi vẫn nghe 4 giọng ấy lầm rầm xa xa như mọi đêm. Lão Đại còn lẩm bẩm gì đó, không được xăm rồng thì xăm hổ cũng còn hơn. Lão Tam đang bận chê cái gối có mùi. Lão Tứ dặn tôi thở đều. Lão Nhị im.
 
-Tôi vẫn ngủ. Nó kể, tôi ngủ say đến mức nó lay vai hai lần, hỏi "Ê, có dậy xem hình không?", tôi chỉ ừ hử một tiếng rồi ngáy tiếp. Nó nghĩ: thằng này bảo xăm luôn, khỏi gọi. Thế thì xăm luôn.
+Mũi kim chạm vào da tôi, và 4 giọng trong đầu tôi im bặt.
 
-Nó lấy một cái gối mỏng, nhẹ nhàng nhét xuống dưới ngực tôi cho lưng phẳng hơn. Nó sát trùng giữa lưng tôi bằng cồn. Tôi nhớ mang máng trong mơ có một vệt lạnh buốt chạy dọc xương sống, rồi tan đi. Nó áp tờ giấy than lên, miết nhẹ từ trong ra ngoài, rồi bóc ra. Trên da tôi hiện lên những đường tím nhạt: một cái túi tròn, sáu cái chân, bốn cái cánh, và một khoảng trống ở chỗ lẽ ra là mặt.
+Tôi mở mắt. Mũi kim đầu chỉ hơi nhói như kiến cắn, đau thế chưa đủ làm tôi tỉnh. Cái làm tôi tỉnh là trong đầu bỗng yên ắng, thứ yên ắng cả đời tôi chưa gặp bao giờ.
 
-Nó ngắm hình in trên lưng tôi một lúc lâu, rồi gật đầu.
+Mười mấy năm nay, kể cả lúc ngủ say nhất, trong đầu tôi chưa bao giờ yên hẳn, lúc nào cũng có tiếng lầm rầm, tiếng hừ, tiếng cười khúc khích ở đâu đấy. Tối hôm trước chúng cũng từng im một lần, chỉ một nhịp, ngắn như cái chớp mắt, rồi lại nói tiếp.
 
-"Hình to," nó lẩm bẩm, như nói với tôi, như nói với chính nó. "Xăm giữa lưng. Mày nằm yên, để tao lo."
-
-Hình xăm to, ai cũng xăm giữa lưng. Nó không nghĩ gì về chuyện đó cả. Tôi đang ngủ, càng không.
-
-Nó bật máy xăm. Tiếng rè rè quen thuộc vang lên trong căn phòng nhỏ, như tổ ong vò vẽ.
-
-Nó nhúng kim vào cốc mực đỏ.
-
----
-
-Trong giấc ngủ, tôi vẫn nghe thấy bốn giọng ấy, xa xa, lầm rầm, như mọi đêm. Lão Đại còn lẩm bẩm một câu về chuyện "không được xăm rồng thì thôi, xăm hổ còn hơn". Lão Tam đang bận chê cái gối có mùi. Lão Tứ dặn tôi thở đều. Lão Nhị im.
-
-Mũi kim chạm vào da tôi.
-
-Và bốn giọng trong đầu tôi im bặt.
-
-Tôi mở mắt.
-
-Không phải vì đau. Mũi kim đầu tiên chỉ hơi nhói, như bị kiến cắn. Tôi tỉnh dậy vì một thứ tôi chưa từng gặp trong đời: im lặng.
-
-Mười mấy năm nay, kể cả lúc ngủ say nhất, trong đầu tôi chưa bao giờ hoàn toàn yên tĩnh. Bao giờ cũng có một tiếng lầm rầm, một tiếng hừ, một tiếng cười khúc khích ở đâu đó. Tối hôm trước, chúng cũng từng im một lần, chỉ một nhịp, ngắn như một cái chớp mắt, rồi lại nói tiếp.
-
-Lần này, tôi nằm úp mặt trên ghế xăm, nghe tiếng máy xăm rè rè sau lưng, nghe tiếng quạt trần kẽo kẹt, và chờ.
+Lần này tôi nằm úp mặt trên ghế xăm, nghe máy xăm rè rè sau lưng, nghe quạt trần kẽo kẹt, và chờ.
 
 Chúng không nói lại nữa.

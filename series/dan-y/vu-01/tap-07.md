@@ -4,7 +4,7 @@
 
 ## Cảnh
 
-1. **Vào tiệm:** mối chợ đen cùng sáu đàn em (người thường, cầm tuýp sắt) và gã Cổ Điêu. Lão Hầu chạy tới, xin lỗi rối rít, đưa lại lọ sứ đã vơi.
+1. **Vào tiệm:** mối chợ đen cùng 7 đàn em (người thường, cầm tuýp sắt) và gã Cổ Điêu. Lão Hầu chạy tới, xin lỗi rối rít, đưa lại lọ sứ đã vơi.
 2. **Gã Cổ Điêu ngửi lọ:** "Dùng rồi." Gã hỏi: "Ai mang hình?"
 3. **Chối:**
    - Lão Hầu không biết thật, vì ông đi vắng.

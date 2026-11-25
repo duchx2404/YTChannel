@@ -1,4 +1,4 @@
-# Tập 1: Người không già
+# Tập 1: Bất lão nhân
 
 > Vụ 1 "Mở màn" · khoảng 1–2 chương · **Ngày -1** (cuối tháng Bảy, thập niên 90; hôm có điểm thi đại học) · Huyền Kinh: chợ đồ cổ, nhà cũ của ông nội · [ĐỀ XUẤT; tên tập là tên tạm]
 
@@ -6,7 +6,7 @@
 
 1. **Khung kể, hiện tại** [CHỐT lý do kể; cảnh cụ thể ĐỀ XUẤT]:
    - Nhiều năm sau, giữa tận thế kiểu mới: ai xăm mực thường cũng có sức mạnh, phố xá hỗn loạn.
-   - Anh bị chặn lại ở chợ khi đang mua rau thịt "về cho vợ nấu". Không nói vợ là ai (giấu đến cuối series). Máy nhận diện khuôn mặt đã khớp anh với một tấm ảnh hồ sơ cũ chụp từ thập niên 90.
+   - Anh bị chặn lại ở chợ khi đang mua rau thịt "về cho vợ nấu". Không nói vợ là ai (giấu đến cuối series). Máy nhận diện khuôn mặt đã khớp anh với một tấm ảnh hồ sơ cũ chụp từ thập niên 90 (Trường Sinh ở Cửu Đỉnh 24 năm; hiện tại cách lúc Cửu Đỉnh bị xoá sổ khoảng 50 năm, tức cách lúc chụp ảnh khoảng 74 năm).
    - Một "phòng họp" của chính phủ, thực chất là phòng thẩm vấn: họ nghi anh là nguồn gốc của tận thế mới. Túi rau đặt trên bàn.
    - Người thẩm vấn, trẻ hơn anh nhiều tuổi mà trông già hơn, hỏi: "Sức mạnh này từ đâu ra?" Sổ sách của Cửu Đỉnh đã mất hết; cả tổ chức chỉ còn ba người sống, đều là người Đội 9. Họ hỏi về vợ anh và hai người kia; anh không trả lời.
    - Anh soi mình trong tấm kính, vẫn là gương mặt mười tám tuổi. "Muốn hiểu, phải bắt đầu từ một tiệm xăm, vào một đêm mùa hè năm ấy."

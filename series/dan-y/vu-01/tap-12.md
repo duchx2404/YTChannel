@@ -14,9 +14,9 @@
    - **Tuyển:** dùng sức mạnh ấy để chống tứ hung.
    - Lý lẽ chính: phe tứ hung đã định vị được anh, nên thả ra ngoài là mồi. Giết thì không ai biết dị liệu Đế Giang sẽ đi đâu.
 3. **Trường Sinh được đưa vào** (Thu Phương giải). Anh mặc cả: "Tôi theo các người, làm gì cũng được. Các người bảo vệ nhà họ Hầu." Hội đồng chấp thuận: vật thu dung sống mà không hợp tác thì nguy hơn.
-4. **Ban hiệu** (cảnh hài):
-   - Tục cổ: ai vào cũng được ban hiệu theo hình xăm. Nhưng chưa ai từng ban hiệu cho Đế Giang, nên cãi nhau một trận.
-   - Chốt hiệu chính thức: **Vô Diện**.
+4. **Ban biệt danh** (cảnh hài):
+   - Tục cổ: ai vào cũng được ban biệt danh theo hình xăm. Nhưng chưa ai từng ban biệt danh cho Đế Giang, nên cãi nhau một trận.
+   - Chốt biệt danh chính thức: **Vô Diện**.
    - Ra khỏi phòng, anh nghe sau lưng có người lẩm bẩm "cái túi đỏ", "Hồng Nang".
 5. **Giao giám sát:** Thu Phương được giao giám sát anh. Cô không vui, nhưng không cãi lệnh.
 

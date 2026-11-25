@@ -10,11 +10,11 @@
    - **Mạnh Cực**, đã nấp sẵn từ trước, cắt dây kéo Lão Hầu ra khỏi xe.
    - Đàn em bỏ chạy tán loạn, mối chợ đen chạy theo.
 3. **Hạ gã Cổ Điêu:**
-   - Gã vừa vùng khỏi tay Trường Sinh, đang yếu. **Trưởng đội Thiên Cẩu** đánh hơi ra gã, khắc chế hung thú, khóa tay đè xuống đất.
-   - Dương Phi bắn một viên **đạn đặc chế** vào vai gã; trưởng đội dán lên con chim sừng trên cánh tay gã một **lá bùa chu sa** [CHỐT]. Năng lực bị phong tạm, tiếng khóc trẻ con tắt lịm. Gã bị đưa về giam ở khu vực đặc biệt của Cửu Đỉnh.
+   - Gã vừa vùng khỏi tay Trường Sinh, đang yếu. **Đội trưởng Thiên Cẩu** đánh hơi ra gã, khắc chế hung thú, khóa tay đè xuống đất.
+   - Dương Phi bắn một viên **đạn đặc chế** vào vai gã; đội trưởng dán lên con chim sừng trên cánh tay gã một **lá bùa chu sa** [CHỐT]. Năng lực bị phong tạm, tiếng khóc trẻ con tắt lịm. Gã bị đưa về giam ở khu vực đặc biệt của Cửu Đỉnh.
    - **Hà La Ngư** chạy vào tiệm cứu Hầu Tử đang ngất.
 4. **Đối mặt Trường Sinh:**
-   - Anh vẫn đang vô diện, lao vào hơi nóng gần nhất. Trưởng đội bị hất văng; chỉ Thu Phương, người mang bộ đồ hình, đỡ được. Cô né mấy đòn, kinh hãi.
+   - Anh vẫn đang vô diện, lao vào hơi nóng gần nhất. Đội trưởng bị hất văng; chỉ Thu Phương, người mang bộ đồ hình, đỡ được. Cô né mấy đòn, kinh hãi.
    - Cô từng đọc về cái túi đỏ không mặt trong sách cổ ở Dưỡng đường, nhưng chưa bao giờ nghĩ nó có thật.
 5. **Bốn thần thú kéo lại:**
    - Trong đầu Trường Sinh, bốn giọng lần đầu tiên nói cùng một lúc, hợp thành một giọng. Mắt tai anh trở lại từng chút.

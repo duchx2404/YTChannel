@@ -19,7 +19,7 @@
 ## Vì sao
 
 - **Vì sao Đế Giang bộc phát lúc này:** người mang bị dồn vào chỗ chết và hình xăm bị rạch ngang, nên **sức** của Đế Giang bùng ra để giữ thân. Đế Giang vẫn chưa tỉnh, không có ý chí; không mở khiếu nào (vuốt Cổ Điêu không phải vật liệu từ xác Đế Giang).
-- **Vì sao anh mất mắt tai:** Đế Giang là Hỗn Độn không mặt mũi; khi nó trồi lên thì người mang cũng thành "vô diện". Cũng là gốc cái hiệu "Vô Diện" về sau.
+- **Vì sao anh mất mắt tai:** Đế Giang là Hỗn Độn không mặt mũi; khi nó trồi lên thì người mang cũng thành "vô diện". Cũng là gốc cái biệt danh "Vô Diện" về sau.
 
 ## Hình xăm xuất hiện
 

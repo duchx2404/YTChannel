@@ -10,7 +10,7 @@
 2. **Tin buổi sáng:** báo đưa tin "nổ bình gas ở một tiệm xăm, nghi do băng côn đồ đến đòi nợ gây xô xát". Ngoại vụ (Lục Xứ, tức Thanh Điểu) đã lo vỏ bọc, giống cách Bí Văn Cục 749 dựng "sự cố điện".
 3. **Thu Phương ngồi canh:**
    - Đối thoại một bên cứng nhắc, một bên lém lỉnh. Cô trả lời từng câu như đọc điều lệ.
-   - Anh hỏi tên, cô chỉ nói hiệu: "Linh Vũ."
+   - Anh hỏi tên, cô chỉ nói biệt danh: "Linh Vũ."
    - Bốn giọng bình phẩm về cô (cảnh hài; giọng the thé khen, giọng lạnh chê, giọng nóng nảy bảo "đánh được đấy").
 4. **Giải thích tối thiểu:**
    - Cô kể: có thứ gọi là dị liệu, xăm vào thì có sức mạnh. Mực của anh là thứ không ai nhận ra.

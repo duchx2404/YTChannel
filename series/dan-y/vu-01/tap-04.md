@@ -30,4 +30,4 @@
 
 ## Móc cuối tập
 
-- Cùng giây phút ấy, cách đó hai cây số, trong một quán đêm, gã gầy cao có con chim sừng trên cánh tay bỗng ngửa cổ cười như người say, da nóng rực, khoái trá. Gã không biết nó ở đâu [CHỐT: chỉ bốn kẻ cầm đầu tứ hung định vị được], nhưng biết ngay chuyện này dính tới cái hộp hàng chưa giao.
+- Cùng giây phút ấy, cách đó hai cây số, trong một quán đêm, gã cao gầy có con chim sừng trên cánh tay bỗng ngửa cổ cười như người say, da nóng rực, khoái trá. Gã không biết nó ở đâu [CHỐT: chỉ bốn kẻ cầm đầu tứ hung định vị được], nhưng biết ngay chuyện này dính tới cái hộp hàng chưa giao.
