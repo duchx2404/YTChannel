@@ -6,7 +6,7 @@
 
 6 giờ 30 sáng, sương ngoài bãi sông còn chưa tan hết, chợ đầu mối Huyền Kinh đã dậy lên mùi tanh của máu tươi pha lẫn mùi cải thối bốc lên từ mấy rãnh thoát nước.
 
-Cái thời buổi này, bước chân ra khỏi cửa mua bó rau cũng phải giữ một mắt nhìn đường, một mắt nhìn cổ tay người đối diện.
+Cái thời buổi này, bước chân ra khỏi cửa mua bó rau cũng phải dè chừng mọi người xung quanh, trước sau trái phải, vì chẳng biết dưới lớp áo ai đang mang hình xăm, sau thắt lưng ai đang giắt con dao vẽ mực.
 
 Năm 2022 rồi. Không phải kiểu tận thế xác sống hay bầu trời đổ lửa như trong mấy bộ phim chiếu rạp hồi xưa. Thành phố Huyền Kinh vẫn đứng đó, nhà cao tầng vẫn sáng đèn suốt đêm, tàu điện ngầm vẫn chạy đúng giờ từng phút, loa phường sáng nào cũng rè rè đọc bản tin thời sự. Người ta vẫn đi làm, vẫn đóng thuế, vẫn đứng mặc cả từng đồng lẻ ở sạp cá. Chỉ có cái lõi bên trong của trật tự là đã mục ruỗng từ bao giờ.
 

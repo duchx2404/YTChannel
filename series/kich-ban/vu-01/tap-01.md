@@ -50,7 +50,7 @@
 
 **006** · 6s · Trung
 - **Hình:** Trong chợ: rãnh thoát nước đọng nước đỏ lờ nhờ, sạp cá, sạp rau. Người mua vừa mặc cả vừa liếc người đứng cạnh, ai cũng giữ chặt túi.
-- **DẪN:** "Thời buổi này, ra khỏi cửa mua bó rau cũng phải giữ một mắt nhìn đường, một mắt nhìn người đối diện."
+- **DẪN:** "Thời buổi này, ra khỏi cửa mua bó rau cũng phải dè chừng hết người xung quanh, vì chẳng biết dưới lớp áo ai có hình xăm, sau lưng ai giắt dao vẽ mực."
 
 **007** · 6s · Đặc tả
 - **Hình:** Quầy tiệm văn phòng phẩm ở cổng chợ: một hàng lọ mực đen bày ngay ngắn, bàn tay ai đó đặt mấy đồng lẻ xuống, cầm đi 1 lọ.
