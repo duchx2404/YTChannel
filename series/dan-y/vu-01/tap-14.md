@@ -10,7 +10,7 @@
    - Trong tay anh bị nhét một mảnh giấy cổ, chữ triện: "Trung Thổ hữu chủ." Đúng dòng Thượng Quan Lục viết ở tập 5; người xem biết, anh không biết.
 2. **Cửu Đỉnh tiếp viện:** quân đội phong toả cả đoạn đường, cho thấy thực quyền. Hai phe tứ hung rút.
 3. **Căn cứ Tứ Xứ (Tỳ Hưu):**
-   - Kho dị liệu **đào sâu trong lòng núi** [CHỐT], vốn là một công trình phòng không thời chiến tranh lạnh (thập niên 60–70): cửa thép, đường hầm dài, khu giam đặc biệt nơi không ai dùng được năng lực.
+   - Kho Di Mặc **đào sâu trong lòng núi** [CHỐT], vốn là một công trình phòng không thời chiến tranh lạnh (thập niên 60–70): cửa thép, đường hầm dài, khu giam đặc biệt nơi không ai dùng được năng lực.
    - Người giữ kho chỉ "ăn vào", không cho gì ra. Trường Sinh bị giam trong một phòng đá.
 4. **Thu Phương:** cô bị thương nhẹ, ngồi canh ngoài cửa. Hai người nói chuyện qua cửa sắt lần đầu tiên không cãi nhau. Cô hỏi ai cứu anh dưới nước; anh nói dối là tự thoát.
 5. **Kết vụ, các phe phản ứng:**

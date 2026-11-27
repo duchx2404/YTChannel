@@ -13,7 +13,7 @@
    - Anh hỏi tên, cô chỉ nói biệt danh: "Linh Vũ."
    - Bốn giọng bình phẩm về cô (cảnh hài; giọng the thé khen, giọng lạnh chê, giọng nóng nảy bảo "đánh được đấy").
 4. **Giải thích tối thiểu:**
-   - Cô kể: có thứ gọi là dị liệu, xăm vào thì có sức mạnh. Mực của anh là thứ không ai nhận ra.
+   - Cô kể: có thứ gọi là Di Mặc, xăm vào thì có sức mạnh. Mực của anh là thứ không ai nhận ra.
    - Anh không tin, cho tới khi cô xòe tay, một chiếc lông vũ đỏ mọc ra giữa lòng bàn tay.
 5. **Nhà họ Hầu:** an toàn. Lão Hầu bị thẩm vấn, được thả kèm người canh. Hầu Tử gãy hai xương sườn.
 6. **Quay về hiện tại** [CHỐT: luật quay về]: anh kể đến tấm biển ở cửa tầng hầm, "Văn phòng Bảo vệ Văn vật Đặc biệt số 9". Người thẩm vấn khựng bút. Ông ta lục tập hồ sơ, rút ra một tờ công văn photo, đặt lên bàn: con dấu đỏ cùng tên, chính là công văn "đính chính" năm sinh trên chứng minh thư của anh (tập 1). "Văn phòng này, chúng tôi tìm ba năm không thấy trụ sở." Anh nhìn con dấu, chỉ nói: "Vì nó không còn nữa." Ông ta không hỏi tiếp, nhưng gạch chân con dấu.

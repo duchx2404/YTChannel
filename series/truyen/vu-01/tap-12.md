@@ -1,391 +1,555 @@
 # Tập 12: Hội đồng Cửu Đỉnh
 
-> Vụ 1 · Ngày 1, tối · phòng họp kín dưới tầng hầm Văn phòng số 9 · [BẢN VIẾT]
+> Vụ 1 · Ngày 1 (cuối tháng 7 năm 1948), chiều muộn đến gần 10 giờ đêm · phòng khám Bạch Trạch; căn phòng dưới tầng hầm; phòng họp của hội đồng, tầng sâu nhất dưới Văn phòng Bảo vệ Văn vật Đặc biệt số 9 · [BẢN VIẾT]
 
-## Chương 1: 10 chiếc ghế
+## Chương 1: 9 cái vạc
 
-Ông già Thích sư không nói thêm với tôi câu nào nữa. Ông đứng sững giữa đám kim vương vãi chừng 10 hơi thở, rồi cúi xuống nhặt từng cây một, chậm rãi, cẩn thận, đặt lại vào đúng rãnh nhung của nó trong hộp gỗ đàn hương, không cây nào lệch chỗ. Nhặt xong cây cuối cùng, ông đóng nắp, xách hộp đi ra cửa. Đi ngang đội trưởng, ông nói đúng một câu, không quay đầu lại:
+Không ai cúi xuống nhặt kim, lâu đến mức tôi đếm được tiếng nước rỏ sau vách. *Tóc.* Rồi *tóc.* Rồi thêm một tiếng nữa, như có ai gõ ngón tay lên mặt bàn chờ người khác lên tiếng trước.
 
-"Báo lên trên. Tối nay họp đủ."
+Linh Vũ là người cử động đầu tiên. Cô quỳ một gối xuống, đưa tay về phía cây kim vàng nằm sát mũi giày mình.
 
-Cánh cửa gỗ chạm mây khép lại sau lưng ông.
+Ông già nói, không to.
 
----
+"Để đấy."
 
-Tôi bị đưa về căn phòng trắng, còng lại vào thành giường, ngồi chờ đến tối. Phòng không có cửa sổ, cũng chẳng có đồng hồ, tôi biết trời tối chỉ nhờ người ta mang cơm vào lần thứ hai: một hộp cơm nhôm, cơm trắng, rau cải xào, một quả trứng kho, mấy miếng thịt mỡ. Cô gái tên Linh Vũ ngồi trên chiếc ghế gỗ, nhìn tôi ăn bằng tay trái, không nói gì.
+Cô rụt tay lại như chạm phải hòn than.
 
-4 giọng trong đầu tôi đã khoẻ lại gần như cũ, và lại bắt đầu cãi nhau, lần này về ông già Thích sư.
+Ông già tự cúi xuống, chậm như cái cần cẩu gỗ ở bến sông hạ móc. Ông nhặt từng cây, lau đầu kim vào vạt áo rồi đặt vào đúng rãnh nhung của nó, không cây nào phải ướm thử. Cây kim xương lăn tuốt vào gầm giường, ông quỳ hẳn xuống thò cả cánh tay vào mò ra. Xong cây cuối cùng, ông đậy nắp, cài then. *Tách.*
 
-Lão Đại nói:
+Rồi ông mới hỏi, mắt nhìn cái hộp chứ không nhìn tôi.
 
-"Lão già ấy biết. Ngươi thấy cái hộp kim rơi chưa? Lão biết ông nội ngươi."
+"Ông ấy mất rồi?"
 
-Lão Tam cãi:
+Ông không hỏi *ông nội cậu*. Ông hỏi *ông ấy*, như người ta hỏi thăm một người quen cũ.
 
-"Biết thì sao. Biết thì đã nói rồi. Lão có nói gì đâu."
+"Mất 2 năm rồi. Ốm, nằm được mấy hôm thì đi. Lúc đi vẫn còn tỉnh."
 
-Lão Tứ chậm rãi:
+"Thế à."
 
-"Không nói mới đáng sợ. Người già biết chuyện mà không nói, là chuyện ấy nặng lắm."
+Tôi nghiêng mặt trên chỗ kê cằm, nhìn thẳng vào ông.
 
-Lão Nhị không nói gì, nhưng tôi biết nó đang nghe, nghe rất chăm chú. Tôi hỏi thầm:
+"Ông biết ông nội tôi à?"
 
-"4 đứa biết ông nội tôi à?"
+"Không."
 
-4 giọng im bặt, im lâu đến mức tôi tưởng chúng lại biến mất như đêm hôm trước. Rồi Lão Tam lên tiếng, giọng nhỏ hẳn đi, chẳng còn ra cái giọng the thé thường ngày:
-
-"Ăn đi. Cơm nguội rồi."
-
-Mười mấy năm nay, đấy là lần đầu tôi hỏi chúng một câu mà cả 4 đều né.
+Ông đáp ngay, mắt chẳng nhìn đi chỗ nào khác. Ở chợ đồ cổ, người nói dối có 2 loại: loại nói xong phải nhìn đi chỗ khác, như Linh Vũ sáng nay nhìn cái bát cháo, và loại nhìn thẳng vào mặt mình mà nói. Loại sau mới đáng sợ. Ông già này thuộc loại sau. Có điều người không quen biết ai thì chẳng đánh rơi cả hộp kim khi nghe tên người ấy.
 
 ---
 
-Khoảng 8 giờ tối, cô gái dắt tôi đi. Lần này đi xuống, qua 3 cánh cửa sắt, xuống 2 đoạn cầu thang, đoạn sau sâu hơn, lạnh và ẩm hơn đoạn trước. Tường không còn sơn 2 màu nữa mà là bê tông trần loang lổ vệt nước. Đèn tuýp thưa dần, đến cuối chỉ còn mấy bóng đèn tròn bọc lưới sắt, cách nhau cả chục bước chân.
+Ông quay sang 2 người còn lại, giọng lại khô và gọn như tiếng bẻ que củi.
 
-Cuối cùng là một hành lang ngắn, cụt. Cuối hành lang có cánh cửa gỗ lim 2 cánh, cao gấp rưỡi người, đen bóng, nặng trịch, nắm đấm bằng đồng đúc hình đầu thú ngậm vòng. Hai bên cửa có 2 người lính gác, súng đeo vai, mặt lạnh như tạc. Sát cửa kê một băng ghế gỗ dài.
+"Bạch Thủ. Linh Vũ."
 
-Cô gái nói:
+Linh Vũ đứng bật dậy. Cả 2 đứng thẳng như 2 cây cột.
 
-"Ngồi đây. Chờ gọi."
+Ông đặt 2 ngón tay lên túi áo ngực, chỗ tờ giấy bản gấp tư cộm lên dưới lớp vải.
 
-Chúng tôi ngồi xuống băng ghế, cổ tay còng vào nhau.
+"Tờ giấy này, với cái tên tôi vừa nghe, từ giờ đến lúc tôi nói, ngoài 4 người trong phòng này không ai được biết. Báo cáo của Anh Chiêu không ghi. Sổ trực không ghi."
 
-Tôi hỏi:
+Quai hàm Bạch Thủ nhích lên một cái, như người nhai phải hạt sạn.
 
-"Họp lâu không?"
+"Thưa thầy. Đội tôi không giấu hội đồng được."
 
-"Không biết."
+Ông già đáp.
 
-Tôi nghiêng đầu về phía 2 người lính gác:
+"Không phải các cậu giấu. Là tôi giữ. Hội đồng hỏi thì bảo hỏi tôi."
 
-"Ngồi lâu thế này mà không có cỗ bài thì chết mất. Hai anh kia có mang theo cỗ bài nào không?"
+Bạch Thủ nhìn ông thêm 2 hơi thở.
 
-Cô gái quay sang nhìn tôi như nhìn thằng điên rồi quay đi. Một người lính khẽ nhếch mép, lập tức đứng nghiêm lại.
+"Rõ."
 
----
+Linh Vũ cúi đầu.
 
-Chuyện trong phòng họp trước lúc tôi được gọi vào, tôi biết từ 2 nguồn. Một ít là những câu lọt qua cánh cửa gỗ lim lúc có người nói to. Phần lớn là do bà Trúc kể lại, rất nhiều năm sau, vào một buổi chiều mùa đông, bà ngồi đan áo len cho lũ trẻ ở Dưỡng đường, tôi ngồi gỡ len rối giúp bà. Bà kể tỉ mỉ như kể một bữa cơm nhà. Ai ngồi đâu, ai nói gì, ai im, bà nhớ hết, vì đêm ấy là một trong số ít lần cả 10 người ngồi đủ quanh chiếc bàn ấy.
+"Rõ, thưa thầy."
 
-Phòng họp nằm sâu nhất trong lòng đất của toà nhà, một gian dài, trần vòm, tường gạch cổ, trông như hầm rượu của một toà dinh thự thời Dân quốc, người ta giữ nguyên rồi xây cả toà nhà đè lên trên.
+Ông già phết lên lưng tôi một lớp thuốc mỡ đen sánh, mùi long não xộc lên tận óc, phủ một lớp gạc mỏng, rồi xách hộp kim ra cửa. Đến ngưỡng cửa thì dừng lại, không quay đầu.
 
-Giữa phòng kê một chiếc bàn gỗ lim dài, mặt đen bóng, quanh bàn 10 chiếc ghế tựa lưng cao, 1 chiếc ở đầu bàn, 9 chiếc chia hai bên, trái 5 phải 4. Trên bức tường đầu bàn treo một tấm thác bản rất lớn, giấy đã ngả màu tro, in hình một cái vạc đồng 3 chân, thân vạc khắc kín những con thú mà tôi không gọi được tên con nào.
+"Tối nay Súc Thủy họp đủ hội đồng. Đưa nó về phòng, đến giờ thì đưa lên. Bạch Thủ, xem xong danh mục tang vật thì báo tôi trước giờ họp."
 
-Người ngồi đầu bàn là người đứng đầu, Tùng Hạc Niên, biệt danh Súc Thủy, mang Ứng Long. Bà Trúc bảo năm ấy ông đã ngoài 70, vậy mà lúc nhìn thấy ông lần đầu tôi đoán chỉ chừng 50. Tóc ông còn đen gần hết, chỉ bạc hai bên thái dương, lưng thẳng như cây thương, mặt dài, gò má cao, mắt sâu và tĩnh như nước giếng. Cả buổi họp ông gần như chỉ ngồi nghe, mà hễ ông mở miệng là cả phòng im.
+"Rõ."
 
-9 người còn lại là trưởng của 9 Xứ.
+Ông bước thêm một bước, rồi lại dừng.
 
-Bên trái, ngồi gần đầu bàn nhất là **Lý Thạch Căn**, trưởng Nhất Xứ, biệt danh Phong Niên, mang hình xăm Đương Khang, một ông già thấp lùn, chắc nịch, mặt đen sạm như đất nung, hai bàn tay to bè, móng cắt sát rồi mà vẫn còn đen đất. Người ta bảo ông đào mộ giỏi nhất nước, bốc một nắm đất lên ngửi là biết dưới sâu bao nhiêu thước có quan tài, của triều nào. Người lâu năm trong tổ chức gọi bộ phận của ông là "bên Trấn Mộ".
+"Thằng nhóc. Tối nay, ai không hỏi thì cậu đừng kể."
 
-Cạnh ông là **Quế Chính**, trưởng Nhị Xứ, biệt danh Xúc Tà, mang hình xăm Giải Trĩ, người gầy, chừng 50, mặt dài, môi mỏng, tóc chải bóng lật ra sau không lệch sợi nào, mặc bộ comple đen cài kín cúc, ngồi thẳng như cây thước. Nhị Xứ lo chấp pháp nội bộ, xét xử người mang hình xăm phạm luật, quản khu giam đặc biệt. Bà Trúc bảo cả đời Quế Chính chỉ ghét có hung thú, mà đêm ấy thứ ông ghét nhất lại đang ngồi chờ ngoài cửa.
+Cánh cửa gỗ chạm mây khép lại. Tiếng giày vải đi lên bậc đá, mỗi bước kèm một tiếng *lách cách* nhỏ trong hộp kim, xa dần rồi tắt.
 
-Rồi đến **Liễu Văn Uyên**, trưởng Tam Xứ, biệt danh Tri Vạn, mang hình xăm Bạch Trạch, chính là ông già Thích sư khám lưng tôi buổi chiều, mọi người gọi là lão Liễu. Bà Trúc kể cả buổi họp lão ngồi im như tượng, hai tay đặt trên cái hộp gỗ đàn hương để trên đùi, túi áo ngực cộm lên một tờ giấy gấp tư. Ai hỏi gì lão cũng chỉ lắc đầu.
-
-Rồi đến **Đàn Thủ Tàng**, trưởng Tứ Xứ, biệt danh Chỉ Nhập, mang hình xăm Tỳ Hưu, béo tròn, mặt hồng hào, má phinh phính, cằm 3 ngấn, ngồi một mình chiếm gần hết cái ghế. Tứ Xứ giữ kho dị liệu. Người ta bảo Tỳ Hưu chỉ ăn vào không nhả ra, Đàn Thủ Tàng cũng y hệt, cái gì đã vào kho của ông thì đừng hòng lấy ra, kể cả khi chính tổ chức cần. Người lâu năm gọi ông là "lão Tỳ Hưu", sau lưng thì gọi "lão keo".
-
-Cuối dãy bên trái là **Trúc Tĩnh Nghi**, trưởng Ngũ Xứ, biệt danh Nghi Tử, mang hình xăm Lộc Thục, người phụ nữ duy nhất ở bàn. Năm ấy bà chừng 60, người nhỏ nhắn, tóc búi gọn, đeo kính lão có dây vắt qua cổ. Ngũ Xứ là Dưỡng đường, nơi nuôi dạy trẻ mồ côi. Gần như ai trong tổ chức dưới 40 tuổi cũng do bà nuôi lớn, kể cả cô gái đang ngồi cạnh tôi ngoài cửa. Bà mang cả đồ đan len vào phòng họp, chẳng ai dám nói gì.
-
-Bên phải, gần đầu bàn nhất là **Lật Văn Khanh**, trưởng Lục Xứ, biệt danh Truyền Tín, mang hình xăm Thanh Điểu, chừng 50, mặc sơ mi lụa, tóc điểm bạc chải gọn, cổ tay đeo chiếc đồng hồ Thuỵ Sĩ mỏng như lá lúa. Lục Xứ lo đối ngoại và vỏ bọc, cái bình gas đem tới cho nổ ở tiệm nhà Lão Hầu là việc của bên ông. Đêm ấy ông vừa ở Hồng Kông bay về, vali còn dựng ở góc phòng.
-
-Rồi đến **Kinh Viễn**, trưởng Thất Xứ, biệt danh Cửu Thủ, mang hình xăm Khai Minh Thú. Thất Xứ lo tình báo: cài người, theo dõi chợ đen, nắm hồ sơ. Ông chừng 55, người tầm thước, mặt hiền, đeo kính gọng mảnh, mặc áo len cổ lọ màu xám, trước mặt để một cuốn sổ bìa da với cây bút máy. Bà Trúc bảo cả buổi họp ông gần như không nói, chỉ ghi, ai nói gì cũng ghi, ghi đều tay, chữ nhỏ và ngay ngắn. Bà bảo trong cả tổ chức, Kinh Viễn là người ai cũng tin, hỏi gì ông cũng biết, nhờ gì ông cũng làm.
-
-Rồi đến **Hạnh Bách Luyện**, trưởng Bát Xứ, biệt danh Lôi Cổ, mang hình xăm Lôi Thần, một ông già vạm vỡ, râu tóc bạc cứng như rễ tre, cánh tay to bằng bắp đùi, mu bàn tay lốm đốm sẹo bỏng cũ. Bát Xứ chế tác khí giới, từ đạn đặc chế, bùa chu sa đến đồ phong ấn, cả đời ông đứng trước lò rèn. Ông nói to, cười to, già nhất phòng chỉ sau Tùng Hạc Niên.
-
-Cuối dãy bên phải là **Đồng Chấn**, trưởng Cửu Xứ, biệt danh Ngự Binh, mang hình xăm Bác, trẻ nhất hội đồng, năm ấy chừng 35, vai rộng, tóc cắt sát da đầu, mặc áo khoác dã chiến. Cửu Xứ là đội hiện trường, người trong tổ chức gọi tắt là "Đội 9". Đội của đội trưởng tóc bạc, của cô gái tên Linh Vũ, đều dưới quyền ông.
-
-10 chiếc ghế ấy là hội đồng của một tổ chức mà lúc ngồi ngoài cửa tôi còn chưa biết tên: **Cửu Đỉnh**.
+Tôi nằm úp mặt trên chỗ kê cằm, nghĩ mãi không ra một ông già vừa nói dối mình xong lại dặn mình giấu giùm ông thì là người tốt hay người xấu.
 
 ---
 
-Cuộc họp mở đầu bằng 2 bản báo cáo. Đồng Chấn đọc bản thứ nhất, của đội hiện trường: diễn biến đêm qua, từ lúc bám theo gã Cổ Điêu ra khỏi quán đêm, đến lúc phá vây ở tiệm xăm, cứu con tin, bắt giữ gã Cổ Điêu, rồi đối mặt "nguồn dị tượng". Đến dòng cuối, ông đọc chậm lại, chép nguyên văn lời cô gái báo qua bộ đàm đêm ấy:
+Linh Vũ dắt tôi về căn phòng trắng, khóa cổ tay phải tôi lại vào thanh giường, đúng chỗ vệt sắt sáng loáng mà chiếc lông vũ cứa ra hồi sáng, rồi ném xuống chiếu một cái áo cánh trắng gấp vuông vức. Chiếc lông vũ đỏ vẫn nằm đấy, chỗ cũ, mép ánh vàng dưới bóng đèn. Cô nhìn nó một cái, không nhặt.
 
-"Tìm thấy nguồn dị tượng. Hình xăm... vô diện."
+Tôi luồn tay trái vào áo, tay phải mắc xích thì đành để ống tay thõng xuống như người cụt.
 
-Bản thứ hai là kết quả khám của Tam Xứ. Lão Liễu không đọc, chỉ đẩy tờ giấy về phía Tùng Hạc Niên. Tùng Hạc Niên đọc thầm, đặt xuống, đẩy sang người bên cạnh, cứ thế tờ giấy đi một vòng quanh bàn. Bà Trúc bảo ai đọc xong mặt cũng biến sắc. Trên giấy ghi: ngoài phẩm, mực sống, xăm trọn hình, hình đầu sỏ.
+"Bữa tối ở đây mấy giờ?"
 
-Kinh Viễn là người đọc cuối cùng. Ông đọc rất lâu, chép lại từng chữ vào cuốn sổ bìa da rồi mới đưa trả.
+"Bếp đóng lúc 6 giờ."
+
+"Bây giờ mấy giờ?"
+
+Cô nhìn đồng hồ trên cổ tay trái.
+
+"7 giờ 20."
+
+Tôi nằm vật xuống chiếu. Từ tối hôm trước đến giờ mới được 2 bát cháo trắng đếm được hạt. Cả tòa nhà lo cái lưng tôi đến mức quên mất nó còn dính với một cái bụng.
+
+Lão Tứ thở dài trong đầu tôi.
+
+*"Nhịn một bữa thì chưa chết. Nằm yên cho đỡ đói."*
+
+Kể từ lúc ông già Thích sư bước qua cửa phòng sáng nay, đấy là câu đầu tiên bọn chúng chịu nói.
+
+Lão Đại hừ một tiếng.
+
+*"Lão già ấy nói dối. Ngươi cũng thấy rồi đấy."*
+
+Tôi hỏi thầm.
+
+*"Các ngươi biết ông nội, phải không?"*
+
+Cả 4 im bặt. Không phải cái im sợ hãi dưới chao đèn của ông già, mà là cái im của mấy bà hàng xóm đang buôn chuyện bên giếng thì thấy đứa trẻ chạy đến. Nước rỏ ngoài hành lang được 7 tiếng thì Lão Tứ lên tiếng, rất khẽ.
+
+*"Đến lúc thì tự khắc biết."*
+
+Tôi nằm im, mắt mở trừng trừng nhìn lên trần vôi.
+
+Câu ấy tôi đã nghe một lần, từ cái miệng móm của ông nội, trên chiếc giường tre cũ, bàn tay gầy guộc run run chỉ xuống cái rương khóa đồng dưới gầm giường. *Đến lúc thì tự khắc mở được.* 2 năm nay tôi cứ tưởng đấy là câu của riêng ông.
 
 ---
 
-Người lên tiếng đầu tiên là Quế Chính. Tiếng ông không to mà sắc lẹm, ngồi ngoài cửa tôi cũng nghe rõ từng chữ.
+Gần 8 giờ, Bạch Thủ ghé qua, tay phải cầm một tờ giấy gấp đôi có dấu đỏ ở mép, chắc là cái danh mục ông già bắt anh đi xem. Anh nói với Linh Vũ.
 
-"Không có gì phải bàn. Tiêu huỷ."
+"9 giờ đưa lên."
 
-Cả phòng im. Quế Chính nói tiếp:
+Rồi anh nhìn sang tôi, như sực nhớ ra.
 
-"Một kẻ ngoài, không qua sát hạch, không qua Dưỡng đường, mang trên lưng dị liệu ngoài phẩm của hung thú đầu sỏ. Đêm qua nó đánh trọng thương đội trưởng Bạch Thủ. Nó là một quả bom cài giữa thành phố 2 triệu dân. Giết. Lột tấm da ấy ra đem đốt, tro rải xuống sông."
+"Thằng bạn cậu tỉnh rồi. Ăn hết 2 bát cháo, chê cháo loãng, hỏi cậu 6 lần."
 
-Bên cạnh tôi, cô gái ngồi thẳng lưng, mắt nhìn đăm đăm vào bức tường bê tông trước mặt. Tôi nhìn sang, cô không nhìn tôi. Trong đầu tôi, Lão Đại gầm lên một tiếng, Lão Tứ bảo nó im, Lão Tam rủa một câu bằng thứ tiếng tôi không hiểu.
+Tôi bật cười to đến mức lớp gạc trên lưng căng lên rát buốt. Đúng là nó. Gãy 2 cái xương sườn mà vẫn đủ hơi chê cháo.
 
-Rất lâu sau tôi mới biết, cùng lúc ấy ở Hồng Kông cũng có một người đàn bà muốn đúng điều Quế Chính vừa nói, là lột tấm da ấy ra, có điều bà ta không định đốt.
+"Anh bảo nó tôi còn sống. Bảo nó cháo dưới này còn loãng hơn."
+
+Bạch Thủ quay đi, nhưng tôi kịp thấy khóe miệng anh nhích lên một chút, như vết nứt chân chim trên cái bát men cũ.
 
 ---
 
-Một giọng ồm ồm vang lên, là Lý Thạch Căn:
+9 giờ kém 5, Linh Vũ cài vòng còng vào cổ tay trái của mình, dắt tôi đi.
 
-"Đốt? Ông Giải Trĩ, ông đốt thử một mẩu dị liệu ngoài phẩm cho tôi xem bao giờ chưa?"
+Qua 2 cánh cửa sắt có người gác là một đoạn cầu thang xoáy ốc bằng gạch, bậc nào giữa cũng mòn lõm như lòng thìa, tường gạch vồ rịn nước thành từng vệt dài như người ta khóc. Đến chân cầu thang chỉ còn mấy ngọn đèn dầu đặt trong hốc tường, lửa cháy thẳng đứng, không một hơi gió. Tôi đếm được 47 bậc.
 
-Quế Chính đáp:
+Cuối hành lang dưới ấy là cánh cửa gỗ lim 2 cánh, cao gấp rưỡi đầu người, đen bóng như mun. Giữa 2 cánh cửa đắp nổi một cái vạc đồng 3 chân to bằng cái mâm, rỉ xanh phủ kín, thân vạc khắc chi chít những con thú bé như hạt gạo. Đứng gác 2 bên là 2 người lính mặc quân phục ka-ki, súng trường đeo vai. Sát tường kê một băng ghế gỗ dài, mặt ghế bóng lên như bao nhiêu cái quần đã ngồi mài.
 
-"Chưa ai có dị liệu ngoài phẩm mà đốt."
+Linh Vũ nói.
 
-Lý Thạch Căn gõ ngón tay to như củ gừng xuống mặt bàn:
+"Ngồi đây."
 
-"Thế thì ông lấy gì mà chắc đốt là xong? 30 năm tôi chui xuống mộ. Dị liệu tam phẩm tôi thấy người ta đốt rồi, khói bay lên quện quanh xà nhà 3 ngày không tan, con chó nào đi qua cũng sủa. Cái này ngoài phẩm. Giết thằng nhóc, đốt tấm da, khói nó bay đi đâu, chui vào đâu, ông biết không? Tôi thì chịu."
+Chúng tôi ngồi xuống. Tôi hất hàm về phía cánh cửa.
 
-Đàn Thủ Tàng lên tiếng, giọng béo ngậy, chậm rãi như vừa ăn no:
+"Trong ấy là ai?"
 
-"Vậy thì nhốt. Đưa về căn cứ ngoài thành. Kho của tôi đào trong lòng núi, cửa thép 3 lớp, có khu giam đặc biệt, vào đấy thì hình xăm gì cũng thành hình vẽ. Kho của tôi, vào thì có, ra thì không."
+"Hội đồng."
 
-Bà Trúc hỏi, tay vẫn đan, kim đan không dừng:
+"Hội đồng gì? Hội đồng hương à? Hay hội đồng chấm thi?"
 
-"Nhốt đến bao giờ?"
+Cô nhìn lên cái vạc đồng trên cửa, nói rất khẽ.
+
+"Hội đồng Cửu Đỉnh."
+
+---
+
+Đến đấy, kể với anh, tôi mới được nghe cái tên ấy lần đầu.
+
+Cửu Đỉnh là 9 cái vạc. Sách Tả Truyện chép: vua Vũ trị thủy xong, thu đồng của 9 châu đúc thành 9 cái vạc, khắc lên thân vạc hình yêu vật của từng châu, để dân đi rừng lội suối nhìn vào mà biết đâu là thần, đâu là gian. Người trong nghề còn truyền rằng cuốn Sơn Hải Kinh mà Hầu Tử lật ra chọn hình cho tôi vốn chép lại từ hình khắc trên 9 cái vạc ấy.
+
+*Văn phòng Bảo vệ Văn vật Đặc biệt số 9* là cái áo mặc ra phố. Cửu Đỉnh là người mặc cái áo ấy. Con số 9 trên tấm biển đồng, hóa ra chẳng phải số nhà.
+
+Hôm ấy tôi chỉ nghĩ: tên gì mà nghe như tên hiệu cầm đồ.
+
+---
+
+Chuyện bên trong cánh cửa lúc ấy, có mấy câu người ta nói to quá, lọt ra ngoài, tôi nghe tận tai. Còn lại là do bà Trúc, người phụ nữ duy nhất ngồi ở cái bàn ấy, kể cho tôi nghe rất nhiều năm về sau, một tối mùa đông trong gian bếp của Dưỡng đường, bà khâu cúc áo cho lũ trẻ, tôi ngồi xâu kim giúp bà.
+
+Phòng họp là một gian dài trần cuốn vòm, xây toàn gạch vồ cổ. Giữa phòng là cái bàn gỗ lim dài, trên treo thấp 3 ngọn đèn dây tóc chụp sứ, đổ thành 3 vũng sáng vàng. Tường đầu bàn treo một tấm thác bản rất lớn, giấy ngả màu tro, in hình một cái vạc 3 chân khắc kín thú lạ.
+
+Ngồi đầu bàn là người đứng đầu Cửu Đỉnh, **Tùng Hạc Niên**, biệt danh **Súc Thủy**, mang hình xăm **Ứng Long**, con rồng có cánh của Hoàng Đế, sách chép nó chứa nước đánh Xi Vưu. Ông đã ngoài 70 mà trông chỉ chừng 50, lưng thẳng như cây thương, mắt tĩnh như nước đáy giếng. Cả buổi ông không nhấp ngụm trà nào.
+
+Bên trái ông, đầu tiên là **Lý Thạch Căn**, biệt danh **Phong Niên**, mang hình xăm **Đương Khang**, con thú như lợn con có nanh, hiện ra thì được mùa. Ông đứng đầu Trấn Mộ, lo vào mộ và phong mộ. Thấp, chắc như cái cối đá, kẽ móng tay lúc nào cũng đen đất.
+
+Cạnh ông là **Quế Chính**, biệt danh **Xúc Tà**, mang hình xăm **Giải Trĩ**, con thú 1 sừng chuyên húc kẻ gian, đứng đầu bộ phận cùng tên, lo chấp pháp nội bộ và coi khu giam đặc biệt. Gầy, môi mỏng, tóc chải bóng không lệch sợi nào, trường sam đen cài khuy đến tận cổ. Cả đời ông chỉ ghét có một thứ là hung thú.
+
+Rồi đến ông già Thích sư khám lưng tôi buổi chiều, tên thật **Liễu Văn Uyên**, biệt danh **Tri Vạn**, mang hình xăm **Bạch Trạch**, đứng đầu bộ phận Bạch Trạch, người trong nghề gọi là lão Liễu. Cả buổi lão ngồi im như pho tượng, 2 tay úp lên cái hộp đàn hương trên đùi, chốc chốc lại đưa tay lên sờ túi áo ngực, như người đi chợ đông sờ túi tiền.
+
+Rồi đến **Đàn Thủ Tàng**, biệt danh **Chỉ Nhập**, mang hình xăm **Tỳ Hưu**, giữ kho Di Mặc. Sách bảo Tỳ Hưu chỉ có miệng không có đường ra, ăn vào là không nhả. Ông béo tròn, cằm 3 ngấn, trước mặt là cái bàn tính gỗ, ai nói gì ông cũng gảy vài hạt *lách cách*, như tính xem câu ấy đáng giá bao nhiêu. Người lâu năm gọi ông là lão Tỳ Hưu.
+
+Cuối dãy bên trái là bà, **Trúc Tĩnh Nghi**, biệt danh **Nghi Tử**, mang hình xăm **Lộc Thục**, con thú như ngựa đầu trắng, tiếng kêu như người hát, sách bảo đeo da nó thì đông con cháu. Bà đứng đầu Lộc Thục, tức Dưỡng đường. Gần như ai trong Cửu Đỉnh dưới 40 tuổi cũng do bà nuôi lớn, kể cả cô gái đang ngồi cạnh tôi ngoài cửa. Bà mang cả rổ khâu vào phòng họp.
+
+Bên phải người đứng đầu, đầu tiên là **Lật Văn Khanh**, biệt danh **Truyền Tín**, mang hình xăm **Thanh Điểu**, đứng đầu cái bộ phận đã mang thùng dầu hỏa đến tiệm Lão Hầu sáng nay. Comple vải Anh, dây đồng hồ quả quýt bằng vàng. Chiều ấy ông vừa từ Hồng Kông về.
+
+Rồi đến **Kinh Viễn**, biệt danh **Cửu Thủ**, mang hình xăm **Khai Minh Thú**, con thú 9 đầu giữ cửa Côn Lôn, đứng đầu Khai Minh. Mặt hiền, kính gọng mảnh, trước mặt là cuốn sổ bìa da. Cả buổi ông gần như không nói, chỉ ghi, ai nói gì cũng ghi. Trong cả Cửu Đỉnh, Cửu Thủ là người ai cũng tin.
+
+Rồi đến **Hạnh Bách Luyện**, biệt danh **Lôi Cổ**, mang hình xăm **Lôi Thần**, vị thần thân rồng đầu người, vỗ bụng thành sấm. Ông đứng đầu Nhai Tí, bộ phận rèn đạn đặc chế, làm bùa chu sa và đồ phong ấn. Gần 80, già nhất phòng, mu bàn tay lốm đốm sẹo bỏng, mỗi lần cười lại vỗ bụng kêu *bồm bộp* như trống da trâu.
+
+Cuối dãy bên phải là **Đồng Chấn**, biệt danh **Ngự Binh**, mang hình xăm **Bác**, con thú như ngựa trắng, 1 sừng, tiếng như tiếng trống, nuôi nó thì chống được binh đao. Ông đứng đầu Anh Chiêu, cấp trên của đội Bách Kiên, chừng 35, trẻ nhất hội đồng, nói nhỏ thôi mà cả gian phòng như rung lên.
+
+Sau năm 1949, như tôi đã kể, công văn đánh số 9 bộ phận ấy từ Nhất Xứ đến Cửu Xứ. Đêm ấy người quanh bàn còn gọi nhau bằng tên thần thú: ông Giải Trĩ, lão Tỳ Hưu, bà Lộc Thục.
+
+---
+
+Buổi họp mở đầu bằng 2 tờ giấy.
+
+Tờ thứ nhất là báo cáo của đội Bách Kiên. Ngự Binh đứng lên đọc, không sót một con số.
+
+"Đêm qua. 0 giờ 21, Anh Chiêu nhận lệnh bám tay chân của Bào Hào, không bắt, không để lộ. 1 giờ 21, đối tượng mang hình xăm Cổ Điêu, Di Mặc thật, cào lưng một thanh niên cởi trần trong tiệm Phúc Mãn, 5 vết. 1 giờ 28, tình hình hiện trường. Con tin: 1, chủ tiệm, an toàn. Đối tượng Cổ Điêu: đã phong bằng 1 viên đạn đặc chế, 1 lá bùa chu sa, bất tỉnh, đã giải về. Đàn em: 7. Bắt 2, trốn 5. Mối chợ đen trốn. Con trai chủ tiệm: gãy 2 xương sườn. Đội trưởng: trật vai trái. Linh Vũ: bị thương nhẹ. Thanh niên mang hình: bất tỉnh giữa ngõ. Trên bàn trong tiệm: 1 hộp gỗ đen mở nắp, 1 lọ sứ trắng nứt dọc. 1 giờ 29, Linh Vũ báo về phòng trực qua máy vô tuyến trên xe. Sổ trực chép nguyên văn: 'Báo cáo. Tìm thấy nguồn dị tượng. Hình xăm... vô diện.'"
+
+Ông đặt tờ giấy xuống, nói thêm một câu ngoài báo cáo.
+
+"Cả đội 5 người. Chỉ 1 người đứng được trước mặt nó mà còn tự đứng dậy."
+
+Tờ thứ hai là phiếu khám của Bạch Trạch. Lão Liễu không đọc, chỉ dùng 2 ngón tay đẩy tờ phiếu trượt trên mặt bàn về phía đầu bàn. Tờ phiếu đi một vòng quanh bàn, ai đọc xong mặt cũng tái đi như vừa uống nhầm ngụm giấm.
+
+Tờ phiếu ấy về sau tôi được đọc tận mắt. Chữ bút lông nhỏ, đều như hạt vừng.
+
+*Phiếu khám, Bạch Trạch. Người khám: Tri Vạn. Bắt đầu 2 giờ 40 chiều, xong 5 giờ 05 chiều. Vị trí: giữa lưng. Hình: Đế Giang, xăm trọn hình, 6 chân, 4 cánh, không bỏ phần nào. Di Mặc: ngoài phẩm, sống, chưa tịnh. Tay nghề người xăm: thợ thường. Có sức, không có hồn. Bậc: trung thượng cấp. Khiếu: chưa mở khiếu nào. 1 vết vuốt Cổ Điêu (1 giờ 21 đêm qua) trúng vị trí mắt trái; vuốt không làm từ xác Đế Giang nên không thành khiếu. Đã soi toàn lưng, 2 vai, 2 sườn, gáy: chỉ 1 hình.*
+
+Dòng cuối ấy đúng từng chữ. Ông già soi thật, và mắt ông chỉ thấy 1 hình thật. 4 cái hình mờ như in qua giấy than mà Linh Vũ thấy đúng 3 hơi thở, lúc ấy đang nằm gấp tư trong túi áo ngực của người viết phiếu.
+
+Cửu Thủ là người đọc cuối cùng. Ông chép lại từng dòng vào cuốn sổ bìa da rồi mới đẩy trả.
+
+---
+
+Câu đầu tiên lọt ra ngoài cánh cửa gỗ lim là câu của Xúc Tà. Giọng trầm và lạnh, không to mà sắc, rõ từng chữ.
+
+"Không có gì phải bàn. Tiêu hủy."
+
+Tôi nhận ra cái giọng ấy ngay. Chiều nay nó đứng ở ngưỡng cửa phòng Bạch Trạch, bảo người ta thiêu cái lưng tôi.
+
+Bên cạnh tôi, Linh Vũ vẫn ngồi thẳng lưng, mắt nhìn đăm đăm vào bức tường gạch. Bàn tay trái cô đặt trên đầu gối siết lại, đoạn xích nối sang cổ tay tôi căng lên một chút.
+
+Bà Trúc kể, bên trong Xúc Tà còn nói tiếp, bằng cái giọng đọc bản án.
+
+"Một kẻ ngoài. Không lớn lên ở Dưỡng đường, không qua sát hạch. Trên lưng là Di Mặc ngoài phẩm của hung thú đầu sỏ, mực sống, xăm trọn hình. Đêm qua nó hất một đội trưởng của Anh Chiêu vào đống ngói như hất cái bao tải. Giữ nó giữa Huyền Kinh là ôm một thùng thuốc nổ ngồi giữa chợ. Giết. Lột tấm da ấy ra, đốt, tro thả xuống sông."
+
+Có điều, kể với anh, hồi ấy trên đời không chỉ có mình Xúc Tà muốn lột tấm da trên lưng tôi. Cùng đêm ấy, ở Hồng Kông, người đàn bà mặc áo mổ trắng mà tôi đã kể cũng muốn đúng một việc như thế. Khác ở chỗ bà ta không định đốt.
+
+---
+
+Người cãi lại đầu tiên là Phong Niên. Ông gõ ngón tay to như củ gừng xuống mặt bàn.
+
+"Đốt? Ông Giải Trĩ, ông đốt Di Mặc ngoài phẩm bao giờ chưa?"
+
+Xúc Tà đáp, mắt không chớp.
+
+"Chưa ai có Di Mặc ngoài phẩm mà đốt."
+
+Phong Niên gõ thêm một cái nữa.
+
+"Thế thì ông lấy gì mà chắc đốt là xong? Tôi chui xuống mộ 40 năm, chỉ học được một điều: thứ gì nằm dưới đất mấy nghìn năm mà còn đòi được máu người thì không phải cái lò bếp nhà ông đốt là hết. Giết thằng nhóc, đốt tấm da, cái thứ nằm trong mực ấy nó đi đâu, chui vào đâu, ông biết không? Tôi thì chịu."
+
+Bà Trúc bảo cả bàn im đi một lúc. Không ai biết thật.
+
+Chỉ Nhập gảy 2 hạt bàn tính, giọng béo ngậy và chậm như người vừa ăn no.
+
+"Thế thì nhốt. Đưa về căn cứ của tôi ngoài thành. Kho đào sâu trong lòng núi, cửa thép mấy lớp, có khu giam đặc biệt, vào đấy thì hình xăm gì cũng chỉ còn là hình vẽ. Cả cái lọ nữa, người với lọ về kho tôi một thể cho gọn."
+
+Bà Trúc hỏi, tay không ngừng khâu.
+
+"Nhốt đến bao giờ, lão Tỳ Hưu?"
 
 "Đến khi nào hiểu được nó là cái gì."
 
 "Nếu không bao giờ hiểu được?"
 
-Đàn Thủ Tàng nhún vai, 3 ngấn cằm rung rinh:
+Chỉ Nhập nhún vai, 3 ngấn cằm rung rinh.
 
 "Thì nhốt mãi. Kho tôi rộng."
 
-Bà Trúc đặt kim đan xuống, nhìn quanh bàn:
+---
 
-"Nó 18 tuổi, bằng tuổi con bé Ngô. Nó không ăn trộm, không giết người, cũng chẳng tự xăm cái thứ ấy lên lưng. Đêm qua việc đầu tiên nó làm khi lao ra khỏi phòng là cứu một người đang bị bắt. Sáng nay tỉnh dậy, câu đầu tiên nó hỏi là bố con nhà kia có sao không. Tôi nuôi lũ trẻ 30 năm, đứa nào lớn lên thành người, đứa nào thành thú, tôi nhìn là biết. Thằng bé này là người."
+Bà Trúc đặt cây kim khâu xuống rổ. Bà bảo đấy là lần duy nhất trong đêm bà đặt kim xuống.
 
-Giọng bà nhỏ thôi, nhưng về sau bà kể với tôi, đấy là lần đầu tiên trong 10 năm bà nói ở hội đồng mà không ai ngắt lời.
+"Nó 18 tuổi, bằng tuổi con bé Linh Vũ nhà tôi. Nó chẳng tự xăm cái thứ ấy lên lưng mình. Đêm qua, việc đầu tiên nó làm là lao ra giành lại một người đang bị bắt làm tin. Con bé Linh Vũ ghi trong hồ sơ: lúc có lại được cái miệng, câu đầu tiên nó nói là hỏi thằng bạn nó đâu. Tôi nuôi trẻ hơn 30 năm. Đứa nào lớn lên thành người, đứa nào thành thú, tôi nhìn là biết. Thằng bé này là người."
 
-Quế Chính nói, lạnh tanh:
+Xúc Tà nói, lạnh tanh.
 
 "Hung thú đầu sỏ, bà Lộc Thục ạ. Không phải đứa trẻ nhà bên."
 
-Bà Trúc nói:
+Bà Trúc không lùi.
 
-"Thì càng phải giữ nó bên mình, đẩy nó ra làm gì. Dùng nó. Cho nó vào tổ chức. Một thứ mạnh như thế mà đứng về phía mình thì..."
+"Thì càng phải giữ nó bên mình. Cho nó vào. Dạy nó. Một thứ mạnh như thế mà đứng về phía mình, thì đến lúc tứ hung kéo đến..."
 
-"Bên Đan Ty phải xem lại cái đã!"
+Bà chưa nói hết câu thì một giọng sang sảng cắt ngang, to đến mức tôi ngồi ngoài cửa nghe rõ như người ấy đứng ngay cạnh băng ghế.
 
-Một giọng sang sảng cắt ngang, là Hạnh Bách Luyện. Ông già thợ rèn đập bàn tay đầy sẹo bỏng xuống mặt bàn, cả phòng quay lại nhìn ông. Bà Trúc kể, đúng một nhịp, cả 10 người im phăng phắc. Rồi lão Liễu, người im suốt từ đầu buổi, khẽ ngẩng lên nhìn ông già thợ rèn, khoé miệng nhếch lên một chút như cười.
+"Phải để bên Đan Ty xem cho kỹ cái đã!"
 
-Đan Ty là tên cổ của Tam Xứ từ thời Thương Chu. Đã gần 3 nghìn năm, ngoài sách cổ với vài ông già, chẳng còn ai gọi cái tên ấy nữa.
+Rồi một tiếng *rầm*, chắc là bàn tay ai đập xuống mặt bàn lim. Rồi im phắc.
 
-Hạnh Bách Luyện gãi đầu, sửa lại:
+Bà Trúc kể, câu ấy là của Lôi Cổ. Cả 9 cái đầu quanh bàn cùng quay về phía ông thợ rèn già. Lão Liễu, người im suốt từ đầu buổi, ngẩng lên nhìn ông. Chỉ nhìn, không nói, mà ông già gần 80 tuổi đỏ mặt như đứa học trò bị gọi lên bảng.
 
-"Tam Xứ. Già rồi, quen miệng. Ý tôi là bên Tam Xứ phải nghiên cứu cho kỹ cái đã. Giết thì tiếc, nhốt thì phí. Dị liệu ngoài phẩm nghìn năm mới có một lần. Tôi chỉ cần một giọt mực trên lưng nó, có khi rèn ra được thứ đạn mà..."
+Đan Ty là tên của bộ phận Bạch Trạch từ thời Thương, Chu. Thời cổ, 9 bộ phận của Cửu Đỉnh gọi là các Ty, từ đời Hán mới đổi sang tên thần thú. Cái tên Đan Ty giờ chỉ còn nằm trong sách cổ với trong mồm vài ông già.
 
-Đồng Chấn ngắt lời, giọng trầm và gọn:
+Lôi Cổ gãi đầu, sửa lại.
 
-"Ông Lôi Cổ, tôi xin nói một câu."
+"Bạch Trạch, Bạch Trạch. Già rồi, mồm đi trước óc. Giết thì tiếc, nhốt thì phí. Tôi chỉ xin một giọt trên lưng nó thôi, có khi rèn ra được thứ..."
 
-Ông đứng dậy, nhìn quanh bàn.
+Lão Liễu vẫn không nói câu nào. Bà Trúc chỉ thấy 2 bàn tay lão úp trên hộp đàn hương siết lại, các khớp ngón trắng bệch ra dưới lớp màu mực loang lổ.
 
-"Giết, nhốt hay dùng thì cũng phải tính đến một chuyện. Đêm qua phe tứ hung đến trước chúng ta. Chúng không có máy dò, chúng ta cũng không, nhưng chúng tìm ra cái tiệm ấy trước. Đội của tôi đến được chỉ vì bám theo tay sai của chúng. Nghĩa là chúng cảm được nó, biết nó ở đâu. Thả thằng nhóc này ra phố thì nó là mồi. Nhốt nó ở đâu, chúng sẽ tìm đến đấy. Chúng ta không giấu được nó, chỉ giữ được thôi."
+---
 
-Cả phòng lặng đi. Kinh Viễn ngẩng lên khỏi cuốn sổ bìa da, lần đầu tiên trong buổi họp, nói ôn tồn như một ông giáo làng:
+Ngự Binh đứng dậy.
 
-"Dù quyết thế nào, tôi xin hội đồng một điều. Toàn bộ hồ sơ về cậu ta, từ hôm nay, đi qua Thất Xứ, để chúng tôi theo dõi xem phe tứ hung phản ứng thế nào."
+"Ông Lôi Cổ, cho tôi nói một câu. Đêm qua phe tứ hung đến cái tiệm ấy trước chúng ta. Không ai có máy dò, đội tôi đến được chỉ vì bám theo tay chân của chúng. Nghĩa là chúng cảm được nó. Thả ra phố thì nó là miếng mồi. Nhốt ở đâu thì chúng tìm đến đấy. Còn giết, thì như bên Trấn Mộ vừa nói, cái thứ trong mực kia đi đâu không ai biết. Chúng ta không giấu được nó. Chỉ giữ được thôi."
 
-Mấy cái đầu gật gù. Ai cũng thấy hợp lý, Thất Xứ là tình báo, hồ sơ đi qua Thất Xứ là chuyện đương nhiên. Cả buổi họp Kinh Viễn chỉ nói đúng câu ấy.
+Cả phòng lặng đi.
 
-Tùng Hạc Niên vẫn ngồi im ở đầu bàn, hai tay đan vào nhau, mắt nhìn xuống mặt bàn lim đen bóng. Rất lâu sau ông mới lên tiếng, giọng không to không nhỏ:
+Cửu Thủ ngẩng lên khỏi cuốn sổ, lần đầu tiên trong buổi họp, giọng ôn tồn như ông giáo làng.
+
+"Còn tang vật. Cái lọ sứ đang ở sổ của Khai Minh. Hội đồng định thế nào?"
+
+Chỉ Nhập gảy bàn tính.
+
+"Về kho tôi."
+
+Súc Thủy lên tiếng, lần đầu tiên từ đầu buổi.
+
+"Lọ không đi cùng một đường với người. Cứ để ở Khai Minh, niêm phong, đợi lệnh."
+
+Cửu Thủ gật đầu, cúi xuống ghi.
+
+Súc Thủy quay sang lão Liễu.
+
+"Tri Vạn. Ông nói gì?"
+
+Lão Liễu đáp, mắt nhìn xuống cái hộp trên đùi.
+
+"Phiếu khám đã ghi đủ."
+
+Phiếu khám ghi đủ thật. Đủ những gì người viết phiếu muốn cho người khác đọc.
+
+Súc Thủy im rất lâu, 2 bàn tay đan vào nhau trên mặt bàn. Rồi ông nói, giọng không to không nhỏ.
 
 "Đưa nó vào."
 
-## Chương 2: Túi Đỏ
+## Chương 2: Vô Diện
 
-Cánh cửa gỗ lim mở ra, ánh đèn vàng trong phòng hắt ra hành lang, kéo dài bóng 2 người lính gác trên nền bê tông. Một người đàn ông trẻ mặc áo khoác dã chiến đứng ở khung cửa nhìn chúng tôi, là Đồng Chấn.
+Cánh cửa gỗ lim mở ra một nửa, ánh đèn vàng hắt ra hành lang. Ngự Binh đứng ở khung cửa, nhìn tôi từ đầu xuống chân, nhìn lâu nhất ở cái ống tay áo phải thõng xuống vì mắc xích.
 
 "Linh Vũ. Đưa vào."
 
-Cô gái đứng bật dậy, kéo tôi đứng theo, cổ tay hai đứa vẫn còng vào nhau. Chúng tôi bước vào, 10 đôi mắt cùng lúc nhìn tôi.
+Bước qua cửa, tôi thấy 10 đôi mắt. Họ nhìn tôi như người đi chợ phiên nhìn con trâu trước khi trả giá: xem răng, xem móng, xem nó có húc người không. Trong đầu tôi, 4 giọng im phăng phắc, như 4 người khách nhà nghèo đứng giữa sân nhà quan.
 
-Họ nhìn tôi y như mấy ông chủ sạp nhìn cái bình dân xẻng vừa mang tới: thật hay giả, đáng mấy đồng, có vỡ trong tay mình không. 3 năm khiêng đồ cổ, cái nhìn ấy tôi thuộc lòng, chỉ chưa bao giờ nghĩ có ngày mình đứng vào chỗ cái bình.
+Linh Vũ dắt tôi đến cuối bàn, đối diện người ngồi đầu bàn, rồi đứng nghiêm. Tôi đứng theo, không nghiêm được lắm vì đầu gối trái còn sưng.
 
-Cô gái dắt tôi đến cuối bàn, đứng đối diện người ngồi đầu bàn. Trong đầu tôi, 4 giọng im phăng phắc.
-
-Tùng Hạc Niên nhìn tôi rất lâu rồi mới hỏi câu đầu tiên:
+Súc Thủy hỏi.
 
 "Cậu biết trên lưng cậu là gì không?"
 
-Tôi đáp:
+"Biết từ chiều nay. Đế Giang. Ông Tri Vạn đọc cho tôi nghe cả câu sách."
 
-"Một cái túi đỏ. 6 chân, 4 cánh, không có mặt. Thằng bạn tôi bảo là thần."
+"Biết Đế Giang là gì không?"
 
-Phía bên trái bàn, ông già thợ rèn bật cười một tiếng to rồi vội che miệng. Quế Chính nhếch mép.
+"Không. Chỉ biết nó làm cho mấy người trong phòng này sợ."
 
-Tùng Hạc Niên nhắc lại chữ ấy, rồi ngả người ra sau:
+Lôi Cổ bật cười một tiếng to, rồi vội lấy bàn tay đầy sẹo che miệng. Súc Thủy không cười.
 
-"Thần. Bạn cậu nói đúng một nửa. Cậu có biết người trong phòng này vừa bàn chuyện gì về cậu không?"
+"Cậu có biết người trong phòng này vừa bàn gì về cậu không?"
 
-Tôi nói:
+"Biết được một ít. Cửa nhà các ông dày, nhưng có người nói to."
 
-"Có nghe được vài câu. Cửa nhà các ông mỏng."
+Tôi quay sang người mặc trường sam đen ngồi thẳng như cây thước. Tôi nhận ra ông ta bằng tai trước khi kịp nhận bằng mắt.
 
-Lần này đến lượt Lý Thạch Căn bật cười.
+"Chiều nay ông đứng ngoài cửa phòng ông Tri Vạn."
 
-Tùng Hạc Niên nói:
+Xúc Tà nhìn thẳng vào tôi.
 
-"Vậy tôi khỏi phải nhắc lại. Cậu có gì muốn nói không?"
+"Phải. Câu tôi nói chiều nay, giờ tôi vẫn nói."
 
-Tôi hít một hơi. Cả buổi chiều nằm trong căn phòng trắng, tôi đã nghĩ về câu này. Dị liệu là gì, phe tứ hung là ai, cái túi đỏ trên lưng rốt cuộc là thứ gì, tôi đều không biết. Có điều tôi biết đêm qua có người đến tiệm Phúc Mãn đòi một thứ, thứ ấy giờ nằm trên lưng tôi, chừng nào tôi còn sống thì bọn họ còn quay lại. Lần sau, có khi chẳng còn đội nào nhảy từ mái nhà xuống kịp nữa.
-
-Tôi nhìn thẳng vào Tùng Hạc Niên:
-
-"Tôi theo các ông. Bảo nhốt, tôi vào. Bảo khám, tôi cởi áo. Bảo đánh ai, tôi đánh. Nhưng ở chợ đồ cổ, mua bán phải có qua có lại. Các ông lấy của tôi cái lưng này thì trả tôi nhà họ Hầu, Lão Hầu với thằng Hầu Tử. Không để ai động vào họ nữa."
-
-Cả phòng im. Quế Chính nói, giọng lạnh băng:
-
-"Cậu là vật thu dung. Vật thu dung không có tư cách mặc cả."
-
-Tôi nói:
-
-"Thế thì các ông thu dung một cái xác. Chạy thì tôi không chạy được, nhưng nhịn ăn nhịn uống thì tôi làm được. Mà đồ cổ vỡ rồi thì chỉ còn bán cân thôi, ông ạ."
-
-Quế Chính nheo mắt:
-
-"Cậu doạ hội đồng à?"
-
-"Tôi đâu dám doạ. Tôi đang trả giá."
-
-Phía bên trái bàn, Lý Thạch Căn lấy tay che miệng, ho một tiếng rất to.
-
-Đồng Chấn lên tiếng từ cuối dãy bên phải:
-
-"Ông Giải Trĩ, vật thu dung còn sống mà không chịu hợp tác còn nguy hơn vật thu dung đã chết. Đêm qua mất 5 người mới giữ được nó một lúc. Nó mà tự buông thì không ai giữ nổi."
-
-Ông quay sang Tùng Hạc Niên:
-
-"Vả lại nhà họ Hầu vốn là đầu mối vụ chợ đen, đằng nào cũng phải canh. Canh thêm cho đàng hoàng, chẳng mất gì."
-
-Tùng Hạc Niên gõ nhẹ một ngón tay xuống mặt bàn, một lần.
-
-"Chấp thuận."
-
-Quế Chính mím môi nhưng không nói gì nữa. Bà Trúc cúi xuống cầm kim đan lên. Sau này bà kể với tôi, lúc ấy bà phải cúi xuống để giấu nụ cười.
+Ít ra ông ta không chối. Ở chợ, người dám nhận mặt mình là người dễ mặc cả nhất, vì mình biết ông ta muốn gì.
 
 ---
 
-Tùng Hạc Niên nói:
+Súc Thủy hỏi.
 
-"Theo lệ cũ, ai bước vào cửa này cũng được ban biệt danh. Biệt danh theo hình xăm."
+"Cậu có gì muốn nói không?"
 
-Thế là cả phòng cãi nhau. Tôi cứ tưởng những người ngồi quanh cái bàn lim ấy phải nghiêm trang nhất đời, ai ngờ 10 phút sau họ cãi nhau chẳng khác gì mấy ông chủ sạp ngoài chợ đồ cổ tranh một món hàng.
+Tôi hít vào một hơi, lớp gạc trên lưng căng ra.
 
-Lật Văn Khanh xoay xoay chiếc đồng hồ mỏng trên cổ tay:
+Cả buổi tối nằm nhịn đói, tôi đã nghĩ về câu này. Đêm qua có người kéo đến tiệm Phúc Mãn đòi một món hàng, món hàng ấy giờ nằm trên lưng tôi, chừng nào tôi còn sống thì chúng còn quay lại. Lần sau, có khi chẳng còn đội nào chờ sẵn dưới gốc hòe đầu ngõ.
 
-"Chưa từng có ai ban biệt danh cho Đế Giang. Không có tiền lệ."
-
-Hạnh Bách Luyện nói to:
-
-"Thì lập tiền lệ. Gọi là Thiên Sơn. Đế Giang ở núi Thiên Sơn. Nghe vừa oai vừa đúng sách."
-
-Lật Văn Khanh bảo:
-
-"Thiên Sơn nghe như tên hãng thuốc lá."
-
-"Thế thì ông đặt đi."
-
-Lật Văn Khanh nghĩ một lúc:
-
-"Sách chép nó biết ca múa. Gọi là Ca Vũ."
-
-Cả phòng lặng đi 1 giây rồi Hạnh Bách Luyện cười phá lên, cười đến mức phải đấm ngực ho sù sụ. Lý Thạch Căn cũng cười, đến Đàn Thủ Tàng cũng rung rinh 3 ngấn cằm. Tôi đứng ở cuối bàn nghĩ đến cảnh cả đời bị gọi là "Ca Vũ", lần đầu tiên từ đêm qua mới thấy sợ thật.
-
-Tôi nói:
-
-"Tôi xin góp một cái."
-
-Cả phòng quay lại nhìn tôi. Tôi bảo:
-
-"Gọi là Oai. Thằng bạn tôi xăm cái này là để cho oai."
-
-Hạnh Bách Luyện lại phá lên cười. Cô gái đứng cạnh tôi giật nhẹ sợi xích còng, như người ta giật dây con chó sủa không đúng chỗ.
-
-Lý Thạch Căn cười xong mới nói:
-
-"Cái thằng này. Đặt tên gì cho dễ nhớ ấy. Trên lưng nó là cái túi đỏ thì cứ gọi là Túi Đỏ."
-
-Quế Chính không cười. Ông nói chậm rãi, rõ ràng, như đọc tên một tội danh:
-
-"Hồng Nang. Sách chép, hình như túi vàng, đỏ như lửa. Hồng Nang. Đúng bản chất."
-
-Không ai cười nữa. Trong đầu tôi, Lão Đại gầm gừ một tiếng rất trầm.
-
-Tùng Hạc Niên không nói gì. Ông cầm bản báo cáo của đội hiện trường lên, lật đến trang cuối, nhìn vào dòng chữ cuối cùng, cái dòng cô gái đứng cạnh tôi đã báo qua bộ đàm đêm qua, giọng hơi run.
-
-*Hình xăm... vô diện.*
-
-Ông nói:
-
-"Vô Diện."
+"Tôi theo các người, làm gì cũng được. Bảo nhốt thì tôi vào, bảo khám thì tôi cởi áo, bảo đánh ai thì tôi đánh. Các người bảo vệ nhà họ Hầu. Lão Hầu với thằng Hầu Tử. Không để ai động vào họ nữa."
 
 Cả phòng im.
 
-"Biệt danh chính thức: Vô Diện. Ghi vào sổ."
+Xúc Tà nói, giọng lạnh băng.
 
-Ông đặt bản báo cáo xuống. Phía bên phải bàn, Kinh Viễn cúi xuống, nét bút máy chạy đều trên trang sổ bìa da.
+"Cậu là vật thu dung. Vật thu dung không có tư cách mặc cả."
 
-Vô Diện là không mặt. Tôi đứng đó nghĩ đến ông nội. Ông đặt cho tôi cái tên Trường Sinh, cầu cho tôi sống lâu, giờ một ông già tôi không quen biết đặt thêm cho tôi một cái tên nữa, gọi tôi là kẻ không có mặt. Ông nội mà còn sống, chẳng biết ông sẽ cười hay khóc.
+"Ở chợ đồ cổ, thứ gì người ta còn muốn mua thì thứ ấy còn mặc cả được. Các ông ngồi bàn cả buổi tối, tức là các ông còn muốn. Không muốn thì đã chẳng ai dắt tôi vào đây, cứ đốt ngoài kia cho nhanh."
+
+Xúc Tà nheo mắt.
+
+"Cậu tưởng tôi không dám?"
+
+"Tôi biết ông dám. Nhưng ông không phải người ngồi đầu bàn."
+
+Phong Niên che miệng ho một tiếng rất to. Súc Thủy gõ một ngón tay xuống mặt bàn, đúng một lần. Cả phòng im lại.
+
+Ngự Binh lên tiếng từ cuối dãy bên phải.
+
+"Ông Giải Trĩ, vật thu dung còn sống mà không chịu hợp tác thì nguy hơn vật thu dung đã chết. Đêm qua nó còn chưa biết mình làm gì mà cả đội Bách Kiên chỉ giữ được nó một lúc."
+
+Ông quay sang đầu bàn.
+
+"Vả lại nhà họ Hầu vốn là đầu mối vụ chợ đen. Đằng nào cũng phải canh. Canh cho đàng hoàng, chẳng mất gì."
+
+Súc Thủy nói.
+
+"Chấp thuận. Thanh Điểu giữ người ở đầu ngõ. Anh Chiêu canh thêm. Thằng bé trên phòng y tế, chữa lành rồi đưa về."
+
+Xúc Tà mím môi, không nói gì nữa. Bà Trúc cúi xuống rổ khâu. Về sau bà kể, lúc ấy bà phải cúi xuống cho người ta khỏi thấy bà cười.
+
+Trong đầu tôi, Lão Tứ thở ra một hơi rất dài, như người vừa đặt được gánh nước xuống bậc thềm.
 
 ---
 
-Tùng Hạc Niên nói:
+Súc Thủy nói tiếp.
 
-"Còn một việc. Giám sát."
+"Theo lệ cũ, ai bước qua cửa này cũng được ban một biệt danh theo hình xăm."
 
-Ông nhìn sang cô gái đứng cạnh tôi:
+Thế là cả phòng cãi nhau, chẳng khác gì mấy ông chủ sạp ngoài chợ tranh nhau đặt tên cho con mèo vừa đẻ trong kho.
 
-"Linh Vũ. Từ hôm nay, cô giám sát cậu ta. Ăn, ngủ, đi lại, ra trận. Mọi lúc."
+Truyền Tín lên tiếng trước.
 
-Tôi thấy cổ tay cô, chỗ còng nối với cổ tay tôi, khẽ cứng lại.
+"Lệ thì có, tiền lệ thì không. Từ ngày có Cửu Đỉnh, chưa ai phải đặt biệt danh cho Đế Giang."
+
+Lôi Cổ vỗ bụng *bồm bộp*.
+
+"Thì lập tiền lệ. Gọi là Đan Hỏa. Sách chép nó đỏ như lửa son. Nghe như cái lò rèn, hay!"
+
+Truyền Tín nhăn mặt.
+
+"Nghe như tên một hiệu pháo Tết."
+
+Phong Niên nói, giọng ồm ồm.
+
+"Gọi là Lục Túc. 6 chân. Chạy cho nhanh."
+
+Bà Trúc ngẩng lên khỏi rổ khâu.
+
+"Đặt tên cho đứa trẻ mà như đặt tên cho con rết."
+
+Lôi Cổ cười phá lên, đấm ngực ho sù sụ. Đến Chỉ Nhập cũng rung rinh 3 ngấn cằm.
+
+Tôi nghĩ đến cảnh cả đời bị gọi là Lục Túc, lần đầu tiên từ đêm qua mới thấy sợ thật.
+
+"Tôi xin góp một cái. Ngoài chợ người ta gọi tôi là Tiểu Quân. Cứ gọi thế cho quen."
+
+Không ai cười. Súc Thủy nhìn tôi, giọng vẫn đều.
+
+"Biệt danh là để kẻ địch không lần ra tên thật, không lần về được nhà người mang nó. Cậu vừa đọc họ của mình ra giữa phòng."
+
+Tôi ngậm miệng lại. Ở góc mắt, tôi thấy lão Liễu đưa tay lên sờ túi áo ngực.
+
+Rồi Xúc Tà lên tiếng, chậm rãi, rõ ràng, như đọc tên một tội danh trước công đường.
+
+"Kỳ trạng như hoàng nang, xích như đan hỏa. Một cái túi, đỏ như lửa. Hồng Nang. Gọi đúng thứ nó là."
+
+Lần này không ai cười. Lôi Cổ thôi vỗ bụng. Trong đầu tôi, Lão Đại gầm lên một tiếng rất trầm.
+
+*"Vô lễ."*
+
+Súc Thủy không nói gì. Ông cầm bản báo cáo của đội Bách Kiên lên, nhìn vào dòng cuối cùng, cái dòng cô gái đứng cạnh tôi đã đọc vào ống nói trên chiếc jeep lúc 1 giờ 29 đêm qua.
+
+*Hình xăm... vô diện.*
+
+Ông đặt tờ giấy xuống.
+
+"Vô Diện. Biệt danh chính thức: Vô Diện. Ghi vào sổ."
+
+Ở bên phải bàn, Cửu Thủ cúi xuống, ngòi bút máy chạy sột soạt trên trang giấy.
+
+Vô Diện là không mặt. Sáng nay chính cô gái đứng cạnh tôi đã bảo: đêm qua anh không có mặt. Cái tên ấy, nói cho đúng, là cô đặt. Tôi liếc sang. Linh Vũ vẫn nhìn thẳng vào tấm thác bản, chỉ có 2 hàng mi chớp một cái.
+
+Ông nội đặt cho tôi cái tên Trường Sinh, cầu cho đứa cháu sống lâu. Giờ có người đặt thêm cho tôi một cái tên, gọi tôi là người không có mặt. Ông mà còn, chẳng biết ông sẽ cười hay sẽ khóc.
+
+---
+
+Súc Thủy nói.
+
+"Còn một việc. Linh Vũ."
+
+"Có."
+
+"Cô vẫn đang là sinh viên, đi thực tập ở Anh Chiêu. Từ hôm nay, việc thực tập của cô là cậu ta. Ăn, ngủ, đi lại, ra trận, cậu ta phải ở trong tầm mắt cô. Cô giám sát cậu ta."
+
+Tôi thấy cổ tay trái cô, chỗ còng nối sang cổ tay tôi, cứng lại.
 
 "Rõ."
 
-Giọng cô đều đều như mọi lần, nhưng tôi đứng sát nên thấy quai hàm cô nghiến lại, gân cổ nổi lên một chút. Tôi nói khẽ, chỉ đủ cho cô nghe:
+Giọng cô đều như mọi lần. Có điều tôi đứng sát nên thấy quai hàm cô nghiến lại, gân cổ nổi lên một đường mảnh như sợi chỉ. Bà Trúc ngẩng lên nhìn cô rất lâu qua cặp kính lão, rồi lại cúi xuống, không nói gì.
 
-"Tôi ngủ ngáy đấy. Nói trước cho cô biết."
+Tôi nói khẽ, chỉ đủ cho cô nghe.
 
-Cô không quay sang, gân cổ nổi thêm chút nữa. Trong đầu tôi, Lão Tam khúc khích cười, lần đầu tiên từ đêm qua:
+"Nói trước cho cô biết, tôi ăn khỏe. Mà từ tối qua đến giờ mới được 2 bát cháo."
 
-"Hay! Hay quá! Ngày nào cũng được nhìn con bé này!"
+Cô không quay sang. Gân cổ nổi thêm một chút nữa.
 
-Tôi nói thầm:
+Trong đầu tôi, Lão Tam bật cười khúc khích, lần đầu tiên từ lúc bước qua cánh cửa gỗ lim.
 
-"Im đi."
+*"Hay! Hay quá! Ngày nào cũng có người đứng cạnh nghiến răng cho mà xem!"*
 
-Dĩ nhiên Lão Tam không im.
+Tôi nói thầm.
 
----
+*"Im đi."*
 
-Câu cuối cùng của buổi họp, Tùng Hạc Niên nói:
-
-"Đêm nay áp giải về căn cứ Tứ Xứ ngoài thành. Ở đây là giữa thành phố, phe tứ hung đã biết chỗ, không giữ được lâu. Căn cứ trong núi, cửa thép 3 lớp, có khu giam đặc biệt. Cửu Xứ hộ tống. Mượn xe quân khu."
-
-Đàn Thủ Tàng xoa hai bàn tay vào nhau, mặt hồng hẳn lên:
-
-"Kho của tôi, vào thì có, ra thì không."
-
-Tùng Hạc Niên nói:
-
-"Lần này phải ra. Đó là người của chúng ta."
-
-Ở chợ đồ cổ, ông chủ sạp nào gọi tôi là "người nhà" thì y như rằng sắp nhờ tôi khiêng cái tủ không công. Câu "người của chúng ta" tôi ghi nhớ, nhưng chưa tin.
+Dĩ nhiên là Lão Tam không im.
 
 ---
 
-Ra khỏi phòng, đi được mấy bước dọc hành lang bê tông, tôi nghe cánh cửa gỗ lim khép lại sau lưng, rồi tiếng người nói trong phòng nhỏ dần, vẫn lọt ra được mấy chữ:
+Câu cuối cùng của buổi họp là câu của Súc Thủy.
 
-"...cái túi đỏ..."
+"11 giờ đêm nay áp giải cậu ta về căn cứ Tỳ Hưu ngoài thành. Giữa Huyền Kinh, phe tứ hung đã biết chỗ, không giữ được lâu. Anh Chiêu hộ tống. Mượn xe quân khu."
+
+Ngự Binh đáp.
+
+"Rõ."
+
+Chỉ Nhập xoa 2 bàn tay béo núc vào nhau, mặt hồng hẳn lên, gảy liền 3 hạt bàn tính.
+
+"Vào kho tôi thì..."
+
+Súc Thủy ngắt lời.
+
+"Ghi vào sổ của ông là người. Không phải hàng."
+
+Chỉ Nhập khựng lại, nghĩ một lúc rồi hỏi, giọng rất thật lòng.
+
+"Người thì phải ăn cơm. Thế ai trả tiền cơm?"
+
+Bà Trúc đáp, không ngẩng lên.
+
+"Lộc Thục trả."
+
+Lôi Cổ lại vỗ bụng cười. Còn Cửu Thủ thì cúi xuống ghi, ghi cả giờ xuất phát, ghi cả câu tiền cơm, đều tay như ghi mọi thứ khác trong buổi tối ấy.
+
+Lúc quay ra, tôi đi ngang chỗ lão Liễu. Lão không ngẩng lên, 2 bàn tay úp trên cái hộp đàn hương vẫn siết, các khớp ngón trắng bệch.
+
+---
+
+Cánh cửa gỗ lim khép lại sau lưng chúng tôi, kêu *cộp* một tiếng nặng nề như nắp quan tài đậy xuống. Đi được dăm bước, tôi nghe sau lưng một người lính gác thì thào với người kia, chắc tưởng tôi không nghe được.
+
+"...cái túi đỏ đấy..."
+
+Rồi giọng người kia, khẽ hơn nữa.
 
 "...Hồng Nang..."
 
-Tôi không quay lại, cô gái cũng không. Hai đứa đi tiếp về phía cầu thang, cổ tay nối nhau bằng một sợi xích ngắn, dưới mấy bóng đèn tròn bọc lưới sắt.
+Tôi không quay lại. Linh Vũ cũng không. Có điều đoạn xích giữa 2 cổ tay chúng tôi căng lên một chút, vì cô vừa bước nhanh hơn, như hồi trưa ở hành lang trên kia.
 
-Biệt danh chính thức của tôi là Vô Diện, sổ sách ghi thế, công văn ghi thế, hội đồng gọi thế. Có điều từ đêm ấy trở đi, ở hành lang, phòng ăn hay bãi tập của tổ chức này, sau lưng tôi người ta gọi bằng một cái tên khác: Hồng Nang, cái túi đỏ.
+Biệt danh chính thức của tôi là Vô Diện. Sổ sách ghi thế, công văn ghi thế, hội đồng gọi thế. Có điều từ đêm ấy trở đi, ở hành lang, ở nhà ăn, ở sân tập của Cửu Đỉnh, sau lưng tôi người ta gọi bằng cái tên kia. Hồng Nang. Cái túi đỏ.
 
 ---
 
-10 giờ đêm, 3 chiếc xe tải quân sự phủ bạt nổ máy ở sân sau toà nhà không biển hiệu. Tôi bị còng trong thùng chiếc xe ở giữa. Đội của đội trưởng tóc bạc chia nhau ngồi 3 xe. Cô gái tên Linh Vũ ngồi đối diện tôi, lưng thẳng, mắt nhìn ra khe bạt. Đoàn xe ra khỏi thành phố, rẽ vào con đường ven sông, hướng về phía núi.
-
-Ai cũng biết phe tứ hung cảm được cái túi đỏ trên lưng tôi. Có điều đi ngay trong đêm, xe quân sự, lính quân khu lái, có Đội 9 hộ tống, thì từ lúc chúng cảm được hướng đến lúc kịp đón đầu, đoàn xe đã vào tới chân núi rồi. Ai cũng tin như thế.
+Ai cũng biết phe tứ hung cảm được cái túi đỏ trên lưng tôi. Hội đồng đã tính rồi: đi ngay trong đêm, xe nhà binh, đội Bách Kiên hộ tống, thì đến lúc chúng kịp đón đầu, đoàn xe đã vào đến chân núi. Ai cũng tin như thế, kể cả tôi.
 
 Không ai ngờ, trên con đường ấy có 3 phe đang chờ.

@@ -21,7 +21,7 @@
 ## Vì sao
 
 - **Vì sao băng gọi được Lão Hầu:** ông là mối quen, có số máy nhắn tin. Thập niên 90 dân làm ăn đeo máy nhắn tin.
-- **Vì sao Lão Hầu tái mặt:** ông không biết dị liệu là gì, nhưng biết mối này còn buôn đồ đào trộm; giọng dọa ấy là giọng của người có kẻ lớn đứng sau.
+- **Vì sao Lão Hầu tái mặt:** ông không biết Di Mặc là gì, nhưng biết mối này còn buôn đồ đào trộm; giọng dọa ấy là giọng của người có kẻ lớn đứng sau.
 - **Vì sao đội Cửu Xứ có mặt:** Cửu Đỉnh không định vị được Đế Giang, nhưng đã theo dõi tay sai của tứ hung từ trước (đúng luật đã chốt).
 
 ## Hình xăm xuất hiện

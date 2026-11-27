@@ -25,7 +25,7 @@
 
 ## Vì sao
 
-- **Vì sao Bào Hào ở Huyền Kinh:** lão đến để tự tay nhận lọ dị liệu đặt mua qua mối chợ đen. Vì lời nói dối của thằng giao hàng, giao dịch dời sang đêm nay; gã Cổ Điêu đang ngồi quán đêm chờ nó mang hộp tới.
+- **Vì sao Bào Hào ở Huyền Kinh:** lão đến để tự tay nhận lọ Di Mặc đặt mua qua mối chợ đen. Vì lời nói dối của thằng giao hàng, giao dịch dời sang đêm nay; gã Cổ Điêu đang ngồi quán đêm chờ nó mang hộp tới.
 - **Vì sao Cửu Đỉnh không định vị được:** luật: chỉ phe tứ hung cảm ứng được Đế Giang.
 - **Vì sao bốn kẻ phản ứng khác nhau:** mục tiêu đã chốt. Đào Ngột trung thành; Tương Liễu muốn giết để lên ngôi; Cùng Kỳ muốn lột da; Thao Thiết muốn nuốt.
 

@@ -21,7 +21,7 @@
 
 ## Vì sao
 
-- **Vì sao bốn giọng phản ứng lúc này mà không phải hôm trước:** dị liệu Đế Giang đã chạm da, bức đồ đang được lấp đầy (đúng luật: chưa xăm thì chưa có gì để chúng phản ứng).
+- **Vì sao bốn giọng phản ứng lúc này mà không phải hôm trước:** Di Mặc Đế Giang đã chạm da, bức đồ đang được lấp đầy (đúng luật: chưa xăm thì chưa có gì để chúng phản ứng).
 - **Vì sao lọ sứ nứt, đèn chớp:** dị tượng lúc bức đồ trọn (tập 5 cho thấy toàn thành).
 
 ## Hình xăm xuất hiện

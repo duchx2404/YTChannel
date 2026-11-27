@@ -12,7 +12,7 @@
    - **Tiêu hủy:** giết, lột tấm da ấy đem đốt. Trớ trêu là đúng điều Cùng Kỳ muốn làm.
    - **Thu dung:** nhốt ở căn cứ Tứ Xứ (Tỳ Hưu) ngoài thành.
    - **Tuyển:** dùng sức mạnh ấy để chống tứ hung.
-   - Lý lẽ chính: phe tứ hung đã định vị được anh, nên thả ra ngoài là mồi. Giết thì không ai biết dị liệu Đế Giang sẽ đi đâu.
+   - Lý lẽ chính: phe tứ hung đã định vị được anh, nên thả ra ngoài là mồi. Giết thì không ai biết Di Mặc Đế Giang sẽ đi đâu.
 3. **Trường Sinh được đưa vào** (Thu Phương giải). Anh mặc cả: "Tôi theo các người, làm gì cũng được. Các người bảo vệ nhà họ Hầu." Hội đồng chấp thuận: vật thu dung sống mà không hợp tác thì nguy hơn.
 4. **Ban biệt danh** (cảnh hài):
    - Tục cổ: ai vào cũng được ban biệt danh theo hình xăm. Nhưng chưa ai từng ban biệt danh cho Đế Giang, nên cãi nhau một trận.
