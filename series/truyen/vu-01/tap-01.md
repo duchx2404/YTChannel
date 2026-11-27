@@ -36,7 +36,7 @@ Tôi đứng nép sau cây cột sắt góc chợ, hai tay đút túi quần, đ
 
 Miếng ba chỉ hôm nay khá ngon, 3 tầng nạc mỡ rõ ràng, da trắng mỏng. Về nhà thái vuông quân cờ, kho tàu với trứng cút thì đưa cơm phải biết. Vợ tôi ở nhà đang đợi nấu cơm, về muộn quá cô ấy lại đứng tựa cửa bếp cằn nhằn.
 
-Tôi xách túi rau thịt đi ra cổng chợ. Ngang qua cây cột đèn gắn chiếc camera giám sát mới lắp tháng trước, tôi cúi đầu tránh nắng sớm. Không kịp rồi. Cái ống kính tròn xoay nhẹ một góc, dõi theo đúng bóng lưng tôi.
+Tôi xách túi thức ăn đi ra cổng chợ. Ngang qua cây cột đèn gắn chiếc camera giám sát mới lắp tháng trước, tôi cúi đầu tránh nắng sớm. Không kịp rồi. Cái ống kính tròn xoay nhẹ một góc, dõi theo đúng bóng lưng tôi.
 
 Vừa bước qua vạch sơn vàng trước cổng chợ thì tiếng lốp xe rít chói tai vang lên ngay trước mũi.
 
@@ -60,9 +60,9 @@ Tôi cúi xuống nhìn túi thịt trên tay. Chạy thì tôi chạy được,
 
 Tôi bước thẳng tới cửa sau chiếc xe đen.
 
-"Được. Cho tôi mang theo túi rau thịt này, để bị người khác lấy mất."
+"Được. Cho tôi mang theo túi thức ăn, kẻo bị người ta lấy mất."
 
-Chiếc xe đen lách ra khỏi khu chợ, rẽ lên đại lộ ven sông. Tôi ngồi kẹp giữa 2 người ở hàng ghế sau, túi rau thịt đặt trên đùi, nước từ gói ba chỉ rỉ qua lớp ni-lông thấm lạnh vào ống quần. Người cầm máy tính bảng lúc nãy ngồi ghế phụ cạnh tài xế, cúi đầu gõ lách cách trên máy tính bảng, cứ một lúc lại liếc tôi qua gương chiếu hậu, như sợ tôi bốc hơi khỏi băng ghế lúc nào không hay.
+Chiếc xe đen lách ra khỏi khu chợ, rẽ lên đại lộ ven sông. Tôi ngồi kẹp giữa 2 người ở hàng ghế sau, túi thức ăn đặt trên đùi, nước từ gói ba chỉ rỉ qua lớp ni-lông thấm lạnh vào ống quần. Người cầm máy tính bảng lúc nãy ngồi ghế phụ cạnh tài xế, cúi đầu gõ lách cách trên máy tính bảng, cứ một lúc lại liếc tôi qua gương chiếu hậu, như sợ tôi bốc hơi khỏi băng ghế lúc nào không hay.
 
 Không ai nói câu nào. Trong xe chỉ có tiếng điều hòa thổi rì rì, mùi da ghế mới lẫn với mùi cải thìa dập.
 

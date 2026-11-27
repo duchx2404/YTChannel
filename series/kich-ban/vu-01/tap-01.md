@@ -125,7 +125,7 @@
 
 **027** · 6s · Trung
 - **Hình:** Trường Sinh thở dài, bước thẳng tới cửa sau chiếc xe đen.
-- **Thoại:** TRƯỜNG SINH: "Đi thì đi. Cho tôi mang theo túi rau thịt này, để ngoài đường chó tha mất."
+- **Thoại:** TRƯỜNG SINH: "Đi thì đi. Cho tôi mang theo túi thức ăn này, để ngoài đường chó tha mất."
 
 ---
 
