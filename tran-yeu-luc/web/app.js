@@ -136,8 +136,8 @@
       window.open(url, "_blank", "noopener");
       // Giữ bản nháp phòng khi anh chưa bấm Submit bên GitHub
       var nutGui = nx.querySelector(".nx-gui");
-      nutGui.textContent = "Đã mở GitHub, bấm Submit ở đó là xong";
-      setTimeout(function () { nutGui.textContent = "Gửi nhận xét lên GitHub"; }, 6000);
+      nutGui.textContent = "Đã mở GitHub, bấm Submit ở đó là máy sửa ngay";
+      setTimeout(function () { nutGui.textContent = "Gửi và sửa ngay"; }, 6000);
     });
   }
 
