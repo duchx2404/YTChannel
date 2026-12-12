@@ -52,7 +52,7 @@ Trấn Yêu Ty chia 6 bộ. Bộ của tôi là Ngọa Hổ, chuyên nhận ngư
 
 Ngọa Hổ đi nhóm 3 người. Bắt được yêu, giải được vụ thì có điểm công. Đủ điểm thì được vào gian đá sau sảnh chính, nhận một bó thẻ tre ghi công pháp. Mỗi bộ chỉ được đổi tầng 1 của 2 môn. Ngọa Hổ đổi được lôi pháp của Văn gia và môn sai yêu của Hoàng Phủ gia, vì hai nhà ấy cùng nắm bộ này.
 
-Tên công pháp trên tấm bảng treo ở sảnh là do các nhà tự đặt, nghe kêu lắm, nội dung thì phải đổi được mới thấy. Nhưng nhà nào làm được gì thì cả Ty đều biết. Người Văn gia ra tay là có sấm sét. Người Hoàng Phủ gia gọi một tiếng là yêu khựng lại.
+Tên công pháp trên tấm bảng ở sảnh là do các nhà tự đặt, chữ nào cũng to, phải đổi về mở thẻ tre ra đọc mới biết bên trong dạy gì. Còn hai nhà nắm Ngọa Hổ ra tay thế nào thì người trong bộ kể cho nhau nghe suốt. Tháng đầu vào Ty, tôi ngồi uống rượu với một lão Ngọa Hổ già, nghe lão kể đêm Văn gia vây một con giao xà ở bến Vị Thủy, sét đánh xuống mặt sông 7 lần, sáng ra cá chết nổi trắng cả một khúc. Tới chuyện Hoàng Phủ gia thì lão hạ giọng. Lão từng thấy con hổ yêu của một tà sư đang vồ tới, người Hoàng Phủ gia chỉ nói một câu, con hổ quay đầu cắn chết chủ nó. Yêu nào đã chịu phép của Hoàng Phủ gia thì về sau theo họ ra trận, lúc đánh nhau hóa thành giáp phủ lên người họ, hoặc thành binh khí trong tay. Người ta còn đồn họ nuôi cả một dãy chuồng yêu sống, con nào không thuần được thì đem bán cho Phương Sĩ Viện.
 
 Tôi theo Văn gia. Trong 12 môn sư phụ dạy, môn tôi luyện nhiều nhất là Ngũ Lôi Chính Pháp. Đổi được lôi pháp Văn gia rồi thì sau này tôi có đánh ra sét, ai hỏi cũng có cái để trả lời. Lôi pháp tầng 1 Văn gia giá 30 điểm. Vào Ngọa Hổ 6 tháng, tôi có 11 điểm. Thế nên ra trận tôi chỉ được múa đao, 12 môn đạo thuật trong người đành để yên.
 
