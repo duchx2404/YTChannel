@@ -1,6 +1,6 @@
 # Trấn Yêu Lục, tập 2: Bạch Tiên chi kiếp
 
-Năm Thủy Hoàng thứ 35, đầu đông. Trời mới tờ mờ, xóm thợ đúc phía đông thành Hàm Dương đã đỏ lửa được nửa canh giờ, khói lò bò dọc mấy mái tranh, đọng thành một lớp xám trên đầu ngõ.
+Sang đầu đông, một buổi sáng trời mới tờ mờ, xóm thợ đúc phía đông thành Hàm Dương đã đỏ lửa được nửa canh giờ, khói lò bò dọc mấy mái tranh, đọng thành một lớp xám trên đầu ngõ.
 
 Sáng hôm ấy không ai bơm bễ. Thợ trong xóm bỏ lò ra đứng chật hai bên ngõ thứ ba, nhìn hai người Đề Kỵ lôi một bé gái ra khỏi căn nhà có cây hòe trước cửa.
 
