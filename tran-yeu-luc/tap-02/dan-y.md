@@ -1,0 +1,14 @@
+# Tập 2 — Bạch Tiên chi kiếp (tên tạm, CHỜ DUYỆT; dàn ý tự dựng khi user bảo "viết tiếp tập 2" trong lúc duyệt tập 1)
+
+Nối manh mối tập 1: cái khóa đồng khắc tên thợ Khế, năm thứ 20. Giới thiệu Xuất Mã Tiên (phe Ẩn tu), bộ Đề Kỵ (nhà Bách Lý — Kim Quang Chú), linh tướng đầu tiên trong lục của Thất Dạ.
+
+Tên mới cần duyệt: thợ Khế (đã có từ tập 1), cháu gái **A Đào** (đệ mã), **Bạch lão thái** (Bạch tiên — nhím tiên, chuyên chữa bệnh; trong Xuất Mã dân gian hay gọi là "Bạch lão thái thái"), **Bách Lý Tung** (đội trưởng Đề Kỵ, người nhà Bách Lý).
+
+1. **Mở giữa chừng:** năm Thủy Hoàng thứ 35, đầu đông, xóm thợ đúc phía đông Hàm Dương. Đề Kỵ lôi một bé gái ra khỏi nhà, cô bé co giật, nói bằng giọng một bà lão. Thất Dạ đứng trong đám đông. Lùi về sáng hôm trước.
+2. **Tìm thợ Khế:** Tề Bất Ngữ biết xưởng triều đình có sổ thợ; năm thứ 20 thợ Khế làm ở xưởng đúc phía đông, sau vụ nổ lò bị hỏng một mắt, bị cho nghỉ, sống ở xóm thợ đúc với cháu gái A Đào. Cả xóm không còn thầy pháp (sau vụ chôn nho), ai bỏng lò thì tìm A Đào: cô bé là đệ mã của Bạch lão thái, lão Khế làm nhị thần đánh trống mời tiên. Thất Dạ nhận ra đây là lối Xuất Mã Tiên (đọc trong truyện mạng). Hỏi về cái khóa, lão Khế sợ, không nói: Ngọa Hổ với Đề Kỵ chung một Ty.
+3. **Sáng hôm sau (cảnh mở):** có người thả thẻ tre tố giác trước cổng Đề Kỵ. Bách Lý Tung tới bắt A Đào vì "yêu nhập người", xin Ngọa Hổ người tới trừ yêu; Văn Chấn sai đúng nhóm Thất Dạ. Hải Kỳ đầu tiên thấy thủ cấp, rồi thấy đứa trẻ.
+4. **Đối đầu:** Tề Bất Ngữ (liều, vì chính hắn là nho sinh trốn) viện luật: bắt người phải có chứng trước người làm chứng. Bách Lý Tung đồng ý cho xem chứng: niệm Kim Quang Chú tầng 3 — Thất Dạ nghe rõ đoạn "Quỷ yêu tang đảm, tinh quái vong hình", đúng đoạn chú của sư môn → lần đầu có chứng cứ một bí kỹ của Dao Quang Quán nằm trong tay một nhà ở Trấn Yêu Ty.
+5. **Nước đi của Thất Dạ:** trước khi vòng kim quang lan tới cô bé, cậu khẽ gọi tên Bạch tiên (Lục Đinh tầng 1, chiêu tướng), xin bà vào lục để giữ mạng cho cả hai; Bạch tiên đã yếu vì xích dán bùa của Đề Kỵ, chịu vào thẻ tre. Kim quang quét qua: cô bé chỉ là đứa trẻ ốm. Thất Dạ lùi ra sau đám đông, mép vòng sáng dừng ngay mũi giày. Bách Lý Tung mất mặt, xin lỗi bà con rồi đi.
+6. **Sau đó:** Hải Kỳ dúi cho A Đào cái bánh của mình. Đêm, lão Khế kể: 15 năm trước có người cầm lệnh bài Ngục Thừa đặt 20 khóa xích tù cỡ lớn, nhưng xe chở khóa đi về phía tây, không vào Ty; năm nào cũng có người tới đặt khóa thay; lần gần nhất 3 tháng trước, một cái khóa to bằng cái thớt.
+7. **Linh tướng đầu tiên:** Bạch lão thái cằn nhằn trong thẻ tre (tiên làm chủ quen rồi, giờ phải làm tướng cho người — đối lập Xuất Mã và Lục Đinh); thỏa thuận: hết nguy thì trả bà về với A Đào.
+8. **Móc cuối:** sáng hôm sau lão Khế chết trong lò đúc, một vết đâm nhỏ, gọn dưới xương sườn trái, giống hệt tên lính canh. Có kẻ đi trước Thất Dạ một bước, dọn sạch người làm chứng.

@@ -50,11 +50,11 @@ Hết 3 tháng, tôi xuống núi, đi bộ 9 ngày tới Hàm Dương, xin vào
 
 Trấn Yêu Ty chia 6 bộ. Bộ của tôi là Ngọa Hổ, chuyên nhận người ngoài. Ai biết chút võ, chút phép mà không có gốc gác thì vào Ngọa Hổ. Việc của bộ là đi bắt yêu ngoài phố, ngoài làng, mấy việc bẩn mà 5 bộ kia không muốn nhúng tay. Người trong Ty gọi bọn tôi là đám dân đen.
 
-Ngọa Hổ đi nhóm 3 người. Bắt được yêu, giải được vụ thì có điểm công. Đủ điểm thì được vào gian đá sau sảnh chính, nhận một bó thẻ tre ghi công pháp. Mỗi bộ chỉ được đổi tầng 1 của 2 môn. Ngọa Hổ đổi được lôi pháp của nhà Văn và môn sai yêu của nhà Hoàng Phủ, vì hai nhà ấy cùng nắm bộ này.
+Ngọa Hổ đi nhóm 3 người. Bắt được yêu, giải được vụ thì có điểm công. Đủ điểm thì được vào gian đá sau sảnh chính, nhận một bó thẻ tre ghi công pháp. Mỗi bộ chỉ được đổi tầng 1 của 2 môn. Ngọa Hổ đổi được lôi pháp của Văn gia và môn sai yêu của Hoàng Phủ gia, vì hai nhà ấy cùng nắm bộ này.
 
-Tên công pháp trên tấm bảng treo ở sảnh là do các nhà tự đặt, nghe kêu lắm, nội dung thì phải đổi được mới thấy. Nhưng nhà nào làm được gì thì cả Ty đều biết. Người nhà Văn ra tay là có sấm sét. Người nhà Hoàng Phủ gọi một tiếng là yêu khựng lại.
+Tên công pháp trên tấm bảng treo ở sảnh là do các nhà tự đặt, nghe kêu lắm, nội dung thì phải đổi được mới thấy. Nhưng nhà nào làm được gì thì cả Ty đều biết. Người Văn gia ra tay là có sấm sét. Người Hoàng Phủ gia gọi một tiếng là yêu khựng lại.
 
-Tôi theo nhà Văn. Trong 12 môn sư phụ dạy, môn tôi luyện nhiều nhất là Ngũ Lôi Chính Pháp. Đổi được lôi pháp nhà Văn rồi thì sau này tôi có đánh ra sét, ai hỏi cũng có cái để trả lời. Lôi pháp tầng 1 nhà Văn giá 30 điểm. Vào Ngọa Hổ 6 tháng, tôi có 11 điểm. Thế nên ra trận tôi chỉ được múa đao, 12 môn đạo thuật trong người đành để yên.
+Tôi theo Văn gia. Trong 12 môn sư phụ dạy, môn tôi luyện nhiều nhất là Ngũ Lôi Chính Pháp. Đổi được lôi pháp Văn gia rồi thì sau này tôi có đánh ra sét, ai hỏi cũng có cái để trả lời. Lôi pháp tầng 1 Văn gia giá 30 điểm. Vào Ngọa Hổ 6 tháng, tôi có 11 điểm. Thế nên ra trận tôi chỉ được múa đao, 12 môn đạo thuật trong người đành để yên.
 
 Từ nghề cũ tôi còn mang sang một thói quen. Hồi đi bắt người, tôi luôn xem đối tượng muốn làm gì chứ không chỉ xem nó đang làm gì. Có lần tôi dồn một tên trộm xe vào ngõ cụt. Hắn vung dao loạn xạ, nhưng mắt cứ dán vào cái cửa sổ tầng hai sau lưng tôi. Hắn vung dao là để dọn đường trèo ra cửa sổ. Tôi bước sang chắn cái cửa sổ, hắn đứng ngẩn ra một lúc rồi tự buông dao.
 
@@ -84,7 +84,7 @@ Hải Kỳ quăng cái giẻ lau vào mặt hắn. Tôi ngồi giữa hai ngư�
 
 Gần trưa, bách tướng Văn Chấn gọi bọn tôi lên.
 
-Văn Chấn là người nhà Văn, chừng 35 tuổi, vai rộng, râu quai nón cắt ngắn. Trên đai lưng hắn lúc nào cũng treo một cái lệnh bài gỗ cháy sém một góc, nghe nói làm từ cây bị sét đánh. Hắn không phải người xấu, chỉ ham công. Nhóm nào dưới quyền hắn lập được công thì trên sổ sách tên hắn đứng đầu, và hắn chưa bao giờ thấy chuyện đó có gì lạ.
+Văn Chấn là người Văn gia, chừng 35 tuổi, vai rộng, râu quai nón cắt ngắn. Trên đai lưng hắn lúc nào cũng treo một cái lệnh bài gỗ cháy sém một góc, nghe nói làm từ cây bị sét đánh. Hắn không phải người xấu, chỉ ham công. Nhóm nào dưới quyền hắn lập được công thì trên sổ sách tên hắn đứng đầu, và hắn chưa bao giờ thấy chuyện đó có gì lạ.
 
 "Đêm qua kho thóc chợ Tây bị phá," Văn Chấn nói, ném một thẻ tre xuống bàn. "Một con gấu, đứng lên cao gần bằng mái kho. Tường đất húc sập một mảng, thóc vãi đầy đường. Lính canh chết một người, ngực bị cào nát."
 
@@ -98,7 +98,7 @@ Hải Kỳ đứng thẳng người lên.
 
 Văn Chấn chưa kịp đáp thì cửa sau lưng bọn tôi mở ra.
 
-Người bước vào mặc áo trắng, thắt đai ngọc, chừng 20 tuổi, mặt trắng, môi lúc nào cũng như sắp cười. Tôi biết hắn. Hoàng Phủ Ngôn, con thứ một chi bên nhà Hoàng Phủ.
+Người bước vào mặc áo trắng, thắt đai ngọc, chừng 20 tuổi, mặt trắng, môi lúc nào cũng như sắp cười. Tôi biết hắn. Hoàng Phủ Ngôn, con thứ một chi bên Hoàng Phủ gia.
 
 "Văn bách tướng." Hoàng Phủ Ngôn chắp tay. "Nghe nói chợ Tây có gấu yêu, tại hạ xin theo các vị một chuyến."
 
@@ -176,7 +176,7 @@ Con này đâu có săn người, nó đang tìm đường trốn.
 
 Con gấu chồm lên, hai chân trước giơ cao, yêu khí dồn cả về móng. Tư thế ấy tôi nhìn quen lắm, hồi còn cày game thì đây là lúc con trùm vận chiêu, canh đúng nhịp mà cắt là nó đứng ngây ra. Ở đây cũng vậy. Lục Đinh Lục Giáp tầng 1, gọi đúng tên loài của nó, yêu lực đứt quãng một nhịp thì nó chỉ còn là một con gấu to xác, ba người bọn tôi thừa sức trói lại.
 
-Chữ đầu tiên đã lên tới cổ họng thì tôi nhớ ra Hoàng Phủ Ngôn đang đứng ngay sau lưng mình. Cả Trấn Yêu Ty ai chẳng biết nhà Hoàng Phủ nổi danh với môn sai khiến yêu. Một tên Ngọa Hổ quèn hô một tiếng mà con gấu yêu khựng lại, hắn sẽ nghĩ gì?
+Chữ đầu tiên đã lên tới cổ họng thì tôi nhớ ra Hoàng Phủ Ngôn đang đứng ngay sau lưng mình. Cả Trấn Yêu Ty ai chẳng biết Hoàng Phủ gia nổi danh với môn sai khiến yêu. Một tên Ngọa Hổ quèn hô một tiếng mà con gấu yêu khựng lại, hắn sẽ nghĩ gì?
 
 Tôi nuốt chữ ấy xuống.
 
@@ -246,7 +246,7 @@ Người tới là một cô bé, thấp hơn tôi gần một cái đầu, mặ
 
 Văn Chấn đang đứng nói chuyện với lính tuần, quay lại nhìn cô từ đầu xuống chân, rồi nhìn sang hai người lớn đi sau.
 
-"Nhà Khương hết người rồi sao, phái một đứa trẻ con tới?"
+"Khương gia hết người rồi sao, phái một đứa trẻ con tới?"
 
 Khương Ly không đáp. Cô đi thẳng tới chỗ bức tường đổ, đặt bàn đồng xuống đất, xoay mặt tròn mấy nấc rồi ngồi xổm xuống nhìn.
 
@@ -342,7 +342,7 @@ Hải Kỳ đọc xong, đập tay xuống bàn mạnh đến mức cái chén n
 
 Lần này hắn không đưa tay bịt miệng.
 
-Tôi vẫn 11 điểm, lôi pháp nhà Văn vẫn 30. Hồi chơi game, đánh xong con trùm mà điểm kinh nghiệm vào túi người đứng xem thì tôi đã đập bàn phím. Ở đây tôi chỉ lật cái thẻ tre của Lệnh Sử ra mặt sau. Không có tên người xét, không có tên người làm chứng, chỉ có một con dấu đỏ.
+Tôi vẫn 11 điểm, lôi pháp Văn gia vẫn 30. Hồi chơi game, đánh xong con trùm mà điểm kinh nghiệm vào túi người đứng xem thì tôi đã đập bàn phím. Ở đây tôi chỉ lật cái thẻ tre của Lệnh Sử ra mặt sau. Không có tên người xét, không có tên người làm chứng, chỉ có một con dấu đỏ.
 
 ***
 
