@@ -212,9 +212,9 @@ Tôi lôi trong tay nải ra một bó thẻ tre trắng với cây bút.
 
 "Cái gì cơ?"
 
-Hắn nhìn tôi như nhìn đứa trẻ hỏi mặt trời mọc đằng nào. Luật nhà Tần có hẳn một mẫu văn thư cho quan lại khám án mạng, gọi là Phong Chẩn Thức. Ai báo án, xác nằm đâu, đầu quay hướng nào, vết thương dài mấy tấc rộng mấy phân, quần áo rách chỗ nào, quanh đó có dấu chân dấu máu ra sao, ghi đủ theo thứ tự. Người chết treo cổ thì phải xem dây buộc ở đâu, vết hằn trên cổ thế nào, lưỡi có thè ra không. Ghi xong thì người khám với người làm chứng cùng ký.
+Tề Bất Ngữ nhìn tôi một lúc, rồi đọc một mạch không vấp: "Viên thư. Lý điển là Giáp khai rằng: người trong xóm là Bính thắt cổ chết trong nhà, không rõ vì sao, nay tới báo." Đọc xong hắn mới giải thích, đó là câu mở đầu một bản mẫu trong Phong Chẩn Thức, sách mẫu văn thư luật nhà Tần đặt ra cho quan lại đi khám án mạng. Hồi học luật hắn phải chép mẫu ấy cả chục lần, chép sai một chữ là bị thầy lấy thước đánh vào tay.
 
-Tôi bảo hắn đọc thử câu mở đầu, rồi chép theo. Chép tới đâu tôi thấy quen tới đó. Mẫu biên bản khám nghiệm hiện trường tôi viết cả trăm bản, ở đây người ta khắc nó lên thẻ tre.
+Tôi chép theo câu ấy, chỗ người báo án thì ghi tên Văn Chấn. Biên bản khám nghiệm hiện trường hồi trước tôi viết cả trăm bản, dòng đầu tiên cũng ghi ai gọi điện báo án. 2.000 năm sau, người ta chỉ đổi thẻ tre thành giấy.
 
 Hùng đực, dài từ mõm tới đuôi 1 trượng 2 thước. Dưới vệt lông trắng trước ngực có một vết đâm sâu, gọn, xuyên vào tim, là vết kiếm của Hoàng Phủ Ngôn. Bắp chân sau bên trái có một mũi tên đồng của Tề Bất Ngữ. Trên bụng có 17 đường rạch đã khâu lại, dài nhất 5 tấc, ngắn nhất 3 tấc, đường nào cũng rạch ở cùng một chỗ dưới xương sườn cuối bên phải. Người cầm dao biết rất rõ thứ mình cần nằm ở đâu.
 
