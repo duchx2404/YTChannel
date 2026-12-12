@@ -86,11 +86,11 @@ Gần trưa, bách tướng Văn Chấn gọi bọn tôi lên.
 
 Văn Chấn là người Văn gia, chừng 35 tuổi, vai rộng, râu quai nón cắt ngắn. Trên đai lưng hắn lúc nào cũng treo một cái lệnh bài gỗ cháy sém một góc, nghe nói làm từ cây bị sét đánh. Hắn không phải người xấu, chỉ ham công. Nhóm nào dưới quyền hắn lập được công thì trên sổ sách tên hắn đứng đầu, và hắn chưa bao giờ thấy chuyện đó có gì lạ.
 
-"Đêm qua kho thóc chợ Tây bị phá," Văn Chấn nói, ném một thẻ tre xuống bàn. "Một con gấu, đứng lên cao gần bằng mái kho. Tường đất húc sập một mảng, thóc vãi đầy đường. Lính canh chết một người, ngực bị cào nát."
+"Đêm qua kho thóc chợ Tây bị phá," Văn Chấn nói, ném một thẻ tre xuống bàn. "Một con hùng, đứng lên cao gần bằng mái kho. Tường đất húc sập một mảng, thóc vãi đầy đường. Lính canh chết một người, ngực bị cào nát."
 
 Hải Kỳ đứng thẳng người lên.
 
-"Con gấu chạy đâu rồi?" tôi hỏi.
+"Con hùng chạy đâu rồi?" tôi hỏi.
 
 "Sáng nay người ta còn thấy dấu chân nó ở bãi lau ven Vị Thủy, rồi mất dấu." Văn Chấn gõ ngón tay lên thẻ tre. "Cho các ngươi 3 ngày. Nó còn sống nhởn nhơ trong thành quá 3 ngày thì Ngọa Hổ mất mặt."
 
@@ -100,11 +100,11 @@ Văn Chấn chưa kịp đáp thì cửa sau lưng bọn tôi mở ra.
 
 Người bước vào mặc áo trắng, thắt đai ngọc, chừng 20 tuổi, mặt trắng, môi lúc nào cũng như sắp cười. Tôi biết hắn. Hoàng Phủ Ngôn, con thứ một chi bên Hoàng Phủ gia.
 
-"Văn bách tướng." Hoàng Phủ Ngôn chắp tay. "Nghe nói chợ Tây có gấu yêu, tại hạ xin theo các vị một chuyến."
+"Văn bách tướng." Hoàng Phủ Ngôn chắp tay. "Nghe nói chợ Tây có hùng yêu, tại hạ xin theo các vị một chuyến."
 
 "Việc nhỏ, không dám phiền Hoàng Phủ công tử," Văn Chấn nói.
 
-"Tại hạ rảnh rỗi lắm." Hoàng Phủ Ngôn vẫn cười. "Gấu yêu to như vậy, tu ít cũng vài chục năm, bắt sống được thì có ích cho Ty hơn giết. Mà bắt sống yêu thì nhà tại hạ có chút nghề."
+"Tại hạ rảnh rỗi lắm." Hoàng Phủ Ngôn vẫn cười. "Hùng yêu to như vậy, tu ít cũng vài chục năm, bắt sống được thì có ích cho Ty hơn giết. Mà bắt sống yêu thì nhà tại hạ có chút nghề."
 
 Văn Chấn nhìn hắn một lúc rồi gật đầu. Hai nhà cùng nắm một bộ, bên này đã mở miệng xin thì bên kia khó mà từ chối.
 
@@ -140,7 +140,7 @@ Con gấu húc sập nửa bức tường đất nện còn lại của kho thó
 
 Rầm!
 
-Thóc vãi với bụi đất bay mù cả một góc phố, mấy ngọn đuốc cắm trên vách chao đi chao lại. Tôi túm cổ áo một tên lính canh đang ngồi bệt dưới chân tường, lôi hắn lùi ra sau xe. Hắn đánh rơi cả cây qua, miệng chỉ lặp mỗi một chữ "gấu, gấu", cứ như bọn tôi kéo nhau ra đây nửa đêm để xem bói.
+Thóc vãi với bụi đất bay mù cả một góc phố, mấy ngọn đuốc cắm trên vách chao đi chao lại. Tôi túm cổ áo một tên lính canh đang ngồi bệt dưới chân tường, lôi hắn lùi ra sau xe. Hắn đánh rơi cả cây qua, miệng chỉ lặp mỗi một chữ "hùng, hùng", cứ như bọn tôi kéo nhau ra đây nửa đêm để xem bói.
 
 Thứ vừa chui ra khỏi đống tường đổ đúng là gấu. Có điều đứng thẳng lên thì nó cao ngang mái kho, mỗi bàn chân trước to bằng cái mẹt, trước ngực có một vệt lông trắng hình trăng khuyết. Mắt nó đỏ ngầu. Dưới cổ chân sau kéo lê một khúc xích sắt, đầu xích đứt, mỗi bước lại quất xuống mặt đường đất nện kêu loảng xoảng.
 
@@ -216,7 +216,7 @@ Hắn nhìn tôi như nhìn đứa trẻ hỏi mặt trời mọc đằng nào. 
 
 Tôi bảo hắn đọc thử câu mở đầu, rồi chép theo. Chép tới đâu tôi thấy quen tới đó. Mẫu biên bản khám nghiệm hiện trường tôi viết cả trăm bản, ở đây người ta khắc nó lên thẻ tre.
 
-Gấu đực, dài từ mõm tới đuôi 1 trượng 2 thước. Dưới vệt lông trắng trước ngực có một vết đâm sâu, gọn, xuyên vào tim, là vết kiếm của Hoàng Phủ Ngôn. Bắp chân sau bên trái có một mũi tên đồng của Tề Bất Ngữ. Trên bụng có 17 đường rạch đã khâu lại, dài nhất 5 tấc, ngắn nhất 3 tấc, đường nào cũng rạch ở cùng một chỗ dưới xương sườn cuối bên phải. Người cầm dao biết rất rõ thứ mình cần nằm ở đâu.
+Hùng đực, dài từ mõm tới đuôi 1 trượng 2 thước. Dưới vệt lông trắng trước ngực có một vết đâm sâu, gọn, xuyên vào tim, là vết kiếm của Hoàng Phủ Ngôn. Bắp chân sau bên trái có một mũi tên đồng của Tề Bất Ngữ. Trên bụng có 17 đường rạch đã khâu lại, dài nhất 5 tấc, ngắn nhất 3 tấc, đường nào cũng rạch ở cùng một chỗ dưới xương sườn cuối bên phải. Người cầm dao biết rất rõ thứ mình cần nằm ở đâu.
 
 Hải Kỳ băng vai xong, lại ngồi xuống phía bên kia xác gấu. Cô không hỏi tôi đang làm gì, chỉ cúi xuống nhìn cổ chân con gấu. Chỗ ấy trụi lông, một vòng da chai cứng hằn sâu vào thịt. Khúc xích còn mắc trên đó bằng sắt, mỗi mắt to bằng ngón tay cái, chỗ đứt còn sáng, đứt mới.
 
@@ -300,7 +300,7 @@ Rồi tôi xem mép vết. Người còn sống mà bị thương thì máu ch�
 
 Tề Bất Ngữ chưa ghi ngay. "Sau khi đã chết?"
 
-"Người chết rồi mới bị cào. Có kẻ muốn ai cũng tưởng hắn bị gấu giết."
+"Người chết rồi mới bị cào. Có kẻ muốn ai cũng tưởng hắn bị con hùng giết."
 
 Tôi lật người tên lính canh sang một bên, tìm khắp lưng không thấy gì, tìm tới hông thì thấy. Một vết đâm nhỏ ngay dưới xương sườn cuối bên trái, rộng chưa tới nửa đốt ngón tay. Mép vết co lại, quanh vết bầm tím, máu khô thành một vệt đen trên vạt áo trong. Vết này có lúc hắn còn sống. Một nhát đâm chếch lên, xuyên vào tim, gọn đến mức người đứng cạnh chưa chắc đã biết hắn vừa bị đâm.
 
@@ -326,13 +326,13 @@ Hồ sơ nào của Ngọa Hổ cũng phải qua bộ Lệnh Sử. Lệnh Sử g
 
 Sáng hôm sau, hồ sơ quay về. Hai bó thẻ tre của tôi bị buộc chung bằng một sợi dây đỏ, bên ngoài cài thêm một thẻ mới, chữ của Lệnh Sử, dấu đỏ đóng đè lên:
 
-"Gấu yêu hoang từ núi xổng xuống, phá kho thóc chợ Tây, giết lính canh. Bách tướng Ngọa Hổ Văn Chấn dẫn người vây bắt, đã trừ."
+"Hùng yêu hoang từ núi xổng xuống, phá kho thóc chợ Tây, giết lính canh. Bách tướng Ngọa Hổ Văn Chấn dẫn người vây bắt, đã trừ."
 
 Dưới cùng ghi điểm công. Văn Chấn 8 điểm. Nhóm tôi 0 điểm. Còn 17 đường khâu, sợi xích quân dụng, cái khóa đồng, vết đâm dưới sườn, không một chữ nào được nhắc tới.
 
 Hải Kỳ đọc xong, đập tay xuống bàn mạnh đến mức cái chén nước nhảy lên.
 
-"Gấu hoang từ núi," cô nói. "Gấu hoang từ núi mà đeo xích tù!"
+"Hùng hoang từ núi," cô nói. "Hùng hoang từ núi mà đeo xích tù!"
 
 "Nhỏ tiếng," Tề Bất Ngữ nói.
 

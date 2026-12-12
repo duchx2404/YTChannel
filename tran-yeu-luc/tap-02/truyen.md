@@ -118,7 +118,7 @@ Tôi không nói gì. Bọn tôi mới rời nhà lão Khế lúc chập tối t
 
 "Các ngươi tới đó làm gì?" Văn Chấn hỏi.
 
-"Mua thuốc bỏng," Tề Bất Ngữ đáp, chỉ vào vai Hải Kỳ. "Vai cô ấy bị gấu cào."
+"Mua thuốc bỏng," Tề Bất Ngữ đáp, chỉ vào vai Hải Kỳ. "Vai cô ấy bị hùng yêu cào."
 
 Văn Chấn nhìn cái vai đã băng của Hải Kỳ, rồi nhìn Tề Bất Ngữ, mãi mới gõ ngón tay xuống bàn.
 
@@ -180,7 +180,7 @@ Con bé nhìn xuống bó thẻ tre trên đầu gối tôi, 12 thẻ trắng x�
 
 "Không."
 
-"Hoàng Phủ gia xích tiên lại rút đan, như rút mật con gấu kia." Cái mũi nhỏ ngừng hít. "Ta vào lục rồi, ngươi làm gì ta?"
+"Hoàng Phủ gia xích tiên lại rút đan, như rút mật con hùng kia." Cái mũi nhỏ ngừng hít. "Ta vào lục rồi, ngươi làm gì ta?"
 
 "Qua chuyện này ta trả bà về với con bé."
 
@@ -316,7 +316,7 @@ Tôi bảo đánh nhau đã có người khác. Bà hỏi người khác là ai,
 
 Thẻ tre lại im, lâu hơn lần trước.
 
-"Con bé ấy à," bà già nói. "Lúc con bé ngồi xổm cạnh A Đào, ta ghé ngửi cái vai ấy. Vết gấu cào mới 4 ngày mà ta không ngửi ra chút mùi thịt thối nào. Ta chữa bỏng 30 năm chưa gặp ai lành nhanh như thế."
+"Con bé ấy à," bà già nói. "Lúc con bé ngồi xổm cạnh A Đào, ta ghé ngửi cái vai ấy. Vết hùng cào mới 4 ngày mà ta không ngửi ra chút mùi thịt thối nào. Ta chữa bỏng 30 năm chưa gặp ai lành nhanh như thế."
 
 "Con nhà võ tướng, ăn đòn quen rồi."
 
