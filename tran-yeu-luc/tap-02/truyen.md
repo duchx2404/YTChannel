@@ -170,7 +170,7 @@ Con bé ngẩng lên. Hai vai vẫn nhô, mũi hít hít ngửi tôi.
 
 "Lát nữa hắn niệm chú, bà sẽ hiện hình," tôi nói, giọng chỉ vừa đủ cho con bé nghe. "Cô bé này thành tội chứa yêu."
 
-"Ta biết." Giọng bà già khàn và nhỏ. "Cái xích dán bùa của chúng nó giữ ta lại trong người con bé, ta ra không được."
+"Ta biết." Giọng bà già khàn và nhỏ. "Cái xích dán bùa của bọn Đề Kỵ giữ ta lại trong người con bé, ta ra không được."
 
 "Ta có chỗ cho bà. Vào đó thì không ai thấy."
 
@@ -316,7 +316,7 @@ Tôi bảo đánh nhau đã có người khác. Bà hỏi người khác là ai,
 
 Thẻ tre lại im, lâu hơn lần trước.
 
-"Con bé ấy à," bà già nói. "Lúc con bé ngồi xổm cạnh A Đào, ta ngửi vai nó. Vết gấu cào mới 4 ngày mà ta không ngửi ra chút mùi thịt thối nào. Ta chữa bỏng 30 năm chưa gặp ai lành nhanh như thế."
+"Con bé ấy à," bà già nói. "Lúc con bé ngồi xổm cạnh A Đào, ta ghé ngửi cái vai ấy. Vết gấu cào mới 4 ngày mà ta không ngửi ra chút mùi thịt thối nào. Ta chữa bỏng 30 năm chưa gặp ai lành nhanh như thế."
 
 "Con nhà võ tướng, ăn đòn quen rồi."
 

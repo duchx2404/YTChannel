@@ -36,7 +36,7 @@ Mất gần nửa tháng tôi mới ghép được chuyện của cái thân nà
 
 Trong một bó thẻ tre, sư phụ viết về cậu: "Ngộ tính trăm năm khó gặp." Nét chữ chỗ ấy run hơn mấy chỗ khác.
 
-Hệ thống thì không có, nhưng cái thân này học gì cũng vào. Tay chân nó nhớ hết các thế đao, miệng nó thuộc hết các câu chú, tôi chỉ việc tập cho cái đầu mình theo kịp.
+Hệ thống thì không có, nhưng cái thân này học gì cũng vào. Tay chân nhớ hết các thế đao, miệng thuộc hết các câu chú, tôi chỉ việc tập cho cái đầu mình theo kịp.
 
 Có một chuyện tôi ghép mãi không ra. Ông lão và Thất Dạ chết cùng một lúc. Trên người ông không có vết thương nào đáng kể, chỉ có một vết đỏ bầm dưới chân tóc sau gáy, mấy nét chồng lên nhau, trông giống một con dấu hơn là chỗ va đập. Theo thói quen nghề cũ, tôi lấy than vẽ lại nó lên một mảnh thẻ tre rồi cất đi.
 
@@ -56,7 +56,7 @@ Tên công pháp trên tấm bảng ở sảnh là do các nhà tự đặt, ch�
 
 Tôi theo Văn gia. Trong 12 môn sư phụ dạy, môn tôi luyện nhiều nhất là Ngũ Lôi Chính Pháp. Đổi được lôi pháp Văn gia rồi thì sau này tôi có đánh ra sét, ai hỏi cũng có cái để trả lời. Lôi pháp tầng 1 Văn gia giá 30 điểm. Vào Ngọa Hổ 6 tháng, tôi có 11 điểm. Thế nên ra trận tôi chỉ được múa đao, 12 môn đạo thuật trong người đành để yên.
 
-Từ nghề cũ tôi còn mang sang một thói quen. Hồi đi bắt người, tôi luôn xem đối tượng muốn làm gì chứ không chỉ xem nó đang làm gì. Có lần tôi dồn một tên trộm xe vào ngõ cụt. Hắn vung dao loạn xạ, nhưng mắt cứ dán vào cái cửa sổ tầng hai sau lưng tôi. Hắn vung dao là để dọn đường trèo ra cửa sổ. Tôi bước sang chắn cái cửa sổ, hắn đứng ngẩn ra một lúc rồi tự buông dao.
+Từ nghề cũ tôi còn mang sang một thói quen. Hồi đi bắt người, tôi luôn xem đối tượng muốn làm gì chứ không chỉ xem hắn đang làm gì. Có lần tôi dồn một tên trộm xe vào ngõ cụt. Hắn vung dao loạn xạ, nhưng mắt cứ dán vào cái cửa sổ tầng hai sau lưng tôi. Hắn vung dao là để dọn đường trèo ra cửa sổ. Tôi bước sang chắn cái cửa sổ, hắn đứng ngẩn ra một lúc rồi tự buông dao.
 
 ***
 
