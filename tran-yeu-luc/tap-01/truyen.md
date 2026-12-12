@@ -258,7 +258,7 @@ Khương Ly xem cục chừng một tuần trà. Cô xoay mặt tròn, đếm v�
 
 Văn Chấn hết cười. "Che khí tức yêu," hắn nói chậm lại. "Trong cái thành này, kẻ làm được việc ấy không ít đâu."
 
-"Ta biết," Khương Ly nói. "Chính Trấn Yêu Ty cũng có yêu trà trộn. Ta chỉ nói cục của Trấn Thủ không có lỗi."
+"Kẻ nào làm thì đó là việc của bộ khác," Khương Ly nói, cúi xuống xoay bàn đồng về nấc cũ. "Ta chỉ tới để nói cục của Trấn Thủ không có lỗi."
 
 Rồi cô đi tới chỗ cánh cửa kho còn đứng được, cúi xuống xem mấy vết cào trên đó. Cô đặt ngón tay vào vết thứ nhất, ướm từ đầu tới cuối. Rồi đặt hai ngón ngang qua các vết, ngón cái tì ở mép dưới làm mốc, ngón trỏ dịch dần lên từng nấc, môi mấp máy đếm.
 
