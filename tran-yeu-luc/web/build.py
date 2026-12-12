@@ -42,7 +42,7 @@ def md_to_html(text: str) -> tuple[str, str, int]:
         title = lines[0][2:].strip()
         lines = lines[1:]
     blocks = re.split(r"\n\s*\n", "\n".join(lines).strip())
-    out, words = [], 0
+    out, words, so_doan = [], 0, 0
     for b in blocks:
         b = b.strip()
         if not b:
@@ -53,8 +53,9 @@ def md_to_html(text: str) -> tuple[str, str, int]:
         words += len(b.split())
         p = html.escape(b).replace("\n", "<br>")
         p = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", p)
+        so_doan += 1
         cls = ' class="thoai"' if b.startswith(('"', "“")) else ""
-        out.append(f"<p{cls}>{p}</p>")
+        out.append(f'<p id="d{so_doan}" data-doan="{so_doan}"{cls}>{p}</p>')
     return title, "\n".join(out), words
 
 
@@ -153,6 +154,19 @@ def build(out: Path) -> None:
   </div>
   <div class="het-tap">Hết tập {e['so']}</div>
 </article>
+<section class="nhan-xet" id="nhan-xet" data-so="{e['so']}" data-ten="{html.escape(e['ten'])}">
+  <h2>Nhận xét tập {e['so']}</h2>
+  <p class="nx-huong-dan">Chạm vào một đoạn văn bất kỳ để nhận xét riêng đoạn đó, hoặc viết nhận xét chung cho cả tập. Bấm gửi, trang sẽ mở GitHub với nội dung điền sẵn, anh bấm <b>Submit new issue</b> là xong (cần đăng nhập GitHub). Nhận xét được kiểm tra mỗi 10 phút và tập sẽ được sửa theo.</p>
+  <div class="nx-doan" hidden>
+    <div class="nx-doan-nhan">Đoạn <span class="nx-doan-so"></span></div>
+    <blockquote class="nx-doan-trich"></blockquote>
+    <button type="button" class="nx-bo-doan">Bỏ chọn đoạn</button>
+  </div>
+  <textarea class="nx-noi-dung" rows="6" placeholder="Viết nhận xét ở đây…"></textarea>
+  <button type="button" class="nx-gui">Gửi nhận xét lên GitHub</button>
+  <button type="button" class="nx-xoa">Xóa nội dung đang viết</button>
+</section>
+<button type="button" class="nut-nhan-xet-doan" hidden>Nhận xét đoạn này</button>
 <nav class="dieu-huong">{prev_l}{next_l}</nav>
 <div class="thong-bao" hidden>
   <span>Đã đưa anh về chỗ đang đọc.</span>

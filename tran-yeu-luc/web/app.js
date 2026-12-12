@@ -70,6 +70,77 @@
     if (nutDau) nutDau.addEventListener("click", function () { window.scrollTo(0, 0); if (tb) tb.hidden = true; });
   }
 
+  // Nhận xét: chạm đoạn văn để chọn, gửi bằng cách mở trang tạo Issue trên GitHub (điền sẵn)
+  var nx = document.querySelector(".nhan-xet");
+  if (nx) {
+    var KHO = "duchx2404/YTChannel";
+    var slugNx = bai ? bai.dataset.slug : "";
+    var o = nx.querySelector(".nx-noi-dung");
+    var khungDoan = nx.querySelector(".nx-doan");
+    var nutDoan = document.querySelector(".nut-nhan-xet-doan");
+    var doanChon = null, henNut = null;
+    var KHOA_NHAP = "tyl-nhap-" + slugNx;
+
+    o.value = luu.lay(KHOA_NHAP) || "";
+    o.addEventListener("input", function () { luu.dat(KHOA_NHAP, o.value); });
+
+    function boChon() {
+      if (doanChon) doanChon.classList.remove("dang-chon");
+      doanChon = null;
+      khungDoan.hidden = true;
+    }
+    function hienDoan(p) {
+      khungDoan.hidden = false;
+      khungDoan.querySelector(".nx-doan-so").textContent = p.dataset.doan;
+      var t = p.textContent;
+      khungDoan.querySelector(".nx-doan-trich").textContent = t.length > 220 ? t.slice(0, 220) + "…" : t;
+    }
+    document.querySelectorAll(".bai-than p[data-doan]").forEach(function (p) {
+      p.addEventListener("click", function () {
+        if (window.getSelection && String(window.getSelection()).length) return;
+        if (doanChon === p) { boChon(); nutDoan.hidden = true; return; }
+        if (doanChon) doanChon.classList.remove("dang-chon");
+        doanChon = p;
+        p.classList.add("dang-chon");
+        hienDoan(p);
+        nutDoan.hidden = false;
+        clearTimeout(henNut);
+        henNut = setTimeout(function () { nutDoan.hidden = true; }, 5000);
+      });
+    });
+    nutDoan.addEventListener("click", function () {
+      nutDoan.hidden = true;
+      nx.scrollIntoView({ behavior: "smooth", block: "start" });
+      setTimeout(function () { o.focus(); }, 400);
+    });
+    nx.querySelector(".nx-bo-doan").addEventListener("click", boChon);
+    nx.querySelector(".nx-xoa").addEventListener("click", function () {
+      o.value = ""; luu.dat(KHOA_NHAP, ""); boChon();
+    });
+
+    nx.querySelector(".nx-gui").addEventListener("click", function () {
+      var noiDung = o.value.trim();
+      if (!noiDung) { o.focus(); o.placeholder = "Anh chưa viết nhận xét."; return; }
+      var so = nx.dataset.so;
+      var dong = ["<!-- nhan-xet -->", "Tập: " + slugNx];
+      if (doanChon) {
+        dong.push("Đoạn: " + doanChon.dataset.doan);
+        dong.push("Trích: " + doanChon.textContent.slice(0, 300));
+      } else {
+        dong.push("Đoạn: cả tập");
+      }
+      dong.push("", "Nhận xét:", noiDung);
+      var tieuDe = "[Tập " + so + "] " + noiDung.replace(/\s+/g, " ").slice(0, 60);
+      var url = "https://github.com/" + KHO + "/issues/new?title=" + encodeURIComponent(tieuDe) +
+        "&body=" + encodeURIComponent(dong.join("\n"));
+      window.open(url, "_blank", "noopener");
+      // Giữ bản nháp phòng khi anh chưa bấm Submit bên GitHub
+      var nutGui = nx.querySelector(".nx-gui");
+      nutGui.textContent = "Đã mở GitHub, bấm Submit ở đó là xong";
+      setTimeout(function () { nutGui.textContent = "Gửi nhận xét lên GitHub"; }, 6000);
+    });
+  }
+
   // Mục lục: tiến độ từng tập + nút đọc tiếp
   document.querySelectorAll(".the-tap").forEach(function (a) {
     var p = parseFloat(luu.lay("tyl-pos-" + a.dataset.slug) || "0");
