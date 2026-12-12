@@ -1,4 +1,4 @@
-# Tập 1 — Con gấu có vết khâu (dàn ý đã duyệt 2026-12-13)
+# Tập 1 — Hắc Hùng chi họa (dàn ý đã duyệt 2026-12-13; tên cũ "Con gấu có vết khâu")
 
 Kể ngôi thứ nhất qua Thất Dạ, giọng Bí Văn Cục 749: mở giữa chừng, lùi về ba ngày trước, kể dày, móc cuối.
 
