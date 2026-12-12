@@ -1,50 +1,66 @@
 # Trấn Yêu Lục, tập 1: Hắc Hùng chi họa
 
-Năm Thủy Hoàng thứ 35, cuối thu. Đã sang canh hai, trống giới nghiêm thành Hàm Dương đánh từ lâu, vậy mà bãi đất trước kho thóc chợ Tây vẫn cắm kín đuốc.
+Năm Thủy Hoàng thứ 35, cuối thu, đã sang canh hai. Trống giới nghiêm thành Hàm Dương đánh từ lâu, vậy mà bãi đất trước kho thóc chợ Tây vẫn sáng rực ánh đuốc.
 
-Lính tuần đứng thành vòng tròn, giáo chĩa vào giữa. Con gấu nằm trong vòng ấy đã chết được nửa canh giờ, chẳng ai sợ nó vùng dậy nữa, nhưng cũng chẳng ai chịu hạ giáo. Nó nằm ngửa, bốn chân duỗi cứng, bụng to như cái chum, vệt lông trắng hình trăng khuyết trước ngực bết máu.
+Lính tuần đứng vây thành một vòng tròn, giáo chĩa cả vào giữa, nơi có một con gấu đen nằm ngửa. Nó đã chết được nửa canh giờ, nhưng chẳng ai dám hạ giáo xuống. Cũng phải thôi, lúc còn sống con gấu này đứng thẳng lên cao ngang mái kho, ai mà biết nó đã chết hẳn hay chưa.
 
-Tôi ngồi xổm cạnh bụng nó, một tay giơ đuốc, một tay vạch lông.
+Còn tôi thì đang ngồi xổm cạnh bụng nó, một tay giơ đuốc, một tay vạch lớp lông đen ra xem.
 
-Bên dưới toàn chỉ khâu. Vết cũ đã lên sẹo trắng, vết mới chỉ gai còn thò ra hai đầu. Tôi đếm hai lần cho chắc, được 17 đường, đường nào cũng nằm ở cùng một chỗ, ngay dưới xương sườn cuối bên phải.
+Vừa vạch ra, tôi đã sững người.
 
-Kiểu vết này tôi gặp rồi. Hồi còn làm hình sự, đội tôi đi cùng kiểm lâm đột kích một trại nuôi gấu lấy mật. Con gấu trong trại nằm trong cái lồng sắt vừa khít người, bụng cắm ống, mấy năm không được đứng thẳng. Mở cửa lồng ra nó cũng không bò ra, cứ nằm yên trong đó nhìn chúng tôi.
+Dưới lớp lông là chi chít đường khâu. Có đường đã lên sẹo trắng, có đường chỉ gai còn thò ra hai đầu, rõ ràng mới khâu chưa lâu. Tôi đếm đi đếm lại hai lần, tổng cộng 17 đường, mà đường nào cũng nằm ở cùng một chỗ, ngay dưới xương sườn cuối bên phải.
 
-Con gấu dưới chân tôi đêm nay thì khác, nó còn đủ sức húc sập nửa bức tường kho. Có điều 17 đường khâu cùng một chỗ cho biết ai đó đã nuôi nó, và cứ đến kỳ lại mổ bụng nó lấy đi một thứ.
+Thật ra cảnh này tôi không lạ. Hồi còn làm hình sự, có lần đội tôi đi cùng kiểm lâm đột kích một trại nuôi gấu lấy mật. Gấu ở đó bị nhốt trong lồng sắt vừa khít người, bụng cắm ống, nhiều năm không được đứng thẳng. Đến lúc chúng tôi mở cửa lồng, con gấu cũng không chịu bò ra, cứ nằm im trong đó nhìn chúng tôi. Cái nhìn ấy tôi nhớ mãi đến giờ.
 
-Tề Bất Ngữ ngồi xuống bên cạnh, ghé mắt nhìn một cái rồi quay đi, lấy tay áo bịt mũi.
+Con gấu dưới chân tôi đêm nay tất nhiên khỏe hơn nhiều, nó còn húc sập được nửa bức tường kho cơ mà. Thế nhưng 17 đường khâu ở cùng một chỗ chỉ có thể nói lên một chuyện: có người nuôi nó, và cứ đến kỳ lại mổ bụng nó ra lấy đi thứ nằm dưới chỗ xương sườn ấy.
+
+Thứ ấy là gì, kẻ nuôi nó là ai, tôi chưa đoán ra.
+
+Tôi còn đang nghĩ thì Tề Bất Ngữ ngồi xuống bên cạnh. Hắn ghé mắt nhìn cái bụng gấu một cái rồi vội quay đi, lấy tay áo bịt mũi.
 
 "Ngươi xem gì mà lâu thế?"
 
 "Nó bị mổ 17 lần."
 
-Hắn quay lại nhìn tôi, rồi nhìn cái bụng gấu, mãi không nói gì.
+Tề Bất Ngữ quay lại nhìn tôi, rồi lại nhìn cái bụng gấu, mãi không nói được câu nào.
 
-Muốn kể cho rõ thì phải quay lại ba ngày trước, lúc tôi còn ngồi gặm bánh mạch ở sảnh bộ Ngọa Hổ.
+Nhìn 17 đường khâu ấy, tôi bất giác nhớ lại ba ngày trước, lúc mình còn ngồi gặm bánh mạch ở sảnh bộ Ngọa Hổ, chẳng hề biết sắp dính vào chuyện gì.
 
 ***
 
-Tôi tên Quân Thất Dạ, 16 tuổi, ăn lương bộ Ngọa Hổ của Trấn Yêu Ty. Tên và tuổi ấy là của cái thân này.
+Tôi họ Quân, tên Thất Dạ, năm nay 16 tuổi, ăn lương ở bộ Ngọa Hổ của Trấn Yêu Ty.
 
-Trước khi vào cái thân này, tôi làm điều tra viên ở phòng cảnh sát hình sự được gần 10 năm, chết năm 31 tuổi. Chết vì sao thì tôi chịu. Ký ức cuối cùng là tôi ngồi trong xe đỗ đầu một con hẻm, chờ đối tượng về nhà, tay cầm cốc cà phê đã nguội. Sau đó là tối đen.
+Đó là tên tuổi của cái thân này. Còn tôi, trước khi tỉnh dậy trong nó, là một điều tra viên của phòng cảnh sát hình sự, làm được gần 10 năm thì chết, năm ấy 31 tuổi. Chết vì sao thì đến giờ tôi vẫn không rõ. Ký ức cuối cùng là tôi ngồi trong xe đỗ ở đầu một con hẻm, chờ đối tượng về nhà, tay cầm cốc cà phê đã nguội ngắt. Sau đó thì tối sầm lại.
 
-Lúc mở mắt ra, tôi nằm trên tấm phản tre trong một gian nhà tranh. Mái thủng một lỗ to bằng cái nón, nhìn lên thấy cả trời. Nằm cạnh tôi là một ông lão râu tóc bạc trắng, mắt còn mở, người đã lạnh.
+Đến khi mở mắt ra lần nữa, tôi đang nằm trên tấm phản tre trong một gian nhà tranh dột nát. Mái nhà thủng một lỗ to bằng cái nón, nằm ngửa là thấy cả trời. Bên cạnh tôi có một ông lão râu tóc bạc trắng, mắt vẫn mở, nhưng người đã lạnh từ lúc nào.
 
-Truyện xuyên không tôi đọc cũng kha khá, nên ngồi dậy được việc đầu tiên tôi làm là gọi hệ thống. Gọi lần thứ nhất không thấy gì. Tôi gọi tiếp "bảng trạng thái", rồi "túi đồ", rồi "hướng dẫn tân thủ". Đến lần thứ 5 thì ngoài sân có con gà gáy một tiếng, ngoài ra chẳng có gì.
+Lúc ấy tôi sợ đến mức ngồi bật dậy, lùi sát vào vách, tim đập thình thịch.
 
-Mất gần nửa tháng tôi mới ghép được chuyện của cái thân này, từ mấy chục bó thẻ tre ông lão để lại và từ những mảnh ký ức thỉnh thoảng trồi lên trong đầu, lúc đang múc nước, lúc đang ngủ. Ông lão là sư phụ của Quân Thất Dạ. Thầy trò sống trong Dao Quang Quán, một đạo quán trên núi Thái Hành, cả quán chỉ có hai người. Thất Dạ được ông nhặt về từ đêm Thất Tịch, 6 tuổi bắt đầu học 12 môn đạo thuật của sư môn, 15 tuổi đã thông hết tầng 1 của cả 12 môn.
+Truyện xuyên không thì tôi cũng đọc không ít, nên đợi tim đập chậm lại, việc đầu tiên tôi làm là gọi hệ thống. Gọi lần thứ nhất không thấy gì, tôi thử tiếp "bảng trạng thái", "túi đồ", rồi "hướng dẫn tân thủ"... Gọi đến lần thứ 5 thì ngoài sân có con gà gáy lên một tiếng, ngoài ra chẳng có gì xảy ra cả.
 
-Trong một bó thẻ tre, sư phụ viết về cậu: "Ngộ tính trăm năm khó gặp." Nét chữ chỗ ấy run hơn mấy chỗ khác.
+Được rồi, xem ra tôi không có hệ thống.
 
-Hệ thống thì không có, nhưng cái thân này học gì cũng vào. Tay chân nhớ hết các thế đao, miệng thuộc hết các câu chú, tôi chỉ việc tập cho cái đầu mình theo kịp.
+Mất gần nửa tháng, tôi mới ghép lại được chuyện của cái thân này. Một phần nhờ mấy chục bó thẻ tre ông lão để lại, một phần nhờ những mảnh ký ức thỉnh thoảng lại trồi lên trong đầu, có khi lúc đang múc nước, có khi giữa giấc ngủ.
 
-Có một chuyện tôi ghép mãi không ra. Ông lão và Thất Dạ chết cùng một lúc. Trên người ông không có vết thương nào đáng kể, chỉ có một vết đỏ bầm dưới chân tóc sau gáy, mấy nét chồng lên nhau, trông giống một con dấu hơn là chỗ va đập. Theo thói quen nghề cũ, tôi lấy than vẽ lại nó lên một mảnh thẻ tre rồi cất đi.
+Ông lão là sư phụ của Quân Thất Dạ. Thầy trò sống trong Dao Quang Quán, một đạo quán nhỏ trên núi Thái Hành, cả quán chỉ có đúng hai người. Thất Dạ được ông nhặt về vào một đêm Thất Tịch, năm 6 tuổi bắt đầu học 12 môn đạo thuật của sư môn, đến năm 15 tuổi đã thông tầng 1 của cả 12 môn.
 
-Tôi ở lại núi 3 tháng, chôn ông dưới gốc thông sau quán, đọc hết chỗ thẻ tre, tập lại đao, tập lại chú. Trong đống thẻ tre có mấy dòng nhắc tới một kẻ sư phụ gọi là "nghịch đồ": đại sư huynh của Thất Dạ. Hắn đã mang bí kỹ của cả 12 môn, tức là các tầng từ 2 trở lên, xuống núi từ mấy chục năm trước. Mang đi đâu, giờ nằm trong tay ai, sư phụ không ghi.
+Trong một bó thẻ tre, sư phụ viết về đứa đồ đệ này: "Ngộ tính trăm năm khó gặp." Nét chữ chỗ ấy run hơn những chỗ khác, chắc lúc viết ông vui lắm.
 
-Sư phụ còn để lại một thanh đao. Vỏ đen chạm mây chìm, hai đầu bịt bạc. Chuôi dài, đủ cho hai tay cầm, quấn sợi bạc chạm rồng. Lưỡi thẳng tắp, mài một bên, mũi vát chéo. Kiểu đao này tôi từng thấy trong tủ kính bảo tàng, tấm biển dưới ghi là hoành đao đời Đường, tức là gần 1.000 năm sau thời này. Tôi lật thanh đao xem cả buổi chiều mà không tìm được dấu thợ nào. Tay tôi thì cứ tự tìm đúng chỗ đặt ngón, cái thân này cầm nó từ năm 6 tuổi.
+Không có hệ thống thì đành chịu, nhưng ít ra cái thân này học gì cũng vào. Các thế đao thì tay chân đã nhớ sẵn, câu chú nào miệng cũng thuộc, tôi chỉ cần tập cho đầu óc mình theo kịp là được. Nghĩ vậy, tôi cũng thấy đỡ tủi thân phần nào.
 
-Hết 3 tháng, tôi xuống núi, đi bộ 9 ngày tới Hàm Dương, xin vào Trấn Yêu Ty. Nhà Tần cấm tu đạo. Người biết phép mà không có danh phận thì bộ Đề Kỵ bắt được là tống ngục, mà nghe mấy người tôi gặp dọc đường kể thì vào rồi ít ai được ra. Muốn tu cho yên thì chỉ có cách ăn lương Trấn Yêu Ty, đi trừ yêu cho triều đình.
+Có điều, có một chuyện tôi ghép mãi vẫn không ra: ông lão và Thất Dạ chết cùng một lúc.
+
+Trên người ông không có vết thương nào đáng kể, chỉ dưới chân tóc sau gáy có một vết đỏ bầm, mấy nét chồng lên nhau, trông giống dấu ấn hơn là vết va đập. Theo thói quen nghề cũ, tôi lấy than vẽ lại vết ấy lên một mảnh thẻ tre rồi cất đi.
+
+Tôi ở lại trên núi 3 tháng, chôn ông dưới gốc thông sau quán, đọc hết chỗ thẻ tre, ngày nào cũng tập lại đao, tập lại chú. Trong đống thẻ tre có mấy dòng nhắc đến một người mà sư phụ gọi là "nghịch đồ", tức đại sư huynh của Thất Dạ. Mấy chục năm trước, hắn mang bí kỹ của cả 12 môn, tức là các tầng từ 2 trở lên, bỏ xuống núi. Mang đi đâu, bây giờ nằm trong tay ai, sư phụ không ghi lại.
+
+Sư phụ còn để lại cho tôi một thanh đao. Vỏ đen chạm mây chìm, hai đầu bịt bạc, chuôi dài đủ cho hai tay cầm, quấn sợi bạc chạm rồng. Lưỡi đao thẳng tắp, mài một bên, mũi vát chéo.
+
+Lần đầu rút nó ra, tôi ngẩn cả người. Kiểu đao này tôi từng thấy trong tủ kính bảo tàng, tấm biển ghi rõ là hoành đao đời Đường, tức là gần 1.000 năm sau thời này. Tôi lật đi lật lại thanh đao suốt một buổi chiều, tìm mãi không thấy dấu thợ nào. Thế nhưng cầm lên là tay tôi tự biết đặt ngón vào đâu, vì cái thân này đã cầm nó từ năm 6 tuổi.
+
+Hết 3 tháng, tôi xuống núi, đi bộ 9 ngày tới Hàm Dương xin vào Trấn Yêu Ty.
+
+Lý do rất đơn giản: nhà Tần cấm tu đạo. Người biết phép mà không có danh phận, bị bộ Đề Kỵ bắt được là tống ngục, mà nghe mấy người tôi gặp dọc đường kể thì đã vào rồi rất ít ai được ra. Muốn yên ổn tu luyện, chỉ còn cách ăn lương Trấn Yêu Ty, đi trừ yêu cho triều đình.
 
 ***
 
