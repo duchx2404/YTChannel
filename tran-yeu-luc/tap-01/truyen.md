@@ -52,7 +52,7 @@ Trấn Yêu Ty chia 6 bộ. Bộ của tôi là Ngọa Hổ, chuyên nhận ngư
 
 Ngọa Hổ đi nhóm 3 người. Bắt được yêu, giải được vụ thì có điểm công. Đủ điểm thì được vào gian đá sau sảnh chính, nhận một bó thẻ tre ghi công pháp. Mỗi bộ chỉ được đổi tầng 1 của 2 môn. Ngọa Hổ đổi được lôi pháp của Văn gia và môn sai yêu của Hoàng Phủ gia, vì hai nhà ấy cùng nắm bộ này.
 
-Tên công pháp trên tấm bảng ở sảnh là do các nhà tự đặt, chữ nào cũng to, phải đổi về mở thẻ tre ra đọc mới biết bên trong dạy gì. Còn hai nhà nắm Ngọa Hổ ra tay thế nào thì người trong bộ kể cho nhau nghe suốt. Tháng đầu vào Ty, tôi ngồi uống rượu với một lão Ngọa Hổ già, nghe lão kể đêm Văn gia vây một con giao xà ở bến Vị Thủy, sét đánh xuống mặt sông 7 lần, sáng ra cá chết nổi trắng cả một khúc. Tới chuyện Hoàng Phủ gia thì lão hạ giọng. Lão từng thấy con hổ yêu của một tà sư đang vồ tới, người Hoàng Phủ gia chỉ nói một câu, con hổ quay đầu cắn chết chủ nó. Yêu nào đã chịu phép của Hoàng Phủ gia thì về sau theo họ ra trận, lúc đánh nhau hóa thành giáp phủ lên người họ, hoặc thành binh khí trong tay. Người ta còn đồn họ nuôi cả một dãy chuồng yêu sống, con nào không thuần được thì đem bán cho Phương Sĩ Viện.
+Tên công pháp trên tấm bảng ở sảnh là do các nhà tự đặt, chữ nào cũng to, phải đổi về mở thẻ tre ra đọc mới biết bên trong dạy gì. Còn hai nhà nắm Ngọa Hổ ra tay thế nào thì người trong bộ kể cho nhau nghe suốt. Tháng đầu vào Ty, tôi ngồi uống rượu với một lão Ngọa Hổ già, nghe lão kể đêm Văn gia vây một con giao xà ở bến Vị Thủy, sét đánh xuống mặt sông 7 lần, sáng ra cá chết nổi trắng cả một khúc. Tới chuyện Hoàng Phủ gia thì lão hạ giọng. Lão từng thấy một tà sư thả hồn con hổ hắn nuôi ra, cái bóng hổ xám ngắt chưa kịp vồ tới thì người Hoàng Phủ gia đã nói một câu, hồn hổ quay đầu cắn ngược vào chủ nó. Yêu chết dưới tay Hoàng Phủ gia thì hồn không được tan, bị thu vào một bó thẻ tre, về sau theo họ ra trận, lúc đánh nhau hóa thành giáp phủ lên người họ, hoặc thành binh khí trong tay. Người ta còn đồn họ nuôi cả một dãy chuồng yêu sống, tới kỳ thì giết lấy hồn làm tướng, xác với đan đem bán cho Phương Sĩ Viện.
 
 Tôi theo Văn gia. Trong 12 môn sư phụ dạy, môn tôi luyện nhiều nhất là Ngũ Lôi Chính Pháp. Đổi được lôi pháp Văn gia rồi thì sau này tôi có đánh ra sét, ai hỏi cũng có cái để trả lời. Lôi pháp tầng 1 Văn gia giá 30 điểm. Vào Ngọa Hổ 6 tháng, tôi có 11 điểm. Thế nên ra trận tôi chỉ được múa đao, 12 môn đạo thuật trong người đành để yên.
 
@@ -176,7 +176,7 @@ Con này đâu có săn người, nó đang tìm đường trốn.
 
 Con gấu chồm lên, hai chân trước giơ cao, yêu khí dồn cả về móng. Tư thế ấy tôi nhìn quen lắm, hồi còn cày game thì đây là lúc con trùm vận chiêu, canh đúng nhịp mà cắt là nó đứng ngây ra. Ở đây cũng vậy. Lục Đinh Lục Giáp tầng 1, gọi đúng tên loài của nó, yêu lực đứt quãng một nhịp thì nó chỉ còn là một con gấu to xác, ba người bọn tôi thừa sức trói lại.
 
-Chữ đầu tiên đã lên tới cổ họng thì tôi nhớ ra Hoàng Phủ Ngôn đang đứng ngay sau lưng mình. Cả Trấn Yêu Ty ai chẳng biết Hoàng Phủ gia nổi danh với môn sai khiến yêu. Một tên Ngọa Hổ quèn hô một tiếng mà con gấu yêu khựng lại, hắn sẽ nghĩ gì?
+Chữ đầu tiên đã lên tới cổ họng thì tôi nhớ ra Hoàng Phủ Ngôn đang đứng ngay sau lưng mình. Cả Trấn Yêu Ty ai chẳng biết gọi tên bắt yêu khựng lại là phép của Hoàng Phủ gia. Một tên Ngọa Hổ quèn hô một tiếng mà con gấu yêu khựng lại, hắn sẽ nghĩ gì?
 
 Tôi nuốt chữ ấy xuống.
 
@@ -308,7 +308,7 @@ Tôi nhìn vết đâm ấy khá lâu. Trong đầu cứ hiện ra cảnh Hoàng
 
 Nhưng vết đâm này cho biết một chuyện chắc chắn: tên lính canh không chết vì con gấu. Có lẽ hắn đã nhìn thấy kẻ dắt con gấu vào kho thóc, nên bị giết bịt miệng, rồi bị cào lên xác để cả thành đổ cho con gấu.
 
-Trong thẻ tre về Lục Đinh Lục Giáp, sư phụ có ghi: yêu đã giết người thì không độ hóa được, chỉ có thể diệt. Đêm qua tôi chần chừ, một phần vì sợ lộ, một phần vì không chắc con gấu đã dính máu người hay chưa. Giờ thì tôi chắc. Nó chưa giết ai, và đêm qua tôi đã có thể giữ nó sống.
+Trong thẻ tre về Lục Đinh Lục Giáp, sư phụ có ghi: yêu chưa dính máu người thì đừng vội giết; yêu đã giết người thì hồn mang nợ máu, chết rồi cũng không thu vào lục được, gặp là phải diệt cho tan. Đêm qua tôi chần chừ, một phần vì sợ lộ, một phần vì không chắc con gấu đã dính máu người hay chưa. Giờ thì tôi chắc. Nó chưa giết ai, và đêm qua tôi đã có thể giữ nó sống.
 
 Tề Bất Ngữ ghi xong, đứng im một lúc rồi hỏi nhỏ: "Ngươi định nộp cái này lên Lệnh Sử?"
 

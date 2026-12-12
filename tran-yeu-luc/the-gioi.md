@@ -53,7 +53,7 @@ Ngọa Hổ thường đi **nhóm 3 người**. Người ở Ngọa Hổ phải 
 | Loạn thế | **Hỗn Độn** (không mặt mũi, không phân thiện ác) | Chỉ cần thiên hạ loạn: xúi dân nổi dậy, đẩy Tần tới chỗ mất | Sử đi đúng hướng Tần mất thì chờ; chỗ Khương Ly vô tình làm lệch sử thì sẽ để ý |
 | Phục cổ | **Kim Ô cuối cùng** — con của Đế Tuấn; ngoài con Kim Ô làm mặt trời còn một con sống sót sau khi Hậu Nghệ bắn chín con, ẩn mình từ đó; lửa mặt trời | Dựng lại Yêu Đình như xưa, mục tiêu cả trời đất; coi Tứ Hung là kẻ cướp ngôi | Hoàng tộc Yêu Đình xưa, danh chính ngôn thuận nhất; nắm lễ chế, cổ pháp; có thể bắt tay đại sư huynh |
 | Ẩn tu | **Ứng Long** — rồng có cánh giúp Hoàng Đế giết Xi Vưu, sau không về trời được, ẩn ở phương Nam | Tránh chiến tranh, sống yên, hòa với người; bị coi là hèn | Chiến tướng cũ của phe người đã chán chiến tranh; đồng minh tiềm năng của Thất Dạ, nguồn linh tướng Lục Đinh |
-| Báo thù 12 nhà | **Con của Tương Liễu** — Tương Liễu là rắn chín đầu, bề tôi Cộng Công, máu độc làm đất không trồng được, bị vua Vũ giết | Căm 12 nhà hơn triều đình, muốn diệt từng nhà | Bị nhà Hoàng Phủ dùng Lục Đinh khống chế, xích hàng chục năm rút đan dần như nuôi gấu lấy mật, rồi xổng ra; cùng nhắm 12 nhà như Thất Dạ — lúc đồng minh tạm, lúc tranh mục tiêu |
+| Báo thù 12 nhà | **Con của Tương Liễu** — Tương Liễu là rắn chín đầu, bề tôi Cộng Công, máu độc làm đất không trồng được, bị vua Vũ giết | Căm 12 nhà hơn triều đình, muốn diệt từng nhà | Bị Hoàng Phủ gia bắt sống (Lục Đinh chỉ sai được hồn đã chết, nên giữ bằng xích và ấn), xích hàng chục năm rút đan dần như nuôi gấu lấy mật, rồi xổng ra; cùng nhắm 12 nhà như Thất Dạ — lúc đồng minh tạm, lúc tranh mục tiêu |
 
 Nối chuyện cũ Hồng Hoang: Kim Ô bị Hậu Nghệ bắn, Tương Liễu bị vua Vũ giết — hận phe người; Ứng Long từng đứng về phe Hoàng Đế — gần người.
 
@@ -84,7 +84,7 @@ Nối chuyện cũ Hồng Hoang: Kim Ô bị Hậu Nghệ bắn, Tương Liễu 
 - **Ngũ đại tiên:** Hồ (hồ ly), Hoàng (chồn vàng), Bạch (nhím), Liễu (rắn), Hôi (chuột) — chỉ nhánh tu hành của mỗi nhà theo Ẩn tu.
 - Nở rộ vì sau đốt sách, chôn nho dân không còn đạo sĩ, thầy pháp: làng có bệnh, có tà thì tìm đệ mã. Ẩn tu nhờ vậy có mạng lưới rộng trong dân nhưng không có vũ lực.
 - Xung đột: Đề Kỵ coi đệ mã là tu đạo trái phép, có yêu nhập người → săn bắt; Thao Thiết và 12 nhà muốn bắt tiên lấy đan lớn; Thất Dạ là người duy nhất trong Ty có lý do che chở.
-- Đối lập Lục Đinh Lục Giáp: Lục Đinh — Thất Dạ làm chủ, yêu làm tướng; Xuất Mã — tiên làm chủ, người làm ngựa. Ý tập: Ngũ Lôi tầng 4 (đánh bật yêu nhập người) dùng nhầm lên đệ mã — tưởng cứu người hóa ra phá giao ước.
+- Đối lập Lục Đinh Lục Giáp: Lục Đinh — Thất Dạ làm chủ, hồn yêu đã chết làm tướng; Xuất Mã — tiên làm chủ, người làm ngựa. Ý tập: Ngũ Lôi tầng 4 (đánh bật yêu nhập người) dùng nhầm lên đệ mã — tưởng cứu người hóa ra phá giao ước.
 - Tên "Xuất Mã Tiên" có từ đời Thanh (Đông Bắc); trong truyện coi như Ẩn tu đã có lối này từ lâu; Thất Dạ (người hiện đại) nhận ra và gọi bằng tên này.
 
 | Tầng | Là gì | Trong truyện |
@@ -100,7 +100,7 @@ Mỗi bộ bị hai nhà thao túng, nên trong bộ chia hai phe.
 
 | Bộ | Việc | Hai nhà | Vì sao chia phe |
 |---|---|---|---|
-| **Ngọa Hổ** | Người ngoài được chiêu mộ (đạo sĩ, phương sĩ, du hiệp) đi trừ yêu ngoài thực địa; trong Ty bị coi là dân đen dùng xong thì bỏ. Thất Dạ ở đây | Nhà Ngũ Lôi, nhà Lục Đinh | Yêu bắt được thì giết hay giữ: nhà Ngũ Lôi diệt cho xong để lập công; nhà Lục Đinh giữ yêu sống để sai khiến hoặc bán |
+| **Ngọa Hổ** | Người ngoài được chiêu mộ (đạo sĩ, phương sĩ, du hiệp) đi trừ yêu ngoài thực địa; trong Ty bị coi là dân đen dùng xong thì bỏ. Thất Dạ ở đây | Nhà Ngũ Lôi, nhà Lục Đinh | Yêu bắt được thì giết hay giữ: nhà Ngũ Lôi diệt cho xong để lập công; nhà Lục Đinh (Hoàng Phủ gia) nuôi yêu sống, tới kỳ giết lấy hồn làm linh tướng, xác và đan bán |
 | **Lệnh Sử** | Giữ hồ sơ, phân án; án bị ém thì ém ở đây | Nhà Huyền Đô, nhà Hoa Tư | Thật và giả: nhà Huyền Đô nhìn thấu, vọng khí, nắm sự thật; nhà Hoa Tư thác mộng dựng chuyện giả cho quan trên tin; tranh quyền định án nào được trình lên |
 | **Ngục Thừa** | Ngục giam yêu bắt sống | Nhà Tụ Lý, nhà Thiên Cẩu | Tranh yêu đan: nhà Tụ Lý giữ yêu sống nộp vào cung; nhà Thiên Cẩu lén nuốt yêu cho mình mạnh lên. Yêu ma lẻn vào Ty qua kẽ hở giữa hai nhà này, đội lốt cai ngục |
 | **Phương Sĩ Viện** | Luyện thuốc trường sinh dâng vào cung | Nhà Chúc Do, nhà Linh Bảo | Hai con đường trường sinh: nhà Linh Bảo luyện yêu đan trong lò; nhà Chúc Do dùng Di bệnh chuyển bệnh tật, tuổi già của Thủy Hoàng sang người khác |
