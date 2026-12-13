@@ -16,7 +16,7 @@ Chẳng lẽ là vì tôi?
 
 ***
 
-Chuyện phải kể từ cái khóa đồng trên cổ chân con gấu.
+Chuyện phải kể từ cái khóa đồng trên cổ chân con hùng.
 
 Sau vụ hồ sơ bị Lệnh Sử ém, Văn Chấn cho nhóm tôi nghỉ 2 ngày, nói là thưởng. Hải Kỳ nghe xong thì cười khẩy, bảo thưởng gì mà không có lấy một điểm công. Tôi thì chẳng định nghỉ. Trên mặt cái khóa đồng có khắc tên người đúc là thợ Khế, năm thứ 20. Lệnh Sử muốn đóng hồ sơ thì cứ đóng, tôi vẫn muốn biết ai đã đặt đúc cái khóa ấy.
 
@@ -292,9 +292,9 @@ A Đào cầm bánh mà không dám ăn, mắt cứ liếc cây thương trên v
 
 "Ăn đi," Hải Kỳ nói. "Cây thương này không đâm người."
 
-Con bé cắn thử một miếng, rồi ăn ngấu nghiến. Hải Kỳ ngồi xổm xem con bé ăn, không nói thêm gì. Lúc ấy tôi mới để ý cô đã tháo lớp băng trên vai từ lúc nào, vết cào bên dưới đã khô, chỉ còn 5 vệt da non hồng hồng.
+Con bé cắn thử một miếng, rồi ăn nhùng nghiến. Hải Kỳ ngồi xổm xem con bé ăn, không nói thêm gì. Lúc ấy tôi mới để ý cô đã tháo lớp băng trên vai từ lúc nào, vết cào bên dưới đã khô, chỉ còn 5 vệt da non hồng hồng.
 
-Tôi hơi ngạc nhiên. Từ đêm đánh gấu tới giờ mới có 4 ngày.
+Tôi hơi ngạc nhiên. Từ đêm đánh hùng tới giờ mới có 4 ngày.
 
 Bọn tôi ở lại đến chiều. Hải Kỳ gánh nước, Tề Bất Ngữ giúp lão Khế quét lại cái sân bị giẫm nát. Tôi ngồi với A Đào, nghe con bé kể về "bà nội". Con bé gọi bà tiên như vậy. Mấy năm nay bà chữa bỏng cho cả xóm, chưa lấy của ai đồng nào, chỉ dặn người ta đặt một bát nước sạch dưới gốc hòe là được.
 
@@ -318,11 +318,11 @@ Lò số 7 chính là cái lò đã nổ, lấy đi con mắt trái của lão.
 
 "Ba tháng trước." Lão đặt bát nước xuống. "Lần ấy không đặt khóa thường. Một cái khóa to bằng cái thớt, xích mắt to bằng cổ tay người lớn. Lão đúc 40 năm chưa từng đúc cái khóa nào to như thế."
 
-Tôi nghĩ tới con gấu đứng thẳng cao ngang mái kho. Sợi xích trên cổ chân nó mỗi mắt mới to bằng ngón tay cái, vậy mà nó còn giật đứt được. Cái khóa to bằng cái thớt kia rốt cuộc là để khóa thứ gì?
+Tôi nghĩ tới con hùng đứng thẳng cao ngang mái kho. Sợi xích trên cổ chân nó mỗi mắt mới to bằng ngón tay cái, vậy mà nó còn giật đứt được. Cái khóa to bằng cái thớt kia rốt cuộc là để khóa thứ gì?
 
-Tôi ghi hết vào mảnh thẻ tre trong tay áo. Ngục Thừa là bộ do Chung Ly gia và Hạ Hầu gia cùng nắm. Chung Ly gia giữ môn Tụ Lý Càn Khôn, mà cái dấu ấn trên gáy con gấu chính là ấn Tụ Lý. Nghĩ đến đây, tôi bất giác nhìn xuống ống tay áo trái của mình.
+Tôi ghi hết vào mảnh thẻ tre trong tay áo. Ngục Thừa là bộ do Chung Ly gia và Hạ Hầu gia cùng nắm. Chung Ly gia giữ môn Tụ Lý Càn Khôn, mà cái dấu ấn trên gáy con hùng chính là ấn Tụ Lý. Nghĩ đến đây, tôi bất giác nhìn xuống ống tay áo trái của mình.
 
-Có điều lệnh bài thì làm giả được. Tôi ghi thêm một dòng: chưa đủ để nói vụ gấu là việc của Ngục Thừa.
+Có điều lệnh bài thì làm giả được. Tôi ghi thêm một dòng: chưa đủ để nói vụ hùng là việc của Ngục Thừa.
 
 Lão Khế kể xong thì đi ra sau nhà. A Đào ngồi bên bếp, vai bỗng nhô lên, giọng bà già lại vang lên, lần này không cần trống.
 
@@ -342,7 +342,7 @@ Tôi chưa biết đáp thế nào thì bà đã hất cằm ra phía sân, ch�
 
 Vai A Đào xệ xuống, con bé dụi mắt, ngơ ngác nhìn tôi như không biết vừa rồi có chuyện gì.
 
-Đêm ấy về đến phòng, tôi ngồi trước ngọn đèn rất lâu. Hải Kỳ ăn trọn một vuốt gấu mà mặt không nhăn, mới 4 ngày vai đã lên da non. Bách Lý Tung thì lúc hỏi tên tôi, mắt lại cứ dán vào cổ tay áo dính máu. Rồi còn câu chú của sư môn từ miệng người Bách Lý gia, tôi nghĩ mãi vẫn không thông.
+Đêm ấy về đến phòng, tôi ngồi trước ngọn đèn rất lâu. Hải Kỳ ăn trọn một vuốt hùng mà mặt không nhăn, mới 4 ngày vai đã lên da non. Bách Lý Tung thì lúc hỏi tên tôi, mắt lại cứ dán vào cổ tay áo dính máu. Rồi còn câu chú của sư môn từ miệng người Bách Lý gia, tôi nghĩ mãi vẫn không thông.
 
 Gần canh ba tôi mới tắt đèn.
 

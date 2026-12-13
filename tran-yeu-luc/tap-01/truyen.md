@@ -2,7 +2,7 @@
 
 Năm Thủy Hoàng thứ 35, cuối thu, đã sang canh hai. Trống giới nghiêm thành Hàm Dương đánh từ lâu, vậy mà bãi đất trước kho thóc chợ Tây vẫn sáng rực ánh đuốc.
 
-Lính tuần đứng vây thành một vòng tròn, giáo chĩa cả vào giữa, nơi có một con gấu đen nằm ngửa. Nó đã chết được nửa canh giờ, nhưng chẳng ai dám hạ giáo xuống. Cũng phải thôi, lúc còn sống con gấu này đứng thẳng lên cao ngang mái kho, ai mà biết nó đã chết hẳn hay chưa.
+Lính tuần đứng vây thành một vòng tròn, giáo chĩa cả vào giữa, nơi có một con hùng đen nằm ngửa. Nó đã chết được nửa canh giờ, nhưng chẳng ai dám hạ giáo xuống. Cũng phải thôi, lúc còn sống con hùng này đứng thẳng lên cao ngang mái kho, ai mà biết nó đã chết hẳn hay chưa.
 
 Còn tôi thì đang ngồi xổm cạnh bụng nó, một tay giơ đuốc, một tay vạch lớp lông đen ra xem.
 
@@ -10,19 +10,19 @@ Vừa vạch ra, tôi đã sững người.
 
 Dưới lớp lông là chi chít đường khâu. Có đường đã lên sẹo trắng, có đường chỉ gai còn thò ra hai đầu, rõ ràng mới khâu chưa lâu. Tôi đếm đi đếm lại hai lần, tổng cộng 17 đường, mà đường nào cũng nằm ở cùng một chỗ, ngay dưới xương sườn cuối bên phải.
 
-Thật ra cảnh này tôi không lạ. Hồi còn làm hình sự, có lần đội tôi đi cùng kiểm lâm đột kích một trại nuôi gấu lấy mật. Gấu ở đó bị nhốt trong lồng sắt vừa khít người, bụng cắm ống, nhiều năm không được đứng thẳng. Đến lúc chúng tôi mở cửa lồng, con gấu cũng không chịu bò ra, cứ nằm im trong đó nhìn chúng tôi. Cái nhìn ấy tôi nhớ mãi đến giờ.
+Thật ra cảnh này tôi không lạ. Hồi còn làm hình sự, có lần đội tôi đi cùng kiểm lâm đột kích một trại nuôi hùng lấy mật. Hùng ở đó bị nhốt trong lồng sắt vừa khít người, bụng cắm ống, nhiều năm không được đứng thẳng. Đến lúc chúng tôi mở cửa lồng, con hùng cũng không chịu bò ra, cứ nằm im trong đó nhìn chúng tôi. Cái nhìn ấy tôi nhớ mãi đến giờ.
 
-Con gấu dưới chân tôi đêm nay tất nhiên khỏe hơn nhiều, nó còn húc sập được nửa bức tường kho cơ mà. Thế nhưng 17 đường khâu ở cùng một chỗ chỉ có thể nói lên một chuyện: có người nuôi nó, và cứ đến kỳ lại mổ bụng nó ra lấy đi thứ nằm dưới chỗ xương sườn ấy.
+Con hùng dưới chân tôi đêm nay tất nhiên khỏe hơn nhiều, nó còn húc sập được nửa bức tường kho cơ mà. Thế nhưng 17 đường khâu ở cùng một chỗ chỉ có thể nói lên một chuyện: có người nuôi nó, và cứ đến kỳ lại mổ bụng nó ra lấy đi thứ nằm dưới chỗ xương sườn ấy.
 
 Thứ ấy là gì, kẻ nuôi nó là ai, tôi chưa đoán ra.
 
-Tôi còn đang nghĩ thì Tề Bất Ngữ ngồi xuống bên cạnh. Hắn ghé mắt nhìn cái bụng gấu một cái rồi vội quay đi, lấy tay áo bịt mũi.
+Tôi còn đang nghĩ thì Tề Bất Ngữ ngồi xuống bên cạnh. Hắn ghé mắt nhìn cái bụng hùng một cái rồi vội quay đi, lấy tay áo bịt mũi.
 
 "Ngươi xem gì mà lâu thế?"
 
 "Nó bị mổ 17 lần."
 
-Tề Bất Ngữ quay lại nhìn tôi, rồi lại nhìn cái bụng gấu, mãi không nói được câu nào.
+Tề Bất Ngữ quay lại nhìn tôi, rồi lại nhìn cái bụng hùng, mãi không nói được câu nào.
 
 Nhìn 17 đường khâu ấy, tôi bất giác nhớ lại ba ngày trước, lúc mình còn ngồi gặm bánh mạch ở sảnh bộ Ngọa Hổ, chẳng hề biết sắp dính vào chuyện gì.
 
@@ -132,9 +132,9 @@ Hồi còn làm hình sự, gặp người không liên quan mà tự xin theo v
 
 ***
 
-Ba ngày sau đó, bọn tôi lùng khắp thành. Dấu chân con gấu đi từ kho thóc xuống bãi lau ven Vị Thủy, lội qua một đoạn nước nông, rồi lẩn vào xóm thợ nhuộm phía nam. Ở đó nó lật đổ hai vạc thuốc nhuộm, để lại một vệt chân màu chàm dài hơn 100 bước, rồi mất hút trong một con ngõ.
+Ba ngày sau đó, bọn tôi lùng khắp thành. Dấu chân con hùng đi từ kho thóc xuống bãi lau ven Vị Thủy, lội qua một đoạn nước nông, rồi lẩn vào xóm thợ nhuộm phía nam. Ở đó nó lật đổ hai vạc thuốc nhuộm, để lại một vệt chân màu chàm dài hơn 100 bước, rồi mất hút trong một con ngõ.
 
-Tôi đứng ở đầu ngõ ấy khá lâu. Từ kho thóc tới đây, con gấu đi gần như một đường thẳng về phía nam. Nó đi ngang hai xóm đông người lúc trời gần sáng, người dậy sớm không ít, vậy mà ngoài kho thóc và hai vạc thuốc nhuộm, nó không đụng tới ai.
+Tôi đứng ở đầu ngõ ấy khá lâu. Từ kho thóc tới đây, con hùng đi gần như một đường thẳng về phía nam. Nó đi ngang hai xóm đông người lúc trời gần sáng, người dậy sớm không ít, vậy mà ngoài kho thóc và hai vạc thuốc nhuộm, nó không đụng tới ai.
 
 Tề Bất Ngữ đi tới cạnh tôi, nhìn theo.
 
@@ -148,31 +148,31 @@ Tôi chưa trả lời được. Hải Kỳ đứng sau gõ cán thương xuốn
 
 Ba ngày ấy Hoàng Phủ Ngôn không đi lùng cùng bọn tôi. Hắn bảo đi gọi thêm người nhà tới giúp, sáng đi tối về hỏi tin, lần nào cũng mang theo một gói bánh ngọt cho Hải Kỳ, lần nào cô cũng đẩy lại.
 
-Tối ngày thứ ba thì có tin báo: con gấu quay lại chợ Tây.
+Tối ngày thứ ba thì có tin báo: con hùng quay lại chợ Tây.
 
 ***
 
-Con gấu húc sập nửa bức tường đất nện còn lại của kho thóc lúc trống canh hai vừa dứt.
+Con hùng húc sập nửa bức tường đất nện còn lại của kho thóc lúc trống canh hai vừa dứt.
 
 Rầm!
 
 Thóc vãi với bụi đất bay mù cả một góc phố, mấy ngọn đuốc cắm trên vách chao đi chao lại. Tôi túm cổ áo một tên lính canh đang ngồi bệt dưới chân tường, lôi hắn lùi ra sau xe. Hắn đánh rơi cả cây qua, miệng chỉ lặp mỗi một chữ "hùng, hùng", cứ như bọn tôi kéo nhau ra đây nửa đêm để xem bói.
 
-Thứ vừa chui ra khỏi đống tường đổ đúng là gấu. Có điều đứng thẳng lên thì nó cao ngang mái kho, mỗi bàn chân trước to bằng cái mẹt, trước ngực có một vệt lông trắng hình trăng khuyết. Mắt nó đỏ ngầu. Dưới cổ chân sau kéo lê một khúc xích sắt, đầu xích đứt, mỗi bước lại quất xuống mặt đường đất nện kêu loảng xoảng.
+Thứ vừa chui ra khỏi đống tường đổ đúng là hùng. Có điều đứng thẳng lên thì nó cao ngang mái kho, mỗi bàn chân trước to bằng cái mẹt, trước ngực có một vệt lông trắng hình trăng khuyết. Mắt nó đỏ ngầu. Dưới cổ chân sau kéo lê một khúc xích sắt, đầu xích đứt, mỗi bước lại quất xuống mặt đường đất nện kêu loảng xoảng.
 
 "Thủ cấp!"
 
-Trương Hải Kỳ hô đúng hai chữ ấy rồi phóng lên trước. Cô cầm thương ngang hông, chạy thấp người, mũi thương nhắm thẳng vào hõm nách con gấu, chỗ da mỏng nhất. Phải công nhận, con nhà tướng ra tay chẳng thừa động tác nào.
+Trương Hải Kỳ hô đúng hai chữ ấy rồi phóng lên trước. Cô cầm thương ngang hông, chạy thấp người, mũi thương nhắm thẳng vào hõm nách con hùng, chỗ da mỏng nhất. Phải công nhận, con nhà tướng ra tay chẳng thừa động tác nào.
 
 Sau lưng tôi, xe ngựa rít lên một tiếng rồi quặt ngang. Tề Bất Ngữ một tay giữ cương, một tay đã đặt tên lên dây. Hắn ngắm, miệng lẩm bẩm:
 
 "Quân tử vô sở tranh, tất dã xạ hồ…"
 
-Dây cung bật một tiếng phựt. Mũi tên đồng ba cạnh cắm phập vào bắp chân sau con gấu, ngập tới nửa thân tên. Con gấu gầm lên, khuỵu một bên. Tề Bất Ngữ vội đưa tay bịt miệng, mắt láo liên nhìn quanh xem có ai nghe thấy mình vừa trích Luận Ngữ không. Câu ấy nghĩa là người quân tử không tranh với ai, nếu có tranh thì là tranh bắn cung. Một nho sinh sống sót qua vụ chôn nho mà vẫn chưa bỏ được cái tật này, tôi cũng chịu.
+Dây cung bật một tiếng phựt. Mũi tên đồng ba cạnh cắm phập vào bắp chân sau con hùng, ngập tới nửa thân tên. Con hùng gầm lên, khuỵu một bên. Tề Bất Ngữ vội đưa tay bịt miệng, mắt láo liên nhìn quanh xem có ai nghe thấy mình vừa trích Luận Ngữ không. Câu ấy nghĩa là người quân tử không tranh với ai, nếu có tranh thì là tranh bắn cung. Một nho sinh sống sót qua vụ chôn nho mà vẫn chưa bỏ được cái tật này, tôi cũng chịu.
 
-Đúng lúc ấy con gấu vung tay.
+Đúng lúc ấy con hùng vung tay.
 
-Hải Kỳ không kịp tránh, mà nhìn mặt thì cô cũng chẳng thiết. Năm vuốt gấu quét qua vai trái cô, xé toạc giáp da, máu bắn lên tận má. Tôi đứng cách mấy bước còn nghe rõ tiếng da rách.
+Hải Kỳ không kịp tránh, mà nhìn mặt thì cô cũng chẳng thiết. Năm vuốt hùng quét qua vai trái cô, xé toạc giáp da, máu bắn lên tận má. Tôi đứng cách mấy bước còn nghe rõ tiếng da rách.
 
 Bình thường ăn một vuốt như thế thì người lớn cũng phải lăn ra đất. Hải Kỳ chỉ lảo đảo nửa bước, chân sau đạp xuống, lao lên lần nữa, mũi thương còn nhanh hơn lần trước.
 
@@ -182,7 +182,7 @@ Con nhà võ tướng, từ nhỏ chắc ăn đòn quen rồi. Lúc ấy tôi ch
 
 Còn tôi thì rút hoành đao, vào trận đúng kiểu một tên Ngọa Hổ 6 tháng chưa đổi nổi môn công pháp nào: chém, lùi, chém, lùi. Võ thường. Thân xác này luyện đao 10 năm, chừng ấy cũng đủ giữ mạng. Nhưng mắt tôi không để vào thanh đao.
 
-Tôi đang nhìn con gấu.
+Tôi đang nhìn con hùng.
 
 Lại là cái cửa sổ tầng hai.
 
@@ -190,19 +190,19 @@ Hải Kỳ đâm mấy lần đều bị nó gạt văng. Tôi chém tới thì 
 
 Con này đâu có săn người, nó đang tìm đường trốn.
 
-Con gấu chồm lên, hai chân trước giơ cao, yêu khí dồn cả về móng. Tư thế ấy tôi nhìn quen lắm, hồi còn cày game thì đây là lúc con trùm vận chiêu, canh đúng nhịp mà cắt là nó đứng ngây ra. Ở đây cũng vậy. Lục Đinh Lục Giáp tầng 1, gọi đúng tên loài của nó, yêu lực đứt quãng một nhịp thì nó chỉ còn là một con gấu to xác, ba người bọn tôi thừa sức trói lại.
+Con hùng chồm lên, hai chân trước giơ cao, yêu khí dồn cả về móng. Tư thế ấy tôi nhìn quen lắm, hồi còn cày game thì đây là lúc con trùm vận chiêu, canh đúng nhịp mà cắt là nó đứng ngây ra. Ở đây cũng vậy. Lục Đinh Lục Giáp tầng 1, gọi đúng tên loài của nó, yêu lực đứt quãng một nhịp thì nó chỉ còn là một con hùng to xác, ba người bọn tôi thừa sức trói lại.
 
-Chữ đầu tiên đã lên tới cổ họng thì tôi nhớ ra Hoàng Phủ Ngôn đang đứng ngay sau lưng mình. Cả Trấn Yêu Ty ai chẳng biết gọi tên bắt yêu khựng lại là phép của Hoàng Phủ gia. Một tên Ngọa Hổ quèn hô một tiếng mà con gấu yêu khựng lại, hắn sẽ nghĩ gì?
+Chữ đầu tiên đã lên tới cổ họng thì tôi nhớ ra Hoàng Phủ Ngôn đang đứng ngay sau lưng mình. Cả Trấn Yêu Ty ai chẳng biết gọi tên bắt yêu khựng lại là phép của Hoàng Phủ gia. Một tên Ngọa Hổ quèn hô một tiếng mà con hùng yêu khựng lại, hắn sẽ nghĩ gì?
 
 Tôi nuốt chữ ấy xuống.
 
-Một vạt áo trắng lướt qua bên vai tôi. Hoàng Phủ Ngôn bước lên, nhẹ như người đi dạo, trên môi vẫn còn nụ cười từ lúc ở Ty. Kiếm của hắn đâm vào đúng chỗ con gấu vừa để hở, ngay dưới vệt lông trắng hình trăng khuyết, rồi rút ra rất gọn.
+Một vạt áo trắng lướt qua bên vai tôi. Hoàng Phủ Ngôn bước lên, nhẹ như người đi dạo, trên môi vẫn còn nụ cười từ lúc ở Ty. Kiếm của hắn đâm vào đúng chỗ con hùng vừa để hở, ngay dưới vệt lông trắng hình trăng khuyết, rồi rút ra rất gọn.
 
-Con gấu đứng sững. Nó cúi xuống nhìn ngực mình, rồi ngẩng lên, quay đầu về phía cổng nam.
+Con hùng đứng sững. Nó cúi xuống nhìn ngực mình, rồi ngẩng lên, quay đầu về phía cổng nam.
 
 Rồi nó đổ xuống, nặng đến mức mặt đường dưới chân tôi rung lên một cái.
 
-"Ôi chao." Hoàng Phủ Ngôn lau kiếm lên lông gấu, quay lại nhìn chúng tôi, vẻ mặt như vừa lỡ tay làm vỡ cái chén. "Nó sắp vồ Trương cô nương, tại hạ sốt ruột quá. Bắt sống không thành rồi."
+"Ôi chao." Hoàng Phủ Ngôn lau kiếm lên lông hùng, quay lại nhìn chúng tôi, vẻ mặt như vừa lỡ tay làm vỡ cái chén. "Nó sắp vồ Trương cô nương, tại hạ sốt ruột quá. Bắt sống không thành rồi."
 
 Hải Kỳ đứng thở hồng hộc, máu trên vai chảy xuống tận cổ tay. Cô nhìn cái xác, rồi quay sang hắn.
 
@@ -212,13 +212,13 @@ Hải Kỳ đứng thở hồng hộc, máu trên vai chảy xuống tận cổ 
 
 Tề Bất Ngữ trên xe hạ cung xuống, không nói gì.
 
-Tôi tra đao vào vỏ. Hải Kỳ còn đang tiếc cái thủ cấp, còn cái làm tôi bực lại là chuyện khác: lúc nãy con gấu sắp vồ ai thì tôi chịu, chỉ biết ngay trước khi chết, nó đang cúi xuống cào sợi xích lần thứ 4.
+Tôi tra đao vào vỏ. Hải Kỳ còn đang tiếc cái thủ cấp, còn cái làm tôi bực lại là chuyện khác: lúc nãy con hùng sắp vồ ai thì tôi chịu, chỉ biết ngay trước khi chết, nó đang cúi xuống cào sợi xích lần thứ 4.
 
 ***
 
-Văn Chấn tới sau đó chừng một tuần trà. Hắn đi một vòng quanh cái xác, gật gù, sai người chạy về Ty báo gấu yêu đã trừ. Hoàng Phủ Ngôn chắp tay chào mọi người, bảo phải về bẩm với người nhà, đi trước.
+Văn Chấn tới sau đó chừng một tuần trà. Hắn đi một vòng quanh cái xác, gật gù, sai người chạy về Ty báo hùng yêu đã trừ. Hoàng Phủ Ngôn chắp tay chào mọi người, bảo phải về bẩm với người nhà, đi trước.
 
-Tôi xin Văn Chấn cho ở lại khám xác trước khi người của Ty tới khiêng. Hắn phẩy tay, chắc tưởng tôi muốn nhặt mấy cái móng gấu về làm bùa.
+Tôi xin Văn Chấn cho ở lại khám xác trước khi người của Ty tới khiêng. Hắn phẩy tay, chắc tưởng tôi muốn nhặt mấy cái móng hùng về làm bùa.
 
 Thế là có cảnh tôi kể lúc đầu: tôi ngồi đếm 17 đường khâu, Tề Bất Ngữ hỏi tôi xem gì mà lâu thế.
 
@@ -234,7 +234,7 @@ Tôi chép theo câu ấy, chỗ người báo án thì ghi tên Văn Chấn. Bi
 
 Hùng đực, dài từ mõm tới đuôi 1 trượng 2 thước. Dưới vệt lông trắng trước ngực có một vết đâm sâu, gọn, xuyên vào tim, là vết kiếm của Hoàng Phủ Ngôn. Bắp chân sau bên trái có một mũi tên đồng của Tề Bất Ngữ. Trên bụng có 17 đường rạch đã khâu lại, dài nhất 5 tấc, ngắn nhất 3 tấc, đường nào cũng rạch ở cùng một chỗ dưới xương sườn cuối bên phải. Người cầm dao biết rất rõ thứ mình cần nằm ở đâu.
 
-Hải Kỳ băng vai xong, lại ngồi xuống phía bên kia xác gấu. Cô không hỏi tôi đang làm gì, chỉ cúi xuống nhìn cổ chân con gấu. Chỗ ấy trụi lông, một vòng da chai cứng hằn sâu vào thịt. Khúc xích còn mắc trên đó bằng sắt, mỗi mắt to bằng ngón tay cái, chỗ đứt còn sáng, đứt mới.
+Hải Kỳ băng vai xong, lại ngồi xuống phía bên kia xác hùng. Cô không hỏi tôi đang làm gì, chỉ cúi xuống nhìn cổ chân con hùng. Chỗ ấy trụi lông, một vòng da chai cứng hằn sâu vào thịt. Khúc xích còn mắc trên đó bằng sắt, mỗi mắt to bằng ngón tay cái, chỗ đứt còn sáng, đứt mới.
 
 "Xích trói tù," cô nói.
 
@@ -250,7 +250,7 @@ Tề Bất Ngữ im một lúc rồi bảo nhà Tần có lệ "vật lặc côn
 
 Vậy là cái khóa có tên người đúc. Muốn biết ai đặt đúc nó thì phải tìm ra lão thợ tên Khế.
 
-Trong Ty có một thứ được dâng thẳng vào cung làm thuốc trường sinh, người ta gọi là yêu đan. Tôi chưa từng thấy yêu đan, chỉ nghe nói nó nằm trong bụng yêu, dưới xương sườn phải. Đúng chỗ con gấu bị rạch 17 lần.
+Trong Ty có một thứ được dâng thẳng vào cung làm thuốc trường sinh, người ta gọi là yêu đan. Tôi chưa từng thấy yêu đan, chỉ nghe nói nó nằm trong bụng yêu, dưới xương sườn phải. Đúng chỗ con hùng bị rạch 17 lần.
 
 ***
 
@@ -266,9 +266,9 @@ Văn Chấn đang đứng nói chuyện với lính tuần, quay lại nhìn cô
 
 Khương Ly không đáp. Cô đi thẳng tới chỗ bức tường đổ, đặt bàn đồng xuống đất, xoay mặt tròn mấy nấc rồi ngồi xổm xuống nhìn.
 
-Cái thân này học Kỳ Môn Độn Giáp tầng 1, nên tôi biết cái bàn đồng ấy dùng để làm gì. Thành Hàm Dương có một cái cục trùm lên, do bộ Trấn Thủ bày, phân biệt người với yêu qua khí tức. Yêu mang yêu khí qua cổng nào là cục báo ngay. Con gấu này vào thành mà không ai hay, nên Trấn Thủ phải cử người tới tra.
+Cái thân này học Kỳ Môn Độn Giáp tầng 1, nên tôi biết cái bàn đồng ấy dùng để làm gì. Thành Hàm Dương có một cái cục trùm lên, do bộ Trấn Thủ bày, phân biệt người với yêu qua khí tức. Yêu mang yêu khí qua cổng nào là cục báo ngay. Con hùng này vào thành mà không ai hay, nên Trấn Thủ phải cử người tới tra.
 
-Khương Ly xem cục chừng một tuần trà. Cô xoay mặt tròn, đếm vạch, môi mấp máy, rồi đứng dậy đi một vòng quanh xác gấu, đi một vòng quanh bức tường đổ, quay lại xoay thêm mấy nấc.
+Khương Ly xem cục chừng một tuần trà. Cô xoay mặt tròn, đếm vạch, môi mấp máy, rồi đứng dậy đi một vòng quanh xác hùng, đi một vòng quanh bức tường đổ, quay lại xoay thêm mấy nấc.
 
 "Cục không bị phá, cửa nào cũng kín, cung nào cũng đúng chỗ," cô nói, giọng đều đều. "Yêu to cỡ này qua cổng nào cục cũng phải báo. Cục không báo, tức là lúc qua cổng nó không mang yêu khí. Có kẻ đã che khí tức của nó rồi đưa nó vào."
 
@@ -298,17 +298,17 @@ Ba người cùng đi, ắt có một người là thầy mình. Tôi 31 tuổi,
 
 Sáng hôm sau, tôi xin vào nhà xác của Ty.
 
-Nhà xác là một gian nhà đất ở góc sau Trấn Yêu Ty, tường dày, cửa quay về hướng bắc, quanh năm lạnh. Xác người, xác yêu dính vào án của Ty đều để ở đây chờ khám, chờ người nhà tới nhận. Xác con gấu đêm qua đã được khiêng về, nằm trên tấm phản dài kê sát tường trong cùng.
+Nhà xác là một gian nhà đất ở góc sau Trấn Yêu Ty, tường dày, cửa quay về hướng bắc, quanh năm lạnh. Xác người, xác yêu dính vào án của Ty đều để ở đây chờ khám, chờ người nhà tới nhận. Xác con hùng đêm qua đã được khiêng về, nằm trên tấm phản dài kê sát tường trong cùng.
 
 Nhưng sáng ấy tôi tới để xem cái xác khác. Tên lính canh chết 3 đêm trước vẫn còn nằm đây, người nhà hắn ở quê chưa kịp lên nhận.
 
 Hải Kỳ không chịu vào, đứng ngoài cửa bảo mùi trong ấy làm cô buồn nôn. Tôi đoán là cô vẫn giận chuyện mất thủ cấp, chưa muốn nhìn mặt ai. Tề Bất Ngữ thì vào, đứng cách ba bước, tay áo che mũi, tay kia cầm bó thẻ tre cho tôi.
 
-Tên lính canh chừng 40 tuổi, người gầy, tay chai. Ngực hắn bị cào ba đường từ vai trái xuống bụng, sâu tới xương. Ai nhìn qua cũng bảo là gấu cào. Văn Chấn đã nói thế.
+Tên lính canh chừng 40 tuổi, người gầy, tay chai. Ngực hắn bị cào ba đường từ vai trái xuống bụng, sâu tới xương. Ai nhìn qua cũng bảo là hùng cào. Văn Chấn đã nói thế.
 
 Tôi cúi sát xuống. Ba đường cào cách đều nhau, sâu đều nhau.
 
-Đêm qua con gấu quét một vuốt qua vai Hải Kỳ, để lại năm đường, đường sâu đường nông, mép rách lởm chởm, vì móng gấu dài ngắn khác nhau, lúc quét lực lại dồn vào mấy móng giữa. Ngực tên lính canh chỉ có ba đường, đều như kẻ bằng thước.
+Đêm qua con hùng quét một vuốt qua vai Hải Kỳ, để lại năm đường, đường sâu đường nông, mép rách lởm chởm, vì móng hùng dài ngắn khác nhau, lúc quét lực lại dồn vào mấy móng giữa. Ngực tên lính canh chỉ có ba đường, đều như kẻ bằng thước.
 
 Rồi tôi xem mép vết. Người còn sống mà bị thương thì máu chảy ra, thịt ở mép vết co lại, quanh vết bầm lên. Người chết rồi tim không đập, máu không chảy, mép vết cứ thế phẳng lì. Ba đường cào trên ngực tên lính canh phẳng lì.
 
@@ -320,11 +320,11 @@ Tề Bất Ngữ chưa ghi ngay. "Sau khi đã chết?"
 
 Tôi lật người tên lính canh sang một bên, tìm khắp lưng không thấy gì, tìm tới hông thì thấy. Một vết đâm nhỏ ngay dưới xương sườn cuối bên trái, rộng chưa tới nửa đốt ngón tay. Mép vết co lại, quanh vết bầm tím, máu khô thành một vệt đen trên vạt áo trong. Vết này có lúc hắn còn sống. Một nhát đâm chếch lên, xuyên vào tim, gọn đến mức người đứng cạnh chưa chắc đã biết hắn vừa bị đâm.
 
-Tôi nhìn vết đâm ấy khá lâu. Trong đầu cứ hiện ra cảnh Hoàng Phủ Ngôn rút kiếm khỏi ngực con gấu đêm qua, cũng gọn như thế. Tôi gạt đi. Một vết đâm gọn chưa phải chứng cứ, ghi vào mảnh thẻ tre trong tay áo là đủ.
+Tôi nhìn vết đâm ấy khá lâu. Trong đầu cứ hiện ra cảnh Hoàng Phủ Ngôn rút kiếm khỏi ngực con hùng đêm qua, cũng gọn như thế. Tôi gạt đi. Một vết đâm gọn chưa phải chứng cứ, ghi vào mảnh thẻ tre trong tay áo là đủ.
 
-Nhưng vết đâm này cho biết một chuyện chắc chắn: tên lính canh không chết vì con gấu. Có lẽ hắn đã nhìn thấy kẻ dắt con gấu vào kho thóc, nên bị giết bịt miệng, rồi bị cào lên xác để cả thành đổ cho con gấu.
+Nhưng vết đâm này cho biết một chuyện chắc chắn: tên lính canh không chết vì con hùng. Có lẽ hắn đã nhìn thấy kẻ dắt con hùng vào kho thóc, nên bị giết bịt miệng, rồi bị cào lên xác để cả thành đổ cho con hùng.
 
-Trong thẻ tre về Lục Đinh Lục Giáp, sư phụ có ghi: yêu chưa dính máu người thì đừng vội giết; yêu đã giết người thì hồn mang nợ máu, chết rồi cũng không thu vào lục được, gặp là phải diệt cho tan. Đêm qua tôi chần chừ, một phần vì sợ lộ, một phần vì không chắc con gấu đã dính máu người hay chưa. Giờ thì tôi chắc. Nó chưa giết ai, và đêm qua tôi đã có thể giữ nó sống.
+Trong thẻ tre về Lục Đinh Lục Giáp, sư phụ có ghi: yêu chưa dính máu người thì đừng vội giết; yêu đã giết người thì hồn mang nợ máu, chết rồi cũng không thu vào lục được, gặp là phải diệt cho tan. Đêm qua tôi chần chừ, một phần vì sợ lộ, một phần vì không chắc con hùng đã dính máu người hay chưa. Giờ thì tôi chắc. Nó chưa giết ai, và đêm qua tôi đã có thể giữ nó sống.
 
 Tề Bất Ngữ ghi xong, đứng im một lúc rồi hỏi nhỏ: "Ngươi định nộp cái này lên Lệnh Sử?"
 
@@ -334,9 +334,9 @@ Hắn mở miệng định nói gì đó, rồi lại thôi, lấy tay áo lau �
 
 ***
 
-Hồ sơ của tôi gồm hai bó thẻ tre. Một bó khám xác con gấu, có 17 đường khâu, sợi xích quân dụng, cái khóa đồng năm thứ 20. Một bó khám xác tên lính canh, có ba vết cào sau khi chết và một vết đâm dưới sườn. Cuối mỗi bó, tôi ký tên, Tề Bất Ngữ ký làm chứng, Hải Kỳ cũng ký, nét chữ to và nghiêng.
+Hồ sơ của tôi gồm hai bó thẻ tre. Một bó khám xác con hùng, có 17 đường khâu, sợi xích quân dụng, cái khóa đồng năm thứ 20. Một bó khám xác tên lính canh, có ba vết cào sau khi chết và một vết đâm dưới sườn. Cuối mỗi bó, tôi ký tên, Tề Bất Ngữ ký làm chứng, Hải Kỳ cũng ký, nét chữ to và nghiêng.
 
-Văn Chấn đọc lướt, nhíu mày ở đoạn vết đâm, rồi cho nộp lên. Chiến tích trừ gấu yêu thì hắn đã cho báo lên từ đêm trước, tên hắn đứng đầu.
+Văn Chấn đọc lướt, nhíu mày ở đoạn vết đâm, rồi cho nộp lên. Chiến tích trừ hùng yêu thì hắn đã cho báo lên từ đêm trước, tên hắn đứng đầu.
 
 Hồ sơ nào của Ngọa Hổ cũng phải qua bộ Lệnh Sử. Lệnh Sử giữ sổ sách cả Ty, phân án cho bộ nào, ghi công cho ai, đóng dấu kết án. Án đã lên Lệnh Sử mà không xuống được nữa thì người trong Ty gọi là bị ém.
 
@@ -364,20 +364,20 @@ Tôi vẫn 11 điểm, lôi pháp Văn gia vẫn 30. Hồi chơi game, đánh xo
 
 Đêm đó tôi quay lại nhà xác một mình.
 
-Lính gác nhà xác nhận của tôi một xâu tiền, rồi bảo sáng mai người của Phương Sĩ Viện sẽ tới khiêng xác con gấu đi. Gấu yêu tu vài chục năm, xương, móng, mật đều là thứ Phương Sĩ Viện dùng được. Khiêng đi rồi thì không ai còn được nhìn thấy nó nữa, nên tôi muốn nhìn nó lần cuối.
+Lính gác nhà xác nhận của tôi một xâu tiền, rồi bảo sáng mai người của Phương Sĩ Viện sẽ tới khiêng xác con hùng đi. Hùng yêu tu vài chục năm, xương, móng, mật đều là thứ Phương Sĩ Viện dùng được. Khiêng đi rồi thì không ai còn được nhìn thấy nó nữa, nên tôi muốn nhìn nó lần cuối.
 
-Trong nhà xác chỉ có một ngọn đèn dầu soi được một góc. Con gấu nằm nghiêng trên tấm phản, lông đã xẹp, người nhỏ đi trông thấy. Yêu chết thì yêu khí tan dần, tan hết thì chỉ còn là xác thú. Đêm qua sờ vào người nó còn thấy hơi ấm của yêu khí, giờ chỉ thấy lạnh.
+Trong nhà xác chỉ có một ngọn đèn dầu soi được một góc. Con hùng nằm nghiêng trên tấm phản, lông đã xẹp, người nhỏ đi trông thấy. Yêu chết thì yêu khí tan dần, tan hết thì chỉ còn là xác thú. Đêm qua sờ vào người nó còn thấy hơi ấm của yêu khí, giờ chỉ thấy lạnh.
 
 Tôi vuốt lông ở gáy nó, định khép hai con mắt vẫn còn mở hé. Ngón tay chạm vào một chỗ da sần lên.
 
 Tôi đưa đèn lại gần, vạch lớp lông dày ở gáy ra. Dưới chân lông là một dấu ấn màu đỏ sẫm, to bằng đồng tiền, mấy nét xoắn vào nhau. Đêm qua yêu khí còn trùm khắp người nó, dấu ấn bị che đi, không ai thấy. Giờ yêu khí tan hết, nó mới hiện ra.
 
-Một dấu ấn khóa yêu lực. Chính nó đã ém khí tức của con gấu xuống, để con gấu qua cổng nam mà cục của Trấn Thủ không nhận ra. Khương Ly đoán đúng.
+Một dấu ấn khóa yêu lực. Chính nó đã ém khí tức của con hùng xuống, để con hùng qua cổng nam mà cục của Trấn Thủ không nhận ra. Khương Ly đoán đúng.
 
-Những nét gốc của dấu ấn này tôi biết, thân xác này học từ năm 8 tuổi. Đó là ấn của Tụ Lý Càn Khôn, một trong 12 môn của sư môn. Ấn tầng 1 tôi kết được trong ba hơi thở. Dấu ấn trên gáy con gấu nhiều hơn ấn của tôi bốn nét, nét nọ móc vào nét kia, khép lại thành một vòng kín. Đó là tầng cao hơn, thứ chỉ kẻ đang giữ bí kỹ đại sư huynh mang đi mới kết được.
+Những nét gốc của dấu ấn này tôi biết, thân xác này học từ năm 8 tuổi. Đó là ấn của Tụ Lý Càn Khôn, một trong 12 môn của sư môn. Ấn tầng 1 tôi kết được trong ba hơi thở. Dấu ấn trên gáy con hùng nhiều hơn ấn của tôi bốn nét, nét nọ móc vào nét kia, khép lại thành một vòng kín. Đó là tầng cao hơn, thứ chỉ kẻ đang giữ bí kỹ đại sư huynh mang đi mới kết được.
 
-Tôi rút trong tay áo ra mảnh thẻ tre vẽ bằng than từ ngày còn ở núi, đặt cạnh gáy con gấu. Từng nét đều khớp.
+Tôi rút trong tay áo ra mảnh thẻ tre vẽ bằng than từ ngày còn ở núi, đặt cạnh gáy con hùng. Từng nét đều khớp.
 
 Tôi đứng trong nhà xác rất lâu, ngọn đèn trên tay cháy lụi dần.
 
-Ba ngày trước tôi nghĩ mình đi bắt một con gấu. Giờ tôi biết, nó dẫn tôi tới kẻ đã giết tôi.
+Ba ngày trước tôi nghĩ mình đi bắt một con hùng. Giờ tôi biết, nó dẫn tôi tới kẻ đã giết tôi.
