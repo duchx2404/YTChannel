@@ -36,7 +36,7 @@ Tôi họ Quân, tên Thất Dạ, năm nay 16 tuổi, ăn lương ở bộ Ng�
 
 Lúc ấy tôi sợ đến mức ngồi bật dậy, lùi sát vào vách, tim đập thình thịch.
 
-Truyện xuyên không thì tôi cũng đọc không ít, nên đợi tim đập chậm lại, việc đầu tiên tôi làm là gọi hệ thống. Gọi lần thứ nhất không thấy gì, tôi thử tiếp "bảng trạng thái", "túi đồ", rồi "hướng dẫn tân thủ"... Gọi đến lần thứ 5 thì ngoài sân có con gà gáy lên một tiếng, ngoài ra chẳng có gì xảy ra cả.
+Truyện xuyên không thì tôi cũng đọc không ít, nên khi bình tĩnh lại, việc đầu tiên tôi làm là gọi hệ thống. Gọi lần thứ nhất không thấy gì, tôi thử tiếp "bảng trạng thái", "túi đồ", rồi "hướng dẫn tân thủ"... Gọi đến lần thứ 5 thì ngoài sân có con gà gáy lên một tiếng, ngoài ra chẳng có gì xảy ra cả.
 
 Được rồi, xem ra tôi không có hệ thống.
 
