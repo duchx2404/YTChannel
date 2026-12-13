@@ -109,8 +109,10 @@ Mỗi bộ bị hai nhà thao túng, nên trong bộ chia hai phe.
 | 5 | **Bách hộ** | Mỗi bộ vài sở Bách hộ, mỗi sở chừng 100 người | "X Bách hộ" |
 | 6 | **Tổng kỳ** | Chỉ huy chừng 10 nhóm (~30 người) — Văn Chấn (Ngọa Hổ), Bách Lý Tung (Đề Kỵ) | "Văn Tổng kỳ" |
 | 7 | **Tiểu kỳ** | Trưởng một nhóm 3 người | "X Tiểu kỳ" |
-| 8 | **Hiệu úy** | Đã học được tầng 1 một môn (đổi bằng điểm công) | gọi tên |
-| 9 | **Lực sĩ** | Chưa học được tầng 1 — Thất Dạ, Tề Bất Ngữ, Hải Kỳ hiện đều là Lực sĩ (trên giấy tờ) | gọi tên |
+| 8 | **Hiệu úy** (bên võ) / **Chủ bạ** (bên văn) | Đã học được tầng 1 một môn (đổi bằng điểm công) | gọi tên |
+| 9 | **Lực sĩ** (bên võ) / **Thư lại** (bên văn) | Chưa học được tầng 1 — Thất Dạ, Tề Bất Ngữ, Hải Kỳ hiện đều là Lực sĩ (trên giấy tờ) | gọi tên |
+
+Bên văn là hai bộ Lệnh Sử và Phương Sĩ Viện (user chốt tên Thư lại, Chủ bạ 2026-12-13); bốn bộ còn lại là bên võ.
 
 - **Chỉ nhận lệnh bài, không nhận người:** Trấn Yêu Ty nghe theo lệnh bài, ai cầm lệnh bài hợp lệ thì người dưới phải theo, không xét người cầm là ai. (Gắn với chuyện lệnh bài Ngục Thừa đặt khóa ở tập 2: lệnh bài thật hay giả là cả một manh mối.)
 - **Người mạnh thì lên được Chỉ huy sứ:** lên chức theo thực lực và điểm công, không theo xuất thân; trực thuộc Hoàng đế quản lý.
