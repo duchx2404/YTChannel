@@ -1,6 +1,6 @@
 # Trấn Yêu Lục, tập 1: Hắc Hùng chi họa
 
-Năm Thủy Hoàng thứ 35, cuối thu, đã sang canh hai. Trống giới nghiêm thành Hàm Dương đánh từ lâu, vậy mà bãi đất trước kho thóc chợ Tây vẫn sáng rực ánh đuốc.
+Năm Thủy Hoàng thứ 35, cuối thu, đã sang canh hai. Trống giới nghiêm thành Hàm Dương đánh từ lâu, vậy mà bãi đất trước kho thóc ở khu chợ phía tây vẫn sáng rực ánh đuốc.
 
 Lính tuần đứng vây thành một vòng tròn, giáo chĩa cả vào giữa, nơi có một con gấu đen nằm ngửa. Nó đã chết được nửa canh giờ, nhưng chẳng ai dám hạ giáo xuống. Cũng phải thôi, lúc còn sống con gấu này đứng thẳng lên cao ngang mái kho, ai mà biết nó đã chết hẳn hay chưa.
 
@@ -102,7 +102,7 @@ Gần trưa, bách tướng Văn Chấn gọi bọn tôi lên.
 
 Văn Chấn là người Văn gia, chừng 35 tuổi, vai rộng, râu quai nón cắt ngắn. Trên đai lưng hắn lúc nào cũng treo một cái lệnh bài gỗ cháy sém một góc, nghe nói làm từ cây bị sét đánh. Hắn không phải người xấu, chỉ ham công. Nhóm nào dưới quyền hắn lập được công thì trên sổ sách tên hắn đứng đầu, và hắn chưa bao giờ thấy chuyện đó có gì lạ.
 
-"Đêm qua kho thóc chợ Tây bị phá," Văn Chấn nói, ném một thẻ tre xuống bàn. "Một con hùng tinh, đứng lên cao gần bằng mái kho. Tường đất húc sập một mảng, thóc vãi đầy đường. Lính canh chết một người, ngực bị cào nát."
+"Đêm qua kho thóc ở khu chợ phía tây bị phá," Văn Chấn nói, ném một thẻ tre xuống bàn. "Một con hùng tinh, đứng lên cao gần bằng mái kho. Tường đất húc sập một mảng, thóc vãi đầy đường. Lính canh chết một người, ngực bị cào nát."
 
 Hải Kỳ đứng thẳng người lên.
 
@@ -116,7 +116,7 @@ Văn Chấn chưa kịp đáp thì cửa sau lưng bọn tôi mở ra.
 
 Người bước vào mặc áo trắng, thắt đai ngọc, chừng 20 tuổi, mặt trắng, môi lúc nào cũng như sắp cười. Tôi biết hắn. Hoàng Phủ Ngôn, con thứ một chi bên Hoàng Phủ gia.
 
-"Văn bách tướng." Hoàng Phủ Ngôn chắp tay. "Nghe nói chợ Tây có hùng tinh, tại hạ xin theo các vị một chuyến."
+"Văn bách tướng." Hoàng Phủ Ngôn chắp tay. "Nghe nói khu chợ phía tây có hùng tinh, tại hạ xin theo các vị một chuyến."
 
 "Việc nhỏ, không dám phiền Hoàng Phủ công tử," Văn Chấn nói.
 
@@ -148,7 +148,7 @@ Tôi chưa trả lời được. Hải Kỳ đứng sau gõ cán thương xuốn
 
 Ba ngày ấy Hoàng Phủ Ngôn không đi lùng cùng bọn tôi. Hắn bảo đi gọi thêm người nhà tới giúp, sáng đi tối về hỏi tin, lần nào cũng mang theo một gói bánh ngọt cho Hải Kỳ, lần nào cô cũng đẩy lại.
 
-Tối ngày thứ ba thì có tin báo: con gấu quay lại chợ Tây.
+Tối ngày thứ ba thì có tin báo: con gấu quay lại khu chợ phía tây.
 
 ***
 
@@ -342,7 +342,7 @@ Hồ sơ nào của Ngọa Hổ cũng phải qua bộ Lệnh Sử. Lệnh Sử g
 
 Sáng hôm sau, hồ sơ quay về. Hai bó thẻ tre của tôi bị buộc chung bằng một sợi dây đỏ, bên ngoài cài thêm một thẻ mới, chữ của Lệnh Sử, dấu đỏ đóng đè lên:
 
-"Hùng tinh hoang từ núi xổng xuống, phá kho thóc chợ Tây, giết lính canh. Bách tướng Ngọa Hổ Văn Chấn dẫn người vây bắt, đã trừ."
+"Hùng tinh hoang từ núi xổng xuống, phá kho thóc ở khu chợ phía tây, giết lính canh. Bách tướng Ngọa Hổ Văn Chấn dẫn người vây bắt, đã trừ."
 
 Dưới cùng ghi điểm công. Văn Chấn 8 điểm. Nhóm tôi 0 điểm. Còn 17 đường khâu, sợi xích quân dụng, cái khóa đồng, vết đâm dưới sườn, không một chữ nào được nhắc tới.
 

@@ -360,7 +360,7 @@ Tôi quỳ xuống, gạt tro trên người lão. Mặt và cổ lão không c�
 
 Dưới xương sườn cuối bên trái có một vết đâm nhỏ, rộng chưa tới nửa đốt ngón tay. Mép vết co lại, máu khô thành một vệt đen trên vạt áo trong. Một nhát đâm chếch lên, gọn đến mức người ngồi ngay cạnh cũng chưa chắc đã biết.
 
-Tay tôi run lên. Vết đâm này tôi đã thấy một lần rồi, trên người tên lính canh kho thóc chợ Tây.
+Tay tôi run lên. Vết đâm này tôi đã thấy một lần rồi, trên người tên lính canh kho thóc ở khu chợ phía tây.
 
 Tôi còn đang quỳ ở đó thì Tề Bất Ngữ chạy vào ngõ, áo xốc xếch, thở không ra hơi. Nhìn thấy cái lò với A Đào, hắn khựng lại, một lúc sau mới nói được.
 
