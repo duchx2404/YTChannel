@@ -244,7 +244,7 @@ Câu ông lão niệm hôm ấy, Bách Lý Tung vừa niệm lại, đến chỗ
 
 Tôi đứng chết lặng. Bí kỹ đại sư huynh mang khỏi Dao Quang Quán, ít nhất là một phần của nó, đang nằm trong tay Bách Lý gia.
 
-Chữ vàng hiện lên trên da Bách Lý Tung, chạy từ cổ tay lên tận cổ, nét nào cũng giống chữ khắc trên đỉnh đồng. Rồi ánh vàng tỏa khỏi người hắn, lan trên mặt đất thành một vòng sáng, mỗi lúc một rộng ra.
+Chữ vàng hiện lên trên da Bách Lý Tung, chạy từ cổ tay lên tận cổ, giống chữ khắc trên đỉnh đồng. Rồi ánh vàng tỏa khỏi người hắn, lan trên mặt đất thành một vòng sáng, mỗi lúc một rộng ra.
 
 Đúng lúc ấy, đống củi dựng ở chân vách nhà bên cạnh đổ ào xuống. Một con chuột lông xám to bằng con mèo lao vọt ra, lông dựng ngược, mắt đỏ lòm. Nó chạy mấy vòng trong ánh vàng rồi lủi thẳng vào cống. Đám đông hét ầm lên, mấy người đàn bà vội kéo con lùi sát vào vách.
 
