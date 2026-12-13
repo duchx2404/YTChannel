@@ -181,21 +181,23 @@ Hình ảnh: Thất Dạ cầm lệnh bài gỗ sét đánh, kết lôi quyết.
 
 ---
 
-## Súc Địa Thành Thốn — Vũ bộ, co mạch đất (đã duyệt 2026-12-13)
+## Tung Địa Kim Quang — Vũ bộ, hóa thân thành kim quang (đã duyệt 2026-12-13, thay môn Súc Địa Thành Thốn)
 
-Gốc: Thần Tiên Truyện (Cát Hồng) — Phí Trường Phòng học Hồ Công, có thuật "súc địa mạch": ngàn dặm hiện ngay trước mắt, buông ra thì giãn lại như cũ. **Vũ bộ** (bước theo vua Vũ, về sau gọi "bộ cương đạp đẩu") có thật thời Tần: thẻ tre Tần Thụy Hổ Địa (Nhật Thư) chép phép bước Vũ bộ trước khi xuất hành. Dân gian có giáp mã phù buộc chân để thần hành (Đới Tông, Thủy Hử); thuật xuyên tường (Lao Sơn Đạo Sĩ, Liêu Trai).
+Gốc: Phong Thần Diễn Nghĩa có phép Tung Địa Kim Quang — người hóa một đạo kim quang chạy sát mặt đất, ngày đi mấy nghìn dặm. Thần Tiên Truyện (Cát Hồng): Phí Trường Phòng học Hồ Công thuật "súc địa mạch" (tên tầng 1). **Vũ bộ** (bước theo vua Vũ, về sau gọi "bộ cương đạp đẩu") có thật thời Tần: thẻ tre Tần Thụy Hổ Địa (Nhật Thư) chép phép bước Vũ bộ trước khi xuất hành — dùng làm động tác khởi phép. Thuật xuyên tường (Lao Sơn Đạo Sĩ, Liêu Trai).
+
+Khác Kim Quang Chú: Kim Quang Chú là chữ vàng trên da rồi ánh vàng phủ thân để hộ thân; Tung Địa Kim Quang là cả người hóa thành một vệt sáng dẹt lướt sát đất. Ánh sáng chỉ lóe lúc khởi và lúc dừng, đi giữa chừng thì mờ (ban ngày gần như không thấy, ban đêm như vệt đom đóm) — nên Thượng Quan gia vẫn dùng để truy đuổi, ám sát trong bóng tối.
 
 | Tầng | Ý | Chiêu | Hiệu quả |
 |---|---|---|---|
-| 1 | Thần hành | **Đạp Tuyết Vô Ngân** | Bước Vũ bộ rồi chạy nhanh như gió, chân không để dấu; trong trận áp sát và rút ra rất nhanh |
-| 2 | Súc địa | **Lưu Tinh Truy Nguyệt** | Co đất dưới chân, một bước vượt mười trượng, vụt sang chỗ khác trong trận |
-| 3 | Xuyên tường | **Kim Thiền Thoát Xác** | Bước xuyên qua tường, qua vật cản |
-| 4 | Thiên lý | **Thiên Lý Mục Tiền** | Co mạch đất như Phí Trường Phòng: một hơi đi nghìn dặm, chỉ đến được nơi từng đặt chân |
-| 5 | Di địa | **Súc Địa Thành Thốn** | Co kéo cả khoảnh đất: dời khoảnh đất cùng người trên đó đi chỗ khác, hoặc kéo kẻ địch từ xa đến ngay trước mặt. Chiêu mang chính tên môn |
+| 1 | Thần hành | **Súc Địa Thành Thốn** | Bước Vũ bộ, kim quang bọc chân, chạy nhanh như gió, chân không để dấu; trong trận áp sát và rút ra rất nhanh |
+| 2 | Hóa quang | **Điện Quang Hỏa Thạch** | Thân hóa vệt kim quang lướt sát đất, vụt sang chỗ khác trong vòng vài chục trượng; đúng lúc đang hóa quang thì đao kiếm chém xuyên qua không trúng |
+| 3 | Xuyên vật | **Kim Thiền Thoát Xác** | Hóa quang len qua tường, qua kẽ đá; chỗ vừa đứng để lại một bóng người sáng mờ đánh lừa địch trong một nhịp thở |
+| 4 | Thiên lý | **Khoa Phụ Trục Nhật** | Hóa kim quang chạy dọc mạch đất, một ngày nghìn dặm; chỉ đi trên đất liền, gặp sông lớn, biển thì dừng |
+| 5 | Mang người | **Tung Địa Kim Quang** | Cuốn người khác vào kim quang: mang đồng đội đi nghìn dặm, hoặc lôi kẻ địch theo vệt sáng rồi quăng tới chỗ khác. Chiêu mang chính tên môn |
 
-Pháp lực: đi càng xa càng tốn; tầng 5 tốn theo cỡ khoảnh đất và số người trên đó; hết pháp lực thì chỉ còn đi bằng chân thường.
-Giới hạn: mọi tầng phải bước Vũ bộ — chân bị trói, không có đất để bước (treo trên không, chìm dưới nước) thì không dùng được. Đất bị trận pháp, bùa trấn giữ thì không co được (Trấn Yêu Ty, 12 nhà có thể trấn đất quanh nơi quan trọng). Tầng 4 phải tự đi tới một nơi lần đầu.
-Ăn khớp: tầng 5 kéo địch đến trước mặt dùng cùng Kỳ Môn để đặt địch vào cung bất lợi.
+Pháp lực: đi càng xa càng tốn; tầng 5 tốn thêm theo số người mang theo; hết pháp lực thì chỉ còn đi bằng chân thường.
+Giới hạn: chân phải chạm đất, bước Vũ bộ mới khởi được — bị treo, bị trói chân, đang ở dưới nước thì không dùng được. Đất bị bùa trấn, trận khóa (Trấn Yêu Ty, phủ đệ 12 nhà) thì kim quang không chạy qua được.
+Ăn khớp: tầng 5 quăng địch dùng cùng Kỳ Môn để đặt địch vào cung bất lợi.
 
 ---
 

@@ -128,7 +128,7 @@ Tên chợ nơi có kho thóc bị phá ở tập 1: **Vị Thị** (khu chợ l
 | **Ngục Thừa** | Ngục giam yêu bắt sống | Nhà Tụ Lý, nhà Thiên Cẩu | Tranh yêu đan: nhà Tụ Lý giữ yêu sống nộp vào cung; nhà Thiên Cẩu lén nuốt yêu cho mình mạnh lên. Yêu ma lẻn vào Ty qua kẽ hở giữa hai nhà này, đội lốt cai ngục |
 | **Phương Sĩ Viện** | Luyện thuốc trường sinh dâng vào cung | Nhà Chúc Do, nhà Linh Bảo | Hai con đường trường sinh: nhà Linh Bảo luyện yêu đan trong lò; nhà Chúc Do dùng Di bệnh chuyển bệnh tật, tuổi già của Thủy Hoàng sang người khác |
 | **Trấn Thủ** | Bày bùa, bày trận giữ Hàm Dương và cung cấm, gần Thủy Hoàng nhất. Nữ chính ở đây | Nhà Đan Thư, nhà Kỳ Môn | Tranh quyền giữ cung cấm: bùa trấn từng cửa hay đại trận trùm cả thành; bên nào sơ hở thì bên kia đổ tội |
-| **Đề Kỵ** | Truy nã, bắt người tu đạo trái phép; giám sát chính người trong Ty | Nhà Kim Quang, nhà Súc Địa | Bắt công khai hay giết ngầm: nhà Kim Quang ra mặt vạch mặt yêu giữa công đường; nhà Súc Địa truy đuổi, ám sát trong bóng tối |
+| **Đề Kỵ** | Truy nã, bắt người tu đạo trái phép; giám sát chính người trong Ty | Nhà Kim Quang, nhà Tung Địa | Bắt công khai hay giết ngầm: nhà Kim Quang ra mặt vạch mặt yêu giữa công đường; nhà Súc Địa truy đuổi, ám sát trong bóng tối |
 
 **Mười hai nhà — họ (đã duyệt 2026-12-13):** họ thế gia, có từ trước thời Tần, tránh họ danh gia có thật thời Tần (Mông, Vương, Lý, Triệu, Phùng, Chương, Lã).
 
@@ -145,7 +145,7 @@ Tên chợ nơi có kho thóc bị phá ở tập 1: **Vị Thị** (khu chợ l
 | Trấn Thủ | **họ Tư Mã** | Đan Thư Phù Triện |
 | Trấn Thủ | **họ Khương** (Khương Tử Nha, tương truyền truyền lại Kỳ Môn) — nhà của nữ chính | Kỳ Môn Độn Giáp |
 | Đề Kỵ | **họ Bách Lý** (Bách Lý Hề, hiền tướng nước Tần) | Kim Quang Chú |
-| Đề Kỵ | **họ Thượng Quan** (Thượng Quan đại phu nước Sở, kẻ gièm pha Khuất Nguyên) | Súc Địa Thành Thốn |
+| Đề Kỵ | **họ Thượng Quan** (Thượng Quan đại phu nước Sở, kẻ gièm pha Khuất Nguyên) | Tung Địa Kim Quang |
 
 **Đổi công pháp bằng chiến tích (user chốt 2026-12-13):** triều đình công khai **tầng 1** của mười hai môn trong Trấn Yêu Ty, nhưng mỗi bộ chỉ được đổi tầng 1 của **hai môn thuộc bộ mình**, và phải đổi bằng chiến tích. Ví dụ Ngọa Hổ đổi được tầng 1 Ngũ Lôi và Lục Đinh; mười môn kia không đổi được vì không thuộc bộ đó. Tầng 2–5 vẫn nằm trong tay 12 nhà.
 
