@@ -280,7 +280,7 @@ Rồi cô đi tới chỗ cánh cửa kho còn đứng được, cúi xuống xe
 
 Tôi khựng tay. Hồi ở đội, quên mang thước ra hiện trường thì tôi cũng đo vết đúng như thế, ngón cái làm mốc, ngón trỏ làm thước, đếm đốt tay. Mấy anh em trong đội ai cũng làm thế.
 
-Rồi tôi tự cười mình. Người học Kỳ Môn phải đo phương vị, tính tấc tính bước, quen tay đo đạc cũng là thường. Làm hình sự lâu năm, nhìn ai tôi cũng thấy giống đồng nghiệp.
+Rồi tôi tự cười mình. Người học Kỳ Môn phải đo phương vị, tính tấc tính bước, quen tay đo đạc cũng là bình thường. Làm hình sự lâu năm, nhìn ai tôi cũng thấy giống đồng nghiệp.
 
 Khương Ly đo xong, đi ngang chỗ tôi ngồi, liếc xuống bó thẻ tre trên đùi tôi rồi dừng lại. Cô cúi xuống rút bó thẻ tre khỏi tay tôi, rút con dao nhỏ bên hông ra. Thời này viết lên thẻ tre, sai chữ nào thì lấy dao cạo đi viết lại. Cô cạo một chữ ở dòng thứ ba, cầm luôn cây bút của tôi viết lại, đưa trả bó thẻ tre, rồi đi thẳng ra chỗ hai người Trấn Thủ đang đứng chờ. Từ đó tới lúc đi khuất, cô không nói thêm câu nào với tôi.
 
