@@ -68,7 +68,7 @@ Trấn Yêu Ty chia 6 bộ. Bộ của tôi là Ngọa Hổ, chuyên nhận ngư
 
 Ngọa Hổ đi nhóm 3 người. Bắt được yêu, giải được vụ thì có điểm công. Đủ điểm thì được vào gian đá sau sảnh chính, nhận một bó thẻ tre ghi công pháp. Mỗi bộ chỉ được đổi tầng 1 của 2 môn. Ngọa Hổ đổi được lôi pháp của Văn gia và môn sai yêu của Hoàng Phủ gia, vì hai nhà ấy cùng nắm bộ này.
 
-Tên công pháp trên tấm bảng ở sảnh là do các nhà tự đặt, viết to tướng, phải đổi về mở thẻ tre ra đọc mới biết bên trong dạy gì. Còn hai nhà nắm Ngọa Hổ ra tay thế nào thì người trong bộ kể cho nhau nghe suốt. Tháng đầu vào Ty, tôi ngồi uống rượu với một lão Ngọa Hổ già, nghe lão kể đêm Văn gia vây một con giao xà ở bến Vị Thủy, sét đánh xuống mặt sông 7 lần, sáng ra cá chết nổi trắng cả một khúc. Tới chuyện Hoàng Phủ gia thì lão hạ giọng. Lão từng thấy một tà sư thả hồn con hổ hắn nuôi ra, cái bóng hổ xám ngắt chưa kịp vồ tới thì người Hoàng Phủ gia đã nói một câu, hồn hổ quay đầu cắn ngược vào chủ nó. Yêu chết dưới tay Hoàng Phủ gia thì hồn không được tan, bị thu vào một bó thẻ tre, về sau theo họ ra trận, lúc đánh nhau hóa thành giáp phủ lên người họ, hoặc thành binh khí trong tay. Người ta còn đồn họ nuôi cả một dãy chuồng yêu sống, tới kỳ thì giết lấy hồn làm tướng, xác với đan đem bán cho Phương Sĩ Viện.
+Tên công pháp trên tấm bảng ở sảnh là do các nhà tự đặt, phải đổi về mở thẻ tre ra đọc mới biết bên trong dạy gì. Còn hai nhà nắm Ngọa Hổ ra tay thế nào thì người trong bộ kể cho nhau nghe suốt. Tháng đầu vào Ty, tôi ngồi uống rượu với một lão Ngọa Hổ già, nghe lão kể đêm Văn gia vây một con giao xà ở bến Vị Thủy, sét đánh xuống mặt sông 7 lần, sáng ra cá chết nổi trắng cả một khúc. Tới chuyện Hoàng Phủ gia thì lão hạ giọng. Lão từng thấy một tà sư thả hồn con hổ hắn nuôi ra, cái bóng hổ xám ngắt chưa kịp vồ tới thì người Hoàng Phủ gia đã nói một câu, hồn hổ quay đầu cắn ngược vào chủ nó. Yêu chết dưới tay Hoàng Phủ gia thì hồn không được tan, bị thu vào một bó thẻ tre, về sau theo họ ra trận, lúc đánh nhau hóa thành giáp phủ lên người họ, hoặc thành binh khí trong tay. Người ta còn đồn họ nuôi cả một dãy chuồng yêu sống, tới kỳ thì giết lấy hồn làm tướng, xác với đan đem bán cho Phương Sĩ Viện.
 
 Tôi theo Văn gia. Trong 12 môn sư phụ dạy, môn tôi luyện nhiều nhất là Ngũ Lôi Chính Pháp. Đổi được lôi pháp Văn gia rồi thì sau này tôi có đánh ra sét, ai hỏi cũng có cái để trả lời. Lôi pháp tầng 1 Văn gia giá 30 điểm. Vào Ngọa Hổ 6 tháng, tôi có 11 điểm. Thế nên ra trận tôi chỉ được múa đao, 12 môn đạo thuật trong người đành để yên.
 
@@ -114,7 +114,7 @@ Hải Kỳ đứng thẳng người lên.
 
 Văn Chấn chưa kịp đáp thì cửa sau lưng bọn tôi mở ra.
 
-Người bước vào mặc áo trắng, thắt đai ngọc, chừng 20 tuổi, mặt trắng, khóe môi hơi nhếch lên dù chẳng có gì đáng cười. Tôi biết hắn. Hoàng Phủ Ngôn, con thứ một chi bên Hoàng Phủ gia.
+Người bước vào mặc áo trắng, thắt đai ngọc, chừng 20 tuổi, mặt trắng, môi hay cười. Tôi biết hắn. Hoàng Phủ Ngôn, con thứ một chi bên Hoàng Phủ gia.
 
 "Văn Tổng kỳ." Hoàng Phủ Ngôn chắp tay. "Nghe nói Vị Thị có hùng tinh, tại hạ xin theo các vị một chuyến."
 
@@ -146,7 +146,7 @@ Tề Bất Ngữ đi tới cạnh tôi, nhìn theo.
 
 Tôi chưa trả lời được. Hải Kỳ đứng sau gõ cán thương xuống đất: "Nó muốn đi đâu thì kệ nó, tìm ra nó là được."
 
-Ba ngày ấy Hoàng Phủ Ngôn không đi lùng cùng bọn tôi. Hắn bảo đi gọi thêm người nhà tới giúp, sáng đi tối về hỏi tin, có hôm còn mang theo một gói bánh ngọt cho Hải Kỳ. Cô đẩy gói bánh lại, mặt lạnh tanh.
+Ba ngày ấy Hoàng Phủ Ngôn không đi lùng cùng bọn tôi. Hắn bảo đi gọi thêm người nhà tới giúp, sáng đi tối về hỏi tin, có hôm còn mang bánh ngọt cho Hải Kỳ, nhưng cô không nhận.
 
 Tối ngày thứ ba thì có tin báo: con gấu quay lại Vị Thị.
 
@@ -280,7 +280,7 @@ Rồi cô đi tới chỗ cánh cửa kho còn đứng được, cúi xuống xe
 
 Tôi khựng tay. Hồi ở đội, quên mang thước ra hiện trường thì tôi cũng đo vết đúng như thế, ngón cái làm mốc, ngón trỏ làm thước, đếm đốt tay. Mấy anh em trong đội ai cũng làm thế.
 
-Rồi tôi tự cười mình. Người học Kỳ Môn ngày nào cũng đo phương vị, tính tấc tính bước, quen tay đo đạc là chuyện thường. Làm hình sự lâu năm, nhìn ai tôi cũng thấy giống đồng nghiệp.
+Rồi tôi tự cười mình. Người học Kỳ Môn phải đo phương vị, tính tấc tính bước, quen tay đo đạc cũng là thường. Làm hình sự lâu năm, nhìn ai tôi cũng thấy giống đồng nghiệp.
 
 Khương Ly đo xong, đi ngang chỗ tôi ngồi, liếc xuống bó thẻ tre trên đùi tôi rồi dừng lại. Cô cúi xuống rút bó thẻ tre khỏi tay tôi, rút con dao nhỏ bên hông ra. Thời này viết lên thẻ tre, sai chữ nào thì lấy dao cạo đi viết lại. Cô cạo một chữ ở dòng thứ ba, cầm luôn cây bút của tôi viết lại, đưa trả bó thẻ tre, rồi đi thẳng ra chỗ hai người Trấn Thủ đang đứng chờ. Từ đó tới lúc đi khuất, cô không nói thêm câu nào với tôi.
 
