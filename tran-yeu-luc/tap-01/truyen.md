@@ -8,7 +8,7 @@ Còn tôi thì đang ngồi xổm cạnh bụng nó, một tay giơ đuốc, m�
 
 Vừa vạch ra, tôi đã sững người.
 
-Dưới lớp lông là những đường khâu chồng lên nhau. Mấy đường cũ đã thành sẹo trắng, lông mọc lún phún cả lên trên, còn đường mới nhất thì chỉ gai vẫn thò ra hai đầu, chắc khâu chưa được một tháng. Tôi sợ mình nhìn nhầm nên đếm thêm một lần nữa. Vẫn là 17 đường, dồn cả vào một chỗ chỉ to bằng bàn tay, ngay dưới xương sườn cuối bên phải.
+Dưới lớp lông là những đường khâu chồng lên nhau. Mấy đường cũ đã thành sẹo trắng, lông mọc lún phún cả lên trên, còn đường mới nhất thì chỉ gai vẫn thò ra hai đầu, chắc khâu chưa được một tháng. Tôi sợ mình nhìn nhầm nên đếm thêm một lần nữa. Vẫn là 17 đường nằm ngay dưới xương sườn cuối bên phải.
 
 Thật ra cảnh này tôi không lạ. Hồi còn làm hình sự, có lần đội tôi đi cùng kiểm lâm đột kích một trại nuôi gấu lấy mật. Gấu ở đó bị nhốt trong lồng sắt vừa khít người, bụng cắm ống, nhiều năm không được đứng thẳng. Đến lúc chúng tôi mở cửa lồng, con gấu cũng không chịu bò ra, cứ nằm im trong đó nhìn chúng tôi. Cái nhìn ấy tôi nhớ mãi đến giờ.
 
