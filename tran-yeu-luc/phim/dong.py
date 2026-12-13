@@ -22,8 +22,12 @@ sys.path.insert(0, str(ROOT / "tools" / "vd"))
 import dung  # noqa: E402
 
 COMFY = dung.COMFY
-W, H, LEN, FPS_WAN = 1280, 704, 121, 24
-STEPS, SHIFT = 6, 8.0
+import os
+W, H, FPS_WAN = 1280, 704, 24
+# Chỉnh được qua biến môi trường: DONG_LEN (số khung, 4n+1), DONG_STEPS, DONG_LORA (độ mạnh FastWan)
+LEN = int(os.environ.get("DONG_LEN", "121"))
+STEPS, SHIFT = int(os.environ.get("DONG_STEPS", "6")), 8.0
+LORA = float(os.environ.get("DONG_LORA", "1.0"))
 NEG = ("static, still image, frozen, slideshow, blurry, low quality, distorted face, deformed hands, "
        "extra limbs, flicker, text, subtitles, watermark, logo")
 
@@ -60,7 +64,7 @@ def tai_anh_len(png: Path) -> str:
 def graph(anh, prompt, seed, prefix):
     return {
         "1": {"class_type": "UNETLoader", "inputs": {"unet_name": "wan2.2_ti2v_5B_fp16.safetensors", "weight_dtype": "fp8_e4m3fn"}},
-        "2": {"class_type": "LoraLoaderModelOnly", "inputs": {"model": ["1", 0], "strength_model": 1.0,
+        "2": {"class_type": "LoraLoaderModelOnly", "inputs": {"model": ["1", 0], "strength_model": LORA,
               "lora_name": "Wan2_2_5B_FastWanFullAttn_lora_rank_128_bf16.safetensors"}},
         "3": {"class_type": "ModelSamplingSD3", "inputs": {"model": ["2", 0], "shift": SHIFT}},
         "4": {"class_type": "CLIPLoader", "inputs": {"clip_name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors", "type": "wan", "device": "default"}},
