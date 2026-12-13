@@ -4,7 +4,7 @@ Nguồn chuẩn (user chốt 2026-12-13):
 - Mẫu 1: https://www.facebook.com/reel/928737363652597 — 26,6 giây, ngang 2048×1152, 30 khung/giây (trận đánh trong mưa giông, pháp tướng xanh lục).
 - Mẫu 2: https://www.facebook.com/reel/3178928625634799 — 46,3 giây, ngang 2560×1440, 30 khung/giây (triệu hồi kiếm trong không gian pha lê, đấu hai màu đỏ – ngọc dưới hoàng hôn). Video này bị Facebook giới hạn độ tuổi, phải đăng nhập mới tải được.
 
-Chỉ học cách dựng, ánh sáng, nhịp, ngôn ngữ xuất chiêu; KHÔNG lấy nhân vật, trang phục, vũ khí (cây dù, thanh kiếm), gương mặt của hai video ấy. **KHÔNG học lối quay khoe thân** (cận ngực, cận đùi, áo hở) của mẫu 2 — nhân vật Trấn Yêu Lục còn nhỏ tuổi (Khương Lạc Ly 13, Hải Kỳ 16), cận cảnh chỉ quay mặt, mắt, tay, binh khí.
+Chỉ học cách dựng, ánh sáng, nhịp, ngôn ngữ xuất chiêu; KHÔNG lấy nhân vật, trang phục, vũ khí (cây dù, thanh kiếm), gương mặt của hai video ấy. **Lối quay khoe dáng của mẫu 2** (cận ngực, cận đùi, áo hở; user chốt 2026-12-13): **chỉ dùng cho nhân vật đã đủ 18 tuổi**, không khỏa thân. Nhân vật chưa đủ tuổi (hiện có Khương Lạc Ly 13, Hải Kỳ 16, Thất Dạ 16) tuyệt đối không quay kiểu này — cận cảnh chỉ quay mặt, mắt, tay, binh khí; áo quần kín đáo. Khi nhân vật lớn lên trong truyện (Khương Lạc Ly đủ 18 vào khoảng năm 208 TCN) thì xét lại theo tuổi lúc ấy.
 
 ## 1. Chất hình
 
