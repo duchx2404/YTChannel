@@ -258,17 +258,17 @@ Tôi đang ghi dở thì có tiếng bước chân sau lưng.
 
 Người tới là một cô bé, thấp hơn tôi gần một cái đầu, mặt còn tròn, tóc búi gọn sau gáy bằng một cây trâm gỗ, nhìn chừng 13 tuổi. Cô mặc áo màu xanh đá của bộ Trấn Thủ, ôm trước ngực một cái bàn đồng tròn đặt trên đế vuông, mặt bàn khắc kín chữ và vạch. Theo sau là hai người lớn cũng mặc áo Trấn Thủ, đứng lùi lại nửa bước.
 
-"Bộ Trấn Thủ, Khương Ly," cô nói. "Tới xem trận."
+"Bộ Trấn Thủ, Khương Lạc Ly," cô nói. "Tới xem trận."
 
 Văn Chấn đang đứng nói chuyện với lính tuần, quay lại nhìn cô từ đầu xuống chân, rồi nhìn sang hai người lớn đi sau.
 
 "Khương gia hết người rồi sao, phái một đứa trẻ con tới?"
 
-Khương Ly không đáp. Cô đi thẳng tới chỗ bức tường đổ, đặt bàn đồng xuống đất, xoay mặt tròn mấy nấc rồi ngồi xổm xuống nhìn.
+Khương Lạc Ly không đáp. Cô đi thẳng tới chỗ bức tường đổ, đặt bàn đồng xuống đất, xoay mặt tròn mấy nấc rồi ngồi xổm xuống nhìn.
 
 Cái thân này học Kỳ Môn Độn Giáp tầng 1, nên tôi biết cái bàn đồng ấy dùng để làm gì. Thành Hàm Dương có một đại trận trùm lên, do bộ Trấn Thủ bày, phân biệt người với yêu qua khí tức. Yêu mang yêu khí qua cổng nào là trận báo ngay. Con gấu này vào thành mà không ai hay, nên Trấn Thủ phải cử người tới tra.
 
-Khương Ly xem trận chừng một tuần trà. Cô xoay mặt tròn, đếm vạch, môi mấp máy, rồi đứng dậy đi một vòng quanh xác gấu, đi một vòng quanh bức tường đổ, quay lại xoay thêm mấy nấc.
+Khương Lạc Ly xem trận chừng một tuần trà. Cô xoay mặt tròn, đếm vạch, môi mấp máy, rồi đứng dậy đi một vòng quanh xác gấu, đi một vòng quanh bức tường đổ, quay lại xoay thêm mấy nấc.
 
 Xong cô phủi đất trên vạt áo, quay sang một trong hai người lớn: "Trận chưa bị động vào. Về báo lại với cha ta."
 
@@ -276,7 +276,7 @@ Người kia gật đầu rồi đi ngay.
 
 Văn Chấn nhíu mày. "Thế con hùng tinh này chui từ đâu ra?"
 
-"Ta chỉ được sai đi xem trận." Khương Ly cúi xuống xoay bàn đồng về nấc cũ, không ngẩng lên.
+"Ta chỉ được sai đi xem trận." Khương Lạc Ly cúi xuống xoay bàn đồng về nấc cũ, không ngẩng lên.
 
 Văn Chấn tức mà không làm gì được, quay đi chỗ khác. Tôi thì nghe xong cũng hiểu ra. Trận vẫn chạy đúng mà một con gấu to cỡ này đi qua cổng vẫn lọt, vậy thì lúc qua cổng, khí tức của nó đã bị ai đó che đi.
 
@@ -286,7 +286,7 @@ Tôi khựng tay. Hồi ở đội, quên mang thước ra hiện trường thì
 
 Rồi tôi tự cười mình. Người học Kỳ Môn phải đo phương vị, tính tấc tính bước, quen tay đo đạc cũng là bình thường. Làm hình sự lâu năm, nhìn ai tôi cũng thấy giống đồng nghiệp.
 
-Khương Ly đo xong, đi ngang chỗ tôi ngồi, liếc xuống bó thẻ tre trên đùi tôi rồi dừng lại. Cô cúi xuống rút bó thẻ tre khỏi tay tôi, rút con dao nhỏ bên hông ra. Thời này viết lên thẻ tre, sai chữ nào thì lấy dao cạo đi viết lại. Cô cạo một chữ ở dòng thứ ba, cầm luôn cây bút của tôi viết lại, đưa trả bó thẻ tre, rồi đi thẳng ra chỗ hai người Trấn Thủ đang đứng chờ. Từ đó tới lúc đi khuất, cô không nói thêm câu nào với tôi.
+Khương Lạc Ly đo xong, đi ngang chỗ tôi ngồi, liếc xuống bó thẻ tre trên đùi tôi rồi dừng lại. Cô cúi xuống rút bó thẻ tre khỏi tay tôi, rút con dao nhỏ bên hông ra. Thời này viết lên thẻ tre, sai chữ nào thì lấy dao cạo đi viết lại. Cô cạo một chữ ở dòng thứ ba, cầm luôn cây bút của tôi viết lại, đưa trả bó thẻ tre, rồi đi thẳng ra chỗ hai người Trấn Thủ đang đứng chờ. Từ đó tới lúc đi khuất, cô không nói thêm câu nào với tôi.
 
 Tôi cúi xuống dòng thứ ba. Chữ tôi viết sai là chữ "khâu", thiếu một nét. Chữ cô viết lại đều và đẹp hơn mọi chữ khác trong bó.
 

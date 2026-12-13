@@ -30,8 +30,8 @@ Tổng kỳ **Văn Chấn** giao việc: "gấu người" phá kho thóc trong t
 - **Xác lính canh (duyệt 2026-12-13):** vết cào trên ngực không chảy máu, mép vết không co — vết có sau khi đã chết. Nguyên nhân chết thật: một vết đâm nhỏ, gọn dưới sườn. Lính canh bị giết trước rồi bị cào lên xác để đổ cho con gấu — vì đã thấy kẻ che khí tức con gấu đưa vào thành, bị bịt miệng (khớp đoạn 6; tập 1 chưa tìm ra kẻ đó). Vết đâm "nhỏ, gọn" giống kiểu Hoàng Phủ Ngôn đâm con gấu — chỉ để người xem tự để ý, không nói thẳng. Con gấu không giết người, nên ý định độ hóa của Thất Dạ hợp luật (yêu đã giết người thì không độ hóa được).
 - Thất Dạ tự đọc chữ khắc trên khóa (biết chữ từ khi ở với sư phụ). Tề Bất Ngữ giải thích luật **vật lặc công danh** (đồ xưởng làm phải khắc tên quan coi xưởng và tên thợ — có thật) → manh mối truy được, tập này chưa truy.
 
-## 6. Khương Ly
-- Trận trong thành phân biệt người và yêu qua khí tức; con gấu vào được mà trận không báo → nhà Khương cử người tra: **Khương Ly**, 13 tuổi. Văn Chấn coi thường, rồi im bặt khi cô đọc trận.
+## 6. Khương Lạc Ly
+- Trận trong thành phân biệt người và yêu qua khí tức; con gấu vào được mà trận không báo → nhà Khương cử người tra: **Khương Lạc Ly**, 13 tuổi. Văn Chấn coi thường, rồi im bặt khi cô đọc trận.
 - Kết luận: trận không bị phá → có kẻ đã **che khí tức** con gấu rồi đưa vào thành (chuyện không hiếm; chính Trấn Yêu Ty cũng có yêu trà trộn).
 - Cô đo vết cào trên cửa bằng ngón tay, rất giống đo hiện trường; Thất Dạ khựng lại rồi tự giải thích: người Kỳ Môn quen đo đạc (chi tiết suýt lộ, rất nhỏ; người xem không biết).
 - Cử chỉ nhỏ (không có ý trai gái): cô liếc hồ sơ của Thất Dạ, sửa một chữ triện viết sai, đưa trả rồi đi. Đầu óc 31 tuổi bị bé 13 tuổi bắt lỗi chính tả — chỗ hài.
@@ -40,4 +40,4 @@ Tổng kỳ **Văn Chấn** giao việc: "gấu người" phá kho thóc trong t
 Hồ sơ nộp lên Lệnh Sử, hôm sau quay về đóng dấu: "Yêu hoang từ núi xổng xuống, giết lính canh. Đã trừ." — phần khám xác lính canh của Thất Dạ bị ém luôn. Công ghi cho Văn Chấn; nhóm không được điểm nào; Thất Dạ vẫn chưa đổi được lôi pháp. Hải Kỳ đập bàn, Tề Bất Ngữ lẩm bẩm Luận Ngữ.
 
 ## 8. Móc cuối
-Đêm đó Thất Dạ quay lại chỗ để xác. Dưới lông gáy con gấu có một **dấu ấn khóa yêu lực** — chính thứ đã che khí tức của nó (khớp kết luận của Khương Ly). Nét gốc giống ấn Tụ Lý Càn Khôn tầng 1 cậu biết nhưng phức tạp hơn — tầng cao hơn, thứ chỉ kẻ giữ bí kỹ bị đại sư huynh mang đi mới dùng được. Cậu đã thấy đúng dấu ấn này một lần: trên xác sư phụ. Câu cuối: "Ba ngày trước tôi nghĩ mình đi bắt một con gấu. Giờ tôi biết, nó dẫn tôi tới kẻ đã giết tôi."
+Đêm đó Thất Dạ quay lại chỗ để xác. Dưới lông gáy con gấu có một **dấu ấn khóa yêu lực** — chính thứ đã che khí tức của nó (khớp kết luận của Khương Lạc Ly). Nét gốc giống ấn Tụ Lý Càn Khôn tầng 1 cậu biết nhưng phức tạp hơn — tầng cao hơn, thứ chỉ kẻ giữ bí kỹ bị đại sư huynh mang đi mới dùng được. Cậu đã thấy đúng dấu ấn này một lần: trên xác sư phụ. Câu cuối: "Ba ngày trước tôi nghĩ mình đi bắt một con gấu. Giờ tôi biết, nó dẫn tôi tới kẻ đã giết tôi."
