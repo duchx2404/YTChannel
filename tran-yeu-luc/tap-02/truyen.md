@@ -142,7 +142,7 @@ Văn Chấn nhìn cái vai còn băng của Hải Kỳ, rồi nhìn sang Tề B�
 
 Thế là có cảnh tôi kể ở đầu.
 
-Người đứng dưới gốc hòe là bách tướng Đề Kỵ, tên Bách Lý Tung. Hắn chừng 30 tuổi, mặt vuông, mắt sâu, mặc áo đen thắt đai đỏ, bên hông đeo lệnh bài bằng đồng. Hắn nói rất chậm, chữ nào ra chữ ấy.
+Người đứng dưới gốc hòe là Tổng kỳ Đề Kỵ, tên Bách Lý Tung. Hắn chừng 30 tuổi, mặt vuông, mắt sâu, mặc áo đen thắt đai đỏ, bên hông đeo lệnh bài bằng đồng. Hắn nói rất chậm, chữ nào ra chữ ấy.
 
 "Ngọa Hổ tới rồi." Hắn gật đầu với bọn tôi. "Có yêu nhập vào đứa nhỏ này. Lát nữa con yêu hiện hình thì các ngươi nhận lấy, đem về Ty."
 
@@ -150,7 +150,7 @@ Hải Kỳ bước lên trước tiên. Tôi thấy cô ngẩng đầu tìm con 
 
 Lão Khế quỳ ở ngoài vòng người, trán dập xuống đất, không dám kêu tiếng nào.
 
-Tề Bất Ngữ chắp tay. "Bách Lý bách tướng, tại hạ có một câu về luật."
+Tề Bất Ngữ chắp tay. "Bách Lý Tổng kỳ, tại hạ có một câu về luật."
 
 "Nói."
 
@@ -174,7 +174,7 @@ Tim tôi đập thình thịch. Bà tiên trong người A Đào mà hiện hìn
 
 Không được, phải làm gì đó.
 
-"Bách Lý bách tướng." Tôi bước lên. "Ngọa Hổ nhận yêu thì phải ghi hồ sơ. Xin cho ta khám trước."
+"Bách Lý Tổng kỳ." Tôi bước lên. "Ngọa Hổ nhận yêu thì phải ghi hồ sơ. Xin cho ta khám trước."
 
 Hắn liếc qua bó thẻ tre với cây bút trong tay tôi. "Ghi nhanh lên."
 
@@ -360,7 +360,7 @@ Tôi quỳ xuống, gạt tro trên người lão. Mặt và cổ lão không c�
 
 Dưới xương sườn cuối bên trái có một vết đâm nhỏ, rộng chưa tới nửa đốt ngón tay. Mép vết co lại, máu khô thành một vệt đen trên vạt áo trong. Một nhát đâm chếch lên, gọn đến mức người ngồi ngay cạnh cũng chưa chắc đã biết.
 
-Tay tôi run lên. Vết đâm này tôi đã thấy một lần rồi, trên người tên lính canh kho thóc ở khu chợ phía tây.
+Tay tôi run lên. Vết đâm này tôi đã thấy một lần rồi, trên người tên lính canh kho thóc ở Vị Thị.
 
 Tôi còn đang quỳ ở đó thì Tề Bất Ngữ chạy vào ngõ, áo xốc xếch, thở không ra hơi. Nhìn thấy cái lò với A Đào, hắn khựng lại, một lúc sau mới nói được.
 

@@ -17,7 +17,7 @@ Series thay Diêm Phố Kỳ Án (Dân Quốc, đã bỏ 2026-12-12). Hệ kỹ 
 
 ## Nhân vật phụ tập 1 (dùng từ 2026-12-13)
 
-- **Văn Chấn** — người nhà Văn, bách tướng Ngọa Hổ, chỉ huy Thất Dạ, khoảng 35 tuổi. Ham công nhưng không xấu hẳn: muốn giết yêu cho nhanh để có chiến tích, nhận công của cấp dưới không áy náy.
+- **Văn Chấn** — người nhà Văn, Tổng kỳ Ngọa Hổ, chỉ huy Thất Dạ, khoảng 35 tuổi. Ham công nhưng không xấu hẳn: muốn giết yêu cho nhanh để có chiến tích, nhận công của cấp dưới không áy náy.
 - **Hoàng Phủ Ngôn** — người nhà Hoàng Phủ, trẻ, nho nhã, luôn cười, khéo miệng. Tới "phụ giúp" bắt sống, đâm chết con gấu nhanh gọn đến mức không ai nói được là cố ý.
 
 ## Nhóm của Thất Dạ ở Ngọa Hổ (duyệt 2026-12-13)
@@ -97,6 +97,8 @@ Thế đối đầu: đại sư huynh — 12 nhà — yêu tộc — Thất Dạ
 ## Trấn Yêu Ty: sáu bộ, mỗi bộ hai nhà thao túng (đã duyệt 2026-12-13)
 
 Mỗi bộ bị hai nhà thao túng, nên trong bộ chia hai phe.
+
+**Chức danh (user chốt 2026-12-13):** dùng chức kiểu vệ sở — **Tổng kỳ** (Tổng kỳ quan, gọi "Văn Tổng kỳ", "Bách Lý Tổng kỳ"; thay chữ "bách tướng" cũ) chỉ huy các nhóm trực tiếp, như Văn Chấn ở Ngọa Hổ, Bách Lý Tung ở Đề Kỵ; trên Tổng kỳ là **Bách hộ**. Các bậc trên Bách hộ chưa đặt. Tên chợ nơi có kho thóc bị phá ở tập 1: **Vị Thị** (khu chợ lớn phía tây thành Hàm Dương).
 
 | Bộ | Việc | Hai nhà | Vì sao chia phe |
 |---|---|---|---|

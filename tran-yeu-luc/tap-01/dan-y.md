@@ -16,7 +16,7 @@ Kể ngôi thứ nhất qua Thất Dạ, giọng Bí Văn Cục 749: mở giữa
 - Giới thiệu nhóm: **Tề Bất Ngữ** (nho sinh trốn nạn chôn nho, cung thủ, đánh xe, trích Luận Ngữ rồi vội bịt miệng); **Trương Hải Kỳ** (con gái phó tướng, dùng thương, coi yêu là thủ cấp, đang gắt vì nhóm mãi chưa có công).
 
 ## 3. Vụ án tới
-Bách tướng **Văn Chấn** giao việc: "gấu người" phá kho thóc trong thành, lính canh chết một người — ai cũng tin là bị gấu cào chết (thật ra không phải, xem đoạn 5). Hải Kỳ mừng ra mặt — cuối cùng cũng có thủ cấp lớn. **Hoàng Phủ Ngôn** (nhà Hoàng Phủ) xin đi "phụ giúp", nói con yêu cần bắt sống.
+Tổng kỳ **Văn Chấn** giao việc: "gấu người" phá kho thóc trong thành, lính canh chết một người — ai cũng tin là bị gấu cào chết (thật ra không phải, xem đoạn 5). Hải Kỳ mừng ra mặt — cuối cùng cũng có thủ cấp lớn. **Hoàng Phủ Ngôn** (nhà Hoàng Phủ) xin đi "phụ giúp", nói con yêu cần bắt sống.
 
 ## 4. Trận đánh
 - Tề Bất Ngữ đánh xe, bắn tên ghim chân con gấu. Hải Kỳ đánh gần bằng thương, bị cào toạc vai vẫn lao lên, không kêu đau — mọi người nghĩ cô lì (hé lộ đầu tiên về huyết mạch Hình Thiên).
