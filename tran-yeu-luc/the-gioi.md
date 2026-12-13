@@ -98,7 +98,26 @@ Thế đối đầu: đại sư huynh — 12 nhà — yêu tộc — Thất Dạ
 
 Mỗi bộ bị hai nhà thao túng, nên trong bộ chia hai phe.
 
-**Chức danh (user chốt 2026-12-13):** dùng chức kiểu vệ sở — **Tổng kỳ** (Tổng kỳ quan, gọi "Văn Tổng kỳ", "Bách Lý Tổng kỳ"; thay chữ "bách tướng" cũ) chỉ huy các nhóm trực tiếp, như Văn Chấn ở Ngọa Hổ, Bách Lý Tung ở Đề Kỵ; trên Tổng kỳ là **Bách hộ**. Các bậc trên Bách hộ chưa đặt. Tên chợ nơi có kho thóc bị phá ở tập 1: **Vị Thị** (khu chợ lớn phía tây thành Hàm Dương).
+**Chức quan (user chốt 2026-12-13, theo lối Cẩm Y Vệ):**
+
+| Bậc | Chức | Coi việc | Cách gọi |
+|---|---|---|---|
+| 1 | **Chỉ huy sứ** | Đứng đầu cả Ty, trực thuộc Hoàng đế | "Chỉ huy sứ đại nhân" |
+| 2 | **Chỉ huy đồng tri** (2 người) | Phó của Chỉ huy sứ (một coi văn: Lệnh Sử, Phương Sĩ Viện; một coi võ) | "Đồng tri đại nhân" |
+| 3 | **Thiên hộ** (mỗi bộ 1) | Đứng đầu một bộ | "Văn Thiên hộ" |
+| 4 | **Phó thiên hộ** (mỗi bộ 1) | Phó của bộ | "Hoàng Phủ Phó thiên hộ" |
+| 5 | **Bách hộ** | Mỗi bộ vài sở Bách hộ, mỗi sở chừng 100 người | "X Bách hộ" |
+| 6 | **Tổng kỳ** | Chỉ huy chừng 10 nhóm (~30 người) — Văn Chấn (Ngọa Hổ), Bách Lý Tung (Đề Kỵ) | "Văn Tổng kỳ" |
+| 7 | **Tiểu kỳ** | Trưởng một nhóm 3 người | "X Tiểu kỳ" |
+| 8 | **Hiệu úy** | Đã học được tầng 1 một môn (đổi bằng điểm công) | gọi tên |
+| 9 | **Lực sĩ** | Chưa học được tầng 1 — Thất Dạ, Tề Bất Ngữ, Hải Kỳ hiện đều là Lực sĩ (trên giấy tờ) | gọi tên |
+
+- **Chỉ nhận lệnh bài, không nhận người:** Trấn Yêu Ty nghe theo lệnh bài, ai cầm lệnh bài hợp lệ thì người dưới phải theo, không xét người cầm là ai. (Gắn với chuyện lệnh bài Ngục Thừa đặt khóa ở tập 2: lệnh bài thật hay giả là cả một manh mối.)
+- **Người mạnh thì lên được Chỉ huy sứ:** lên chức theo thực lực và điểm công, không theo xuất thân; trực thuộc Hoàng đế quản lý.
+- **12 nhà mới thẩm thấu, chưa vào được bộ lõi:** các nhà cài người, thao túng từng bộ (xem bảng sáu bộ ở dưới), nhưng chưa đưa được người vào **bộ lõi** — tầng chỉ huy gồm Chỉ huy sứ, hai Đồng tri và nha môn trực thuộc (cách hiểu của tôi, chờ user xác nhận). Bộ lõi vẫn là người của Hoàng đế.
+- Ý truyện: Thất Dạ không bị chặn trần vì xuất thân; muốn lên phải có thực lực mà vẫn giấu được 12 môn — mâu thuẫn chính của cậu. Nhóm chưa có Tiểu kỳ, có thể thành chuyện ở tập sau.
+
+Tên chợ nơi có kho thóc bị phá ở tập 1: **Vị Thị** (khu chợ lớn phía tây thành Hàm Dương).
 
 | Bộ | Việc | Hai nhà | Vì sao chia phe |
 |---|---|---|---|
