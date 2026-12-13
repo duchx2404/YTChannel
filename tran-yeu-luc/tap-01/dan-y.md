@@ -31,8 +31,8 @@ Tổng kỳ **Văn Chấn** giao việc: "gấu người" phá kho thóc trong t
 - Thất Dạ tự đọc chữ khắc trên khóa (biết chữ từ khi ở với sư phụ). Tề Bất Ngữ giải thích luật **vật lặc công danh** (đồ xưởng làm phải khắc tên quan coi xưởng và tên thợ — có thật) → manh mối truy được, tập này chưa truy.
 
 ## 6. Khương Ly
-- Cục trong thành phân biệt người và yêu qua khí tức; con gấu vào được mà cục không báo → nhà Khương cử người tra: **Khương Ly**, 13 tuổi. Văn Chấn coi thường, rồi im bặt khi cô đọc cục.
-- Kết luận: cục không bị phá → có kẻ đã **che khí tức** con gấu rồi đưa vào thành (chuyện không hiếm; chính Trấn Yêu Ty cũng có yêu trà trộn).
+- Trận trong thành phân biệt người và yêu qua khí tức; con gấu vào được mà trận không báo → nhà Khương cử người tra: **Khương Ly**, 13 tuổi. Văn Chấn coi thường, rồi im bặt khi cô đọc trận.
+- Kết luận: trận không bị phá → có kẻ đã **che khí tức** con gấu rồi đưa vào thành (chuyện không hiếm; chính Trấn Yêu Ty cũng có yêu trà trộn).
 - Cô đo vết cào trên cửa bằng ngón tay, rất giống đo hiện trường; Thất Dạ khựng lại rồi tự giải thích: người Kỳ Môn quen đo đạc (chi tiết suýt lộ, rất nhỏ; người xem không biết).
 - Cử chỉ nhỏ (không có ý trai gái): cô liếc hồ sơ của Thất Dạ, sửa một chữ triện viết sai, đưa trả rồi đi. Đầu óc 31 tuổi bị bé 13 tuổi bắt lỗi chính tả — chỗ hài.
 

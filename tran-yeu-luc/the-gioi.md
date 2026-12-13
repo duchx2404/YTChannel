@@ -127,7 +127,7 @@ Tên chợ nơi có kho thóc bị phá ở tập 1: **Vị Thị** (khu chợ l
 | **Lệnh Sử** | Giữ hồ sơ, phân án; án bị ém thì ém ở đây | Nhà Huyền Đô, nhà Hoa Tư | Thật và giả: nhà Huyền Đô nhìn thấu, vọng khí, nắm sự thật; nhà Hoa Tư thác mộng dựng chuyện giả cho quan trên tin; tranh quyền định án nào được trình lên |
 | **Ngục Thừa** | Ngục giam yêu bắt sống | Nhà Tụ Lý, nhà Thiên Cẩu | Tranh yêu đan: nhà Tụ Lý giữ yêu sống nộp vào cung; nhà Thiên Cẩu lén nuốt yêu cho mình mạnh lên. Yêu ma lẻn vào Ty qua kẽ hở giữa hai nhà này, đội lốt cai ngục |
 | **Phương Sĩ Viện** | Luyện thuốc trường sinh dâng vào cung | Nhà Chúc Do, nhà Linh Bảo | Hai con đường trường sinh: nhà Linh Bảo luyện yêu đan trong lò; nhà Chúc Do dùng Di bệnh chuyển bệnh tật, tuổi già của Thủy Hoàng sang người khác |
-| **Trấn Thủ** | Bày bùa, bày trận giữ Hàm Dương và cung cấm, gần Thủy Hoàng nhất. Nữ chính ở đây | Nhà Đan Thư, nhà Kỳ Môn | Tranh quyền giữ cung cấm: bùa trấn từng cửa hay đại cục trùm cả thành; bên nào sơ hở thì bên kia đổ tội |
+| **Trấn Thủ** | Bày bùa, bày trận giữ Hàm Dương và cung cấm, gần Thủy Hoàng nhất. Nữ chính ở đây | Nhà Đan Thư, nhà Kỳ Môn | Tranh quyền giữ cung cấm: bùa trấn từng cửa hay đại trận trùm cả thành; bên nào sơ hở thì bên kia đổ tội |
 | **Đề Kỵ** | Truy nã, bắt người tu đạo trái phép; giám sát chính người trong Ty | Nhà Kim Quang, nhà Súc Địa | Bắt công khai hay giết ngầm: nhà Kim Quang ra mặt vạch mặt yêu giữa công đường; nhà Súc Địa truy đuổi, ám sát trong bóng tối |
 
 **Mười hai nhà — họ (đã duyệt 2026-12-13):** họ thế gia, có từ trước thời Tần, tránh họ danh gia có thật thời Tần (Mông, Vương, Lý, Triệu, Phùng, Chương, Lã).

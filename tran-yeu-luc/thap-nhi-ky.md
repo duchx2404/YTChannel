@@ -53,19 +53,19 @@ Hình ảnh: nét bùa trên không sáng đỏ son; bùa vẽ sẵn là thẻ t
 
 ---
 
-## Kỳ Môn Độn Giáp — cục và Bát Môn (đã duyệt 2026-12-12)
+## Kỳ Môn Độn Giáp — trận và Bát Môn (đã duyệt 2026-12-12)
 
-**Cục:** nơi nào, giờ nào cũng có sẵn một cục: chín cung, tám cửa (Bát Môn), ngũ hành của từng cung, định theo tiết khí và giờ. Cục tác động lên mọi người đứng trong đó (yêu hỏa đứng ở cung Khảm thì lửa yếu đi, kẻ đứng ở cửa Tử Môn thì dễ gặp họa). Người thường không biết mình đang đứng ở đâu trong cục. Cục đổi theo từng canh giờ.
+**Trận:** nơi nào, giờ nào cũng có sẵn một trận: chín cung, tám cửa (Bát Môn), ngũ hành của từng cung, định theo tiết khí và giờ. Trận tác động lên mọi người đứng trong đó (yêu hỏa đứng ở cung Khảm thì lửa yếu đi, kẻ đứng ở cửa Tử Môn thì dễ gặp họa). Người thường không biết mình đang đứng ở đâu trong trận. Trận đổi theo từng canh giờ.
 
 | Tầng | Ý | Chiêu | Hiệu quả |
 |---|---|---|---|
-| 1 | Nhìn cục | **Khai Môn Kiến Sơn** | Nhìn thấu cục nơi đang đứng: cung nào hành gì, cửa nào Sinh, cửa nào Tử, cục còn giữ đến khi nào. Chỉ nhìn, không tác động; muốn lợi dụng phải lừa địch bước vào cung bất lợi |
+| 1 | Nhìn trận | **Khai Môn Kiến Sơn** | Nhìn thấu trận nơi đang đứng: cung nào hành gì, cửa nào Sinh, cửa nào Tử, trận còn giữ đến khi nào. Chỉ nhìn, không tác động; muốn lợi dụng phải lừa địch bước vào cung bất lợi |
 | 2 | Sinh pháp | **Sinh Môn Cốc Vũ** | Rút khí từng cung thành pháp thuật: Khôn, Cấn dựng thổ long, tường đất; Khảm cuộn thủy giao; Ly bốc lửa; Chấn, Tốn nổi gió sấm; Càn, Đoài mọc lưỡi kim khí. Mạnh yếu tùy địa thế |
-| 3 | Chuyển cục | **Cảnh Môn Đẩu Chuyển** | Xoay cục đang có thành cục khác có lợi cho mình: đổi cung dưới chân địch, dời cửa Sinh về mình, cửa Tử sang địch |
-| 4 | Tá pháp | **Thương Môn Đông Phong** | Mượn phép của địch dẫn vào cục, cục làm phép mạnh lên rồi trả lại địch (lửa của địch vào cung Tốn, gió thổi lửa lớn rồi quật ngược lại) |
-| 5 | Dĩ thân vi cục | **Bát Môn Kim Tỏa** | Lấy thân mình làm trung cung, cục đi theo người; địch ở đâu cũng rơi vào cung khắc nó (mạnh Hỏa vào Khảm, Thủy vào Khôn, Kim vào Ly, Mộc vào Đoài, Thổ vào Chấn) |
+| 3 | Chuyển trận | **Cảnh Môn Đẩu Chuyển** | Xoay trận đang có thành trận khác có lợi cho mình: đổi cung dưới chân địch, dời cửa Sinh về mình, cửa Tử sang địch |
+| 4 | Tá pháp | **Thương Môn Đông Phong** | Mượn phép của địch dẫn vào trận, trận làm phép mạnh lên rồi trả lại địch (lửa của địch vào cung Tốn, gió thổi lửa lớn rồi quật ngược lại) |
+| 5 | Dĩ thân vi trận | **Bát Môn Kim Tỏa** | Lấy thân mình làm trung cung, trận đi theo người; địch ở đâu cũng rơi vào cung khắc nó (mạnh Hỏa vào Khảm, Thủy vào Khôn, Kim vào Ly, Mộc vào Đoài, Thổ vào Chấn) |
 
-Pháp lực: cục càng rộng, điều động càng nhiều thì càng tốn; hết pháp lực thì cục tắt. Giới hạn: mỗi lần sinh pháp, chuyển cục, tá pháp phải tính lại cả cục; tính sai thì đòn lạc cung.
+Pháp lực: trận càng rộng, điều động càng nhiều thì càng tốn; hết pháp lực thì trận tắt. Giới hạn: mỗi lần sinh pháp, chuyển trận, tá pháp phải tính lại cả trận; tính sai thì đòn lạc cung.
 
 ---
 
@@ -157,7 +157,7 @@ Gốc: mang tên tổ sư Huyền Đô Đại Pháp Sư (Huyền Đô cũng là 
 
 Pháp lực: mở mắt tốn đều đều; nhìn càng sâu (quá khứ càng xa, vùng càng rộng) càng tốn; hết pháp lực thì mắt đóng.
 Giới hạn tầng 5: chỉ thấy một phần, mơ hồ (không thấy ai, lúc nào, thế nào); tương lai đổi được nếu có người can thiệp; địch biết thì có thể dựng điềm giả.
-Khác môn khác: Kim Quang tầng 3 bắt yêu hiện hình cho mọi người thấy; Chúc Do tầng 2 đọc ký ức người, yêu (môn này đọc nơi chốn, đồ vật); Kỳ Môn tầng 1 nhìn cục.
+Khác môn khác: Kim Quang tầng 3 bắt yêu hiện hình cho mọi người thấy; Chúc Do tầng 2 đọc ký ức người, yêu (môn này đọc nơi chốn, đồ vật); Kỳ Môn tầng 1 nhìn trận.
 Móc cốt truyện: Thất Dạ biết sử (Tần mất, Lưu Bang lên); vọng khí cho thấy phần sử không chép (yêu ma, 12 nhà, Trấn Yêu Ty). Có thể có lúc khí cho thấy một tương lai khác với sử cậu từng học, tức là có kẻ đang làm lệch lịch sử. Tầng 5 còn dùng để nhìn nhà nào trong 12 nhà đang lên thế, ai trong triều có yêu khí.
 
 ---
@@ -176,7 +176,7 @@ Gốc Đạo môn: lôi pháp là sở trường của phái Thần Tiêu, Thanh
 
 Ý tên: Điện Mẫu vung gương làm chớp; Lôi Công giấu chùy nằm chờ; Vũ Sư lật bình đổ mưa; con mắt thứ ba của Văn Trọng soi thật giả; tầng 5 là danh hiệu chủ Lôi bộ.
 Pháp lực: sét sinh từ khí trong người tốn nhiều; có mây giông thì mượn khí trời, tốn ít. Tầng 5 bắt buộc có mây giông; trời quang phải dùng tầng 3 gọi mây trước (tốn thêm pháp lực, thời gian). Hết pháp lực thì không đánh sét được. Địch có thể chọn ngày nắng để ra tay.
-Khác môn khác: sấm ở cung Chấn, Tốn của Kỳ Môn chỉ là khí đất nơi bày cục, yếu hơn hẳn. Tầng 4 cứu người bị nhập nhanh hơn Chúc Do tầng 3 (phải chạm vào người).
+Khác môn khác: sấm ở cung Chấn, Tốn của Kỳ Môn chỉ là khí đất nơi bày trận, yếu hơn hẳn. Tầng 4 cứu người bị nhập nhanh hơn Chúc Do tầng 3 (phải chạm vào người).
 Hình ảnh: Thất Dạ cầm lệnh bài gỗ sét đánh, kết lôi quyết.
 
 ---
@@ -214,7 +214,7 @@ Gốc: Trấn Nguyên Tử (Tây Du Ký) phất tay áo thu cả thầy trò Đ�
 Tên tầng 1: thành ngữ khen quan thanh liêm (tay áo chỉ có gió mát) — chơi chữ, tay áo trông trống mà chứa đủ thứ.
 Pháp lực: giữ thứ trong tay áo tốn đều đều; thu thứ càng mạnh càng tốn; phong vào vật, trấn dưới đất tốn một lần lớn, sau đó ấn tự giữ.
 Giới hạn: kẻ mạnh hơn sức mình giãy ra được; tay áo chứa nhiều ít tùy pháp lực; ấn tầng 2–4 bị ngắt giữa chừng thì hỏng, phải kết lại.
-Khác môn khác: tầng 1 chỉ giữ tạm, tầng 3 giữ lâu và mang đi được, tầng 4 trấn tại chỗ; thu binh khí đang chém tới thì Đan Thư, Lục Đinh không làm được; tầng 5 kéo địch vào thế giới riêng, Kỳ Môn bày cục trên đất thật.
+Khác môn khác: tầng 1 chỉ giữ tạm, tầng 3 giữ lâu và mang đi được, tầng 4 trấn tại chỗ; thu binh khí đang chém tới thì Đan Thư, Lục Đinh không làm được; tầng 5 kéo địch vào thế giới riêng, Kỳ Môn bày trận trên đất thật.
 
 ---
 

@@ -258,7 +258,7 @@ Tôi đang ghi dở thì có tiếng bước chân sau lưng.
 
 Người tới là một cô bé, thấp hơn tôi gần một cái đầu, mặt còn tròn, tóc búi gọn sau gáy bằng một cây trâm gỗ, nhìn chừng 13 tuổi. Cô mặc áo màu xanh đá của bộ Trấn Thủ, ôm trước ngực một cái bàn đồng tròn đặt trên đế vuông, mặt bàn khắc kín chữ và vạch. Theo sau là hai người lớn cũng mặc áo Trấn Thủ, đứng lùi lại nửa bước.
 
-"Bộ Trấn Thủ, Khương Ly," cô nói. "Tới xem cục."
+"Bộ Trấn Thủ, Khương Ly," cô nói. "Tới xem trận."
 
 Văn Chấn đang đứng nói chuyện với lính tuần, quay lại nhìn cô từ đầu xuống chân, rồi nhìn sang hai người lớn đi sau.
 
@@ -266,19 +266,19 @@ Văn Chấn đang đứng nói chuyện với lính tuần, quay lại nhìn cô
 
 Khương Ly không đáp. Cô đi thẳng tới chỗ bức tường đổ, đặt bàn đồng xuống đất, xoay mặt tròn mấy nấc rồi ngồi xổm xuống nhìn.
 
-Cái thân này học Kỳ Môn Độn Giáp tầng 1, nên tôi biết cái bàn đồng ấy dùng để làm gì. Thành Hàm Dương có một cái cục trùm lên, do bộ Trấn Thủ bày, phân biệt người với yêu qua khí tức. Yêu mang yêu khí qua cổng nào là cục báo ngay. Con gấu này vào thành mà không ai hay, nên Trấn Thủ phải cử người tới tra.
+Cái thân này học Kỳ Môn Độn Giáp tầng 1, nên tôi biết cái bàn đồng ấy dùng để làm gì. Thành Hàm Dương có một đại trận trùm lên, do bộ Trấn Thủ bày, phân biệt người với yêu qua khí tức. Yêu mang yêu khí qua cổng nào là trận báo ngay. Con gấu này vào thành mà không ai hay, nên Trấn Thủ phải cử người tới tra.
 
-Khương Ly xem cục chừng một tuần trà. Cô xoay mặt tròn, đếm vạch, môi mấp máy, rồi đứng dậy đi một vòng quanh xác gấu, đi một vòng quanh bức tường đổ, quay lại xoay thêm mấy nấc.
+Khương Ly xem trận chừng một tuần trà. Cô xoay mặt tròn, đếm vạch, môi mấp máy, rồi đứng dậy đi một vòng quanh xác gấu, đi một vòng quanh bức tường đổ, quay lại xoay thêm mấy nấc.
 
-Xong cô phủi đất trên vạt áo, quay sang một trong hai người lớn: "Cục vẫn nguyên. Về báo là cục không sai."
+Xong cô phủi đất trên vạt áo, quay sang một trong hai người lớn: "Trận vẫn nguyên. Về báo là trận không sai."
 
 Người kia gật đầu rồi đi ngay.
 
-Văn Chấn nhíu mày. "Cục không sai thì con hùng tinh này chui từ đâu ra?"
+Văn Chấn nhíu mày. "Trận không sai thì con hùng tinh này chui từ đâu ra?"
 
-"Ta chỉ được sai đi xem cục." Khương Ly cúi xuống xoay bàn đồng về nấc cũ, không ngẩng lên.
+"Ta chỉ được sai đi xem trận." Khương Ly cúi xuống xoay bàn đồng về nấc cũ, không ngẩng lên.
 
-Văn Chấn tức mà không làm gì được, quay đi chỗ khác. Tôi thì nghe xong cũng hiểu ra. Cục vẫn chạy đúng mà một con gấu to cỡ này đi qua cổng vẫn lọt, vậy thì lúc qua cổng, khí tức của nó đã bị ai đó che đi.
+Văn Chấn tức mà không làm gì được, quay đi chỗ khác. Tôi thì nghe xong cũng hiểu ra. Trận vẫn chạy đúng mà một con gấu to cỡ này đi qua cổng vẫn lọt, vậy thì lúc qua cổng, khí tức của nó đã bị ai đó che đi.
 
 Rồi cô đi tới chỗ cánh cửa kho còn đứng được, cúi xuống xem mấy vết cào trên đó. Cô đặt ngón tay vào vết thứ nhất, ướm từ đầu tới cuối. Rồi đặt hai ngón ngang qua các vết, ngón cái tì ở mép dưới làm mốc, ngón trỏ dịch dần lên từng nấc, môi mấp máy đếm.
 
@@ -376,7 +376,7 @@ Tôi vuốt lông ở gáy nó, định khép hai con mắt vẫn còn mở hé.
 
 Tôi đưa đèn lại gần, vạch lớp lông dày ở gáy ra. Dưới chân lông là một dấu ấn màu đỏ sẫm, to bằng đồng tiền, mấy nét xoắn vào nhau. Đêm qua yêu khí còn trùm khắp người nó, dấu ấn bị che đi, không ai thấy. Giờ yêu khí tan hết, nó mới hiện ra.
 
-Một dấu ấn khóa yêu lực. Chính nó đã ém khí tức của con gấu xuống, để con gấu qua cổng nam mà cục của Trấn Thủ không nhận ra.
+Một dấu ấn khóa yêu lực. Chính nó đã ém khí tức của con gấu xuống, để con gấu qua cổng nam mà trận của Trấn Thủ không nhận ra.
 
 Những nét gốc của dấu ấn này tôi biết, thân xác này học từ năm 8 tuổi. Đó là ấn của Tụ Lý Càn Khôn, một trong 12 môn của sư môn. Ấn tầng 1 tôi kết được trong ba hơi thở. Dấu ấn trên gáy con gấu nhiều hơn ấn của tôi bốn nét, nét nọ móc vào nét kia, khép lại thành một vòng kín. Đó là tầng cao hơn, thứ chỉ kẻ đang giữ bí kỹ đại sư huynh mang đi mới kết được.
 
