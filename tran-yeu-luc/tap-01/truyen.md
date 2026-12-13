@@ -270,11 +270,11 @@ Cái thân này học Kỳ Môn Độn Giáp tầng 1, nên tôi biết cái bà
 
 Khương Ly xem trận chừng một tuần trà. Cô xoay mặt tròn, đếm vạch, môi mấp máy, rồi đứng dậy đi một vòng quanh xác gấu, đi một vòng quanh bức tường đổ, quay lại xoay thêm mấy nấc.
 
-Xong cô phủi đất trên vạt áo, quay sang một trong hai người lớn: "Trận vẫn nguyên. Về báo là trận không sai."
+Xong cô phủi đất trên vạt áo, quay sang một trong hai người lớn: "Trận chưa bị động vào. Về báo lại với cha ta."
 
 Người kia gật đầu rồi đi ngay.
 
-Văn Chấn nhíu mày. "Trận không sai thì con hùng tinh này chui từ đâu ra?"
+Văn Chấn nhíu mày. "Thế con hùng tinh này chui từ đâu ra?"
 
 "Ta chỉ được sai đi xem trận." Khương Ly cúi xuống xoay bàn đồng về nấc cũ, không ngẩng lên.
 
