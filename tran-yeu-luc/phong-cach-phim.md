@@ -1,13 +1,18 @@
 # Trấn Yêu Lục — chuẩn phong cách phim và xuất chiêu
 
-Nguồn chuẩn (user chốt 2026-12-13): https://www.facebook.com/reel/928737363652597 — đoạn 26,6 giây, khung ngang 2048×1152, 30 khung/giây. Chỉ học cách dựng, ánh sáng, nhịp, ngôn ngữ xuất chiêu; KHÔNG lấy nhân vật, trang phục, vũ khí (cây dù), gương mặt của video ấy.
+Nguồn chuẩn (user chốt 2026-12-13):
+- Mẫu 1: https://www.facebook.com/reel/928737363652597 — 26,6 giây, ngang 2048×1152, 30 khung/giây (trận đánh trong mưa giông, pháp tướng xanh lục).
+- Mẫu 2: https://www.facebook.com/reel/3178928625634799 — 46,3 giây, ngang 2560×1440, 30 khung/giây (triệu hồi kiếm trong không gian pha lê, đấu hai màu đỏ – ngọc dưới hoàng hôn). Video này bị Facebook giới hạn độ tuổi, phải đăng nhập mới tải được.
+
+Chỉ học cách dựng, ánh sáng, nhịp, ngôn ngữ xuất chiêu; KHÔNG lấy nhân vật, trang phục, vũ khí (cây dù, thanh kiếm), gương mặt của hai video ấy. **KHÔNG học lối quay khoe thân** (cận ngực, cận đùi, áo hở) của mẫu 2 — nhân vật Trấn Yêu Lục còn nhỏ tuổi (Khương Lạc Ly 13, Hải Kỳ 16), cận cảnh chỉ quay mặt, mắt, tay, binh khí.
 
 ## 1. Chất hình
 
 - Phim hoạt hình 3D kiểu donghua Trung Quốc, dựng gần như thật: da, tóc, vải mỏng có độ trong, nước, đá ướt đều chi tiết. Gương mặt đẹp, mắt to vừa, không phải anime 2D.
 - Khung ngang 16:9 (Shorts cắt dọc từ bản ngang).
 - Nền lạnh: xám xanh, mây giông, mưa bụi, đá ướt, cột đá đổ nát, sương mù dày. Bóng tối nhiều, nhân vật được rọi sáng.
-- Mỗi người có **một màu năng lượng riêng** nổi bật trên nền xám (trong mẫu: một bên xanh ngọc, một bên vàng trắng). Năng lượng là ánh sáng phát ra thật: hắt màu lên da, áo, mặt đất, nước.
+- Mỗi người có **một màu năng lượng riêng** nổi bật trên nền xám (mẫu 1: xanh ngọc đấu vàng trắng; mẫu 2: đỏ đấu xanh ngọc). Năng lượng là ánh sáng phát ra thật: hắt màu lên da, áo, mặt đất, nước. Hai người đấu nhau thì hai màu tương phản, khi va chạm hai màu nổ vào nhau thành chớp sáng.
+- Ánh sáng đổi theo cảnh: mẫu 1 lạnh (mưa giông, xám xanh); mẫu 2 ấm (hoàng hôn ngược sáng, mặt đá loang nắng, biển mây, phế tích cột đá, tháp cao). Một tập có thể dùng cả hai tông để phân cảnh.
 
 ## 2. Kiểu cảnh hay dùng
 
@@ -19,6 +24,11 @@ Nguồn chuẩn (user chốt 2026-12-13): https://www.facebook.com/reel/92873736
 - **Khung chớp trắng-đen** ngay lúc va chạm: 1–2 khung hình đảo màu, vệt mực bung tỏa như tranh thủy mặc — rồi về màu.
 - **Pháp tướng khổng lồ**: hình người khổng lồ bán trong suốt bằng năng lượng, trên da chạy ký tự phát sáng, trồi lên từ khe nứt; bàn tay khổng lồ áp xuống từ trên cao, người thật bé tí bên dưới.
 - **Lốc xoáy năng lượng** quanh nhân vật đứng giữa, nhìn từ trên.
+- (Mẫu 2) **Triệu hồi binh khí / pháp khí**: không gian vỡ thành mảnh pha lê, tia sét đánh xuống, binh khí hiện ra giữa luồng sáng; rồi máy quay **cận macro chạy dọc lưỡi** — lưỡi từ trong như pha lê chuyển màu, vân vàng chảy bên trong như dòng nước; cận chuôi, cận hoa văn bao kiếm. Đoạn này chậm, kéo dài vài giây, xoáy năng lượng ở nền.
+- (Mẫu 2) **Nhân vật lộ diện**: cận mặt nhắm mắt → mở mắt → cười / nói một câu; mắt bật sáng có vòng năng lượng quấn ngang.
+- (Mẫu 2) **Toàn cảnh hùng vĩ**: nhân vật nhỏ giữa khung, pháp khí khổng lồ phát sáng trên đầu, nền là cảnh kỳ ảo (đảo bay, tháp, đèn lơ lửng) hoặc đỉnh cột đá trên biển mây.
+- (Mẫu 2) **Chạy thẳng vào máy quay**, góc thấp sát mặt đất: chân đạp tóe lửa, binh khí kéo lê vạch vệt lửa trên nền đá.
+- (Mẫu 2) **Rượt đuổi bằng vệt màu**: hai người hóa thành hai vệt sáng hai màu bay vụt qua khung, đâm gãy cột đá, bụi đá nổ tung, đá văng chậm.
 
 ## 3. Nhịp dựng
 
