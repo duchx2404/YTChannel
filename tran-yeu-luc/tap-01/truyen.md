@@ -270,11 +270,15 @@ Cái thân này học Kỳ Môn Độn Giáp tầng 1, nên tôi biết cái bà
 
 Khương Ly xem cục chừng một tuần trà. Cô xoay mặt tròn, đếm vạch, môi mấp máy, rồi đứng dậy đi một vòng quanh xác gấu, đi một vòng quanh bức tường đổ, quay lại xoay thêm mấy nấc.
 
-"Cục không bị phá," cô nói, giọng đều đều. "Yêu to cỡ này đi qua cổng thì cục phải báo. Cục không báo, tức là lúc qua cổng nó không mang yêu khí. Có kẻ đã che khí tức của nó rồi đưa nó vào."
+Xong cô phủi đất trên vạt áo, quay sang một trong hai người lớn: "Cục vẫn nguyên. Về báo là cục không sai."
 
-Văn Chấn hết cười. "Che khí tức yêu," hắn nói chậm lại. "Trong cái thành này, kẻ làm được việc ấy không ít đâu."
+Người kia gật đầu rồi đi ngay.
 
-"Kẻ nào làm thì đó là việc của bộ khác," Khương Ly nói, cúi xuống xoay bàn đồng về nấc cũ. "Ta chỉ tới để nói cục của Trấn Thủ không có lỗi."
+Văn Chấn nhíu mày. "Cục không sai thì con hùng tinh này chui từ đâu ra?"
+
+"Ta chỉ được sai đi xem cục." Khương Ly cúi xuống xoay bàn đồng về nấc cũ, không ngẩng lên.
+
+Văn Chấn tức mà không làm gì được, quay đi chỗ khác. Tôi thì nghe xong cũng hiểu ra. Cục vẫn chạy đúng mà một con gấu to cỡ này đi qua cổng vẫn lọt, vậy thì lúc qua cổng, khí tức của nó đã bị ai đó che đi.
 
 Rồi cô đi tới chỗ cánh cửa kho còn đứng được, cúi xuống xem mấy vết cào trên đó. Cô đặt ngón tay vào vết thứ nhất, ướm từ đầu tới cuối. Rồi đặt hai ngón ngang qua các vết, ngón cái tì ở mép dưới làm mốc, ngón trỏ dịch dần lên từng nấc, môi mấp máy đếm.
 
@@ -372,7 +376,7 @@ Tôi vuốt lông ở gáy nó, định khép hai con mắt vẫn còn mở hé.
 
 Tôi đưa đèn lại gần, vạch lớp lông dày ở gáy ra. Dưới chân lông là một dấu ấn màu đỏ sẫm, to bằng đồng tiền, mấy nét xoắn vào nhau. Đêm qua yêu khí còn trùm khắp người nó, dấu ấn bị che đi, không ai thấy. Giờ yêu khí tan hết, nó mới hiện ra.
 
-Một dấu ấn khóa yêu lực. Chính nó đã ém khí tức của con gấu xuống, để con gấu qua cổng nam mà cục của Trấn Thủ không nhận ra. Khương Ly đoán đúng.
+Một dấu ấn khóa yêu lực. Chính nó đã ém khí tức của con gấu xuống, để con gấu qua cổng nam mà cục của Trấn Thủ không nhận ra.
 
 Những nét gốc của dấu ấn này tôi biết, thân xác này học từ năm 8 tuổi. Đó là ấn của Tụ Lý Càn Khôn, một trong 12 môn của sư môn. Ấn tầng 1 tôi kết được trong ba hơi thở. Dấu ấn trên gáy con gấu nhiều hơn ấn của tôi bốn nét, nét nọ móc vào nét kia, khép lại thành một vòng kín. Đó là tầng cao hơn, thứ chỉ kẻ đang giữ bí kỹ đại sư huynh mang đi mới kết được.
 
